@@ -1,0 +1,804 @@
+{
+  "estimated_duration_seconds": 702,
+  "scenes": [
+    {
+      "scene_index": 1,
+      "start_time": "00:00",
+      "end_time": "00:04",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "Speaker Webcam View",
+      "visual_summary": "At 00:00, a dark placeholder screen with a loading spinner and a small bottom-left webcam inset briefly appears before expanding to a full-screen webcam view of the speaker (Itamar Friedman) wearing glasses and a purple Qodo t-shirt, speaking into a black condenser microphone against a purple gradient backdrop.",
+      "ocr_details": [],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:00",
+          "text": "We're probably all playing this game, should this PR merge?"
+        }
+      ],
+      "alignment_note": "The speaker opens with the central question of the presentation directly to the camera just before advancing to the first animated slide."
+    },
+    {
+      "scene_index": 2,
+      "start_time": "00:04",
+      "end_time": "00:07",
+      "visual_type": "SLIDE",
+      "screen_title": "Should this merge?",
+      "visual_summary": "Slide 01 / 16 titled 'CODE REVIEW AT AGENT SPEED \u2014 Should this merge?' with the speaker webcam overlay in the bottom-left corner. On the right are three animated slot-machine-style PR cards (#4312, #4313, #4314 \u00b7 PULL TO MERGE). Each card displays 'LGTM - ???' in a purple header, spins through review phrases ('LGTM', 'APPROVE', 'SHIP IT', '+1'), and shows green 'APPROVE' and pink 'BLOCK' buttons at the bottom.",
+      "ocr_details": [
+        "CODE REVIEW AT AGENT SPEED",
+        "Should this merge?",
+        "LGTM - ???",
+        "LGTM",
+        "APPROVE",
+        "SHIP IT",
+        "+1",
+        "#4312 \u00b7 PULL TO MERGE",
+        "#4313 \u00b7 PULL TO MERGE",
+        "#4314 \u00b7 PULL TO MERGE",
+        "APPROVE",
+        "BLOCK",
+        "01 / 16"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:04",
+          "text": "Thanks to all the AI code generation tools out there, we can now take a task, break it down"
+        }
+      ],
+      "alignment_note": "The spinning 'LGTM / APPROVE / SHIP IT' PR cards visually illustrate the 'should this PR merge?' guessing game caused by rapid AI-generated PRs."
+    },
+    {
+      "scene_index": 3,
+      "start_time": "00:07",
+      "end_time": "00:49",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Agents write PRs faster than humans can read them.",
+      "visual_summary": "Slide 02 / 16 titled 'THE NEW BOTTLENECK \u2014 Agents write PRs faster than humans can read them.' with the speaker webcam in the bottom-right corner. On the left, 'AGENT-AUTHORED PRS ->' streams PR badges (#4512 through #4520) into a central pink-to-purple funnel labeled 'IN QUEUE' (counter rising continuously from 44 PRs at 00:07 to 200 PRs at 00:49) and 'AI-EMPOWERED HUMAN REVIEW'. Above the funnel, a 'TIME TO REVIEW' bar climbs from P50 13h past the 'SLA 24H' threshold ('WITHIN SLA') into 'SLA BREACHED' (reaching 2d 9h). To the right, 'REVIEWED \u00b7 ONE AT A TIME' lists PR statuses (#4503 APPROVED, #4499 CHANGES REQUESTED, #4505 APPROVED \u00b7 2 COMMENTS, #4501 APPROVED \u00b7 1 COMMENT, #4497 APPROVED \u00b7 5 COMMENTS). Bottom-right caption reads: 'Authoring scaled. Review capacity stayed flat. You need a risk signal before anyone opens the diff.'",
+      "ocr_details": [
+        "THE NEW BOTTLENECK",
+        "Agents write PRs faster than humans can read them.",
+        "AGENT-AUTHORED PRS ->",
+        "#4512, #4513, #4514, #4515, #4516, #4517, #4518, #4519, #4520",
+        "TIME TO REVIEW \u00b7 P50 13h -> 2d 9h",
+        "SLA 24H",
+        "WITHIN SLA",
+        "SLA BREACHED",
+        "IN QUEUE 44 -> 200 PRS ->",
+        "AI-EMPOWERED HUMAN REVIEW",
+        "REVIEWED \u00b7 ONE AT A TIME",
+        "#4503 APPROVED",
+        "#4499 CHANGES REQUESTED",
+        "#4505 APPROVED \u00b7 2 COMMENTS",
+        "#4501 APPROVED \u00b7 1 COMMENT",
+        "#4497 APPROVED \u00b7 5 COMMENTS",
+        "Authoring scaled. Review capacity stayed flat.",
+        "You need a risk signal before anyone opens the diff.",
+        "qodo",
+        "02 / 16"
+      ],
+      "structured_reconstruction": "flowchart LR\n    A[Agent-Authored PRs: #4512..#4520] --> B{In Queue Funnel: 44 to 200+ PRs}\n    B --> C[AI-Empowered Human Review]\n    C --> D[Reviewed One at a Time]\n    D --> E[#4503 Approved]\n    D --> F[#4499 Changes Requested]\n    D --> G[#4505 Approved - 2 Comments]\n    B -.-> H[Time to Review P50: 13h -> 2d 9h / SLA Breached]",
+      "spoken_segments": [
+        {
+          "timestamp": "00:08",
+          "text": "really quickly to many subtasks, act on each one of them quickly, but even simultaneously. Then it means that we have a pile of PRs that we need to deal"
+        },
+        {
+          "timestamp": "00:20",
+          "text": "with and review, and the SLA are getting worse. Now, the first thing you're all probably doing is injecting or using an AI empowered"
+        },
+        {
+          "timestamp": "00:30",
+          "text": "code review tool. That's helpful, most AI code review tools, and Codo is one of them, is providing findings, telling us what's wrong like in different"
+        },
+        {
+          "timestamp": "00:41",
+          "text": "part of the code. That's great, but we're still having humans needing to review that, and that's not good. We have to automate this bottleneck."
+        }
+      ],
+      "alignment_note": "As the speaker describes PRs piling up and SLAs worsening (00:13\u201300:22), the visual queue counter climbs past 100 and the 'TIME TO REVIEW' bar flips from 'WITHIN SLA' to 'SLA BREACHED'. When mentioning 'AI empowered code review tool' (00:29\u201300:35), the funnel labels 'AI-EMPOWERED HUMAN REVIEW' and 'REVIEWED ONE AT A TIME' highlight the remaining human bottleneck."
+    },
+    {
+      "scene_index": 4,
+      "start_time": "00:50",
+      "end_time": "01:25",
+      "visual_type": "SLIDE",
+      "screen_title": "Should this merge?",
+      "visual_summary": "Formal title slide for 'AI ENGINEER \u00b7 2026', titled 'Should this merge?' with subtitle 'Merge Risk: teaching AI code review when to stop and call a human.' and presenter credit 'Itamar Friedman \u2014 CEO & CO-FOUNDER \u00b7 QODO'. On the right, an animated illustration shows the Qodo mascot dressed as a detective with a magnifying glass inspecting code footprints, orbited by three pill tags: 'BLAST RADIUS', 'COMPLEXITY', and 'DAMAGE'.",
+      "ocr_details": [
+        "AI ENGINEER \u00b7 2026",
+        "Should this merge?",
+        "Merge Risk: teaching AI code review when to stop and call a human.",
+        "Itamar Friedman",
+        "CEO & CO-FOUNDER \u00b7 QODO",
+        "qodo",
+        "BLAST RADIUS",
+        "COMPLEXITY",
+        "DAMAGE"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:51",
+          "text": "So in this call, I'm going to talk about a killer feature for AI, should this PR merge? It's not only about telling"
+        },
+        {
+          "timestamp": "01:00",
+          "text": "what are the findings that we can act on, rather if it's okay to actually merge? And what's important in order to get there is understanding the merge risk."
+        },
+        {
+          "timestamp": "01:11",
+          "text": "So we're going to talk about how to teach AI code review, when to stop and stop the PR and not approve it or when it can auto-approve,"
+        },
+        {
+          "timestamp": "01:20",
+          "text": "where it needs to call a human for like high-level judgment or specialty."
+        }
+      ],
+      "alignment_note": "The subtitle 'Merge Risk: teaching AI code review when to stop and call a human' directly mirrors the speaker's statement at 01:11\u201301:20."
+    },
+    {
+      "scene_index": 5,
+      "start_time": "01:26",
+      "end_time": "02:00",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "It's not a PR anymore. It's a work package.",
+      "visual_summary": "Slide titled 'THE UNIT OF CHANGE MOVED \u2014 It's not a PR anymore. It's a work package.' Left panel shows a multi-repository dependency DAG titled 'WORK PACKAGE \u00b7 ONE USER STORY \u00b7 MERGE ORDER 1 -> 9' across four rows (REPO A, REPO B, REPO C, REPO D), with numbered nodes 1 through 9 connected by dashed edges and animated green highlights. Right panel shows four metric tiles ('9 PRS', '4 REPOS', '100k+ LINES', '93 FINDINGS') and caption 'One real work package from our own codebase: Perforce support.' Bottom caption: 'We split work into PRs to break merge danger into small units \u2014 but review must see the package and each PR.'",
+      "ocr_details": [
+        "THE UNIT OF CHANGE MOVED",
+        "It's not a PR anymore. It's a work package.",
+        "WORK PACKAGE \u00b7 ONE USER STORY \u00b7 MERGE ORDER 1 -> 9",
+        "REPO A: 1, 4, 8",
+        "REPO B: 2, 5, 7",
+        "REPO C: 3, 6",
+        "REPO D: 4, 9",
+        "9 PRS",
+        "4 REPOS",
+        "100k+ LINES",
+        "93 FINDINGS",
+        "One real work package from our own codebase: Perforce support.",
+        "We split work into PRs to break merge danger into small units \u2014 but review must see the package and each PR."
+      ],
+      "structured_reconstruction": "flowchart LR\n    subgraph REPO_A[REPO A]\n        P1((1))\n        P4A((4))\n        P8((8))\n    end\n    subgraph REPO_B[REPO B]\n        P2((2))\n        P5((5))\n        P7((7))\n    end\n    subgraph REPO_C[REPO C]\n        P3((3))\n        P6((6))\n    end\n    subgraph REPO_D[REPO D]\n        P4D((4))\n        P9((9))\n    end\n    P1 --> P2 --> P5 --> P8\n    P1 --> P3 --> P4D --> P9\n    P2 --> P4A --> P6\n    P5 --> P7",
+      "spoken_segments": [
+        {
+          "timestamp": "01:26",
+          "text": "Okay, so, one thing that we talked about and, I guess, like we don't need additional motivation, but it's still important is that these days, like PRs are not getting arriving one by one, there might be arriving nine of them and four"
+        },
+        {
+          "timestamp": "01:40",
+          "text": "different repos and we want them all to be approved all at once. At the same time, there's some usefulness in having the PR unit, for example,"
+        },
+        {
+          "timestamp": "01:51",
+          "text": "if you need to reverse, recover, uh you need to blame a small change that made some issue. So that's why PR are still useful so far."
+        }
+      ],
+      "alignment_note": "The speaker's reference to 'nine of them and four different repos' (01:36\u201301:41) maps directly to the '9 PRS' and '4 REPOS' metric tiles and the 9-node graph spanning REPO A through REPO D."
+    },
+    {
+      "scene_index": 6,
+      "start_time": "02:00",
+      "end_time": "02:35",
+      "visual_type": "SLIDE",
+      "screen_title": "Findings tell you what's wrong. Not what could go wrong.",
+      "visual_summary": "Slide titled 'TWO DIFFERENT QUESTIONS \u2014 Findings tell you what's wrong. Not what could go wrong.' Features two side-by-side cards: left card 'FINDINGS \u00b7 DEFECTS' ('FIX -> BETTER CODE') lists four items that sequentially animate to checked-off/strikethrough state ('Bug: cancellation swallowed as a fallback result', 'Rule violation: exception handler too broad', 'Requirements gap: provider rendering untested', '+ 24 more critical findings'); right card 'MERGE RISK \u00b7 SHIPPING' ('DECIDE -> SAFE MERGE') poses three questions ('Can a revert undo it?', 'How far does a failure reach?', 'How bad is it, and what does recovery take?') above a horizontal red-magenta status bar labeled 'STILL HIGH'. Bottom quote: '\"Resolving findings does not automatically lower Merge Risk.\" \u2014 HUSSAM LAWIN, QODO'.",
+      "ocr_details": [
+        "TWO DIFFERENT QUESTIONS",
+        "Findings tell you what's wrong. Not what could go wrong.",
+        "FINDINGS \u00b7 DEFECTS",
+        "FIX -> BETTER CODE",
+        "Bug: cancellation swallowed as a fallback result",
+        "Rule violation: exception handler too broad",
+        "Requirements gap: provider rendering untested",
+        "+ 24 more critical findings",
+        "MERGE RISK \u00b7 SHIPPING",
+        "DECIDE -> SAFE MERGE",
+        "Can a revert undo it?",
+        "How far does a failure reach?",
+        "How bad is it, and what does recovery take?",
+        "STILL HIGH",
+        "\"Resolving findings does not automatically lower Merge Risk.\" \u2014 HUSSAM LAWIN, QODO"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "02:00",
+          "text": "Now we want to automate both the PR process, the PR approval and the work package approval. The first thing is that AI code review"
+        },
+        {
+          "timestamp": "02:10",
+          "text": "tools help us with findings tell us what's wrong with certain parts of the change that we're doing. But in order"
+        },
+        {
+          "timestamp": "02:20",
+          "text": "to automate, we also need to know what can go wrong. These are a different question, for example, can I revert, can I undo what I just pushed? What"
+        },
+        {
+          "timestamp": "02:30",
+          "text": "are the possible failure modes? Is it recoverable? How bad it will be if it goes wrong and so on?"
+        }
+      ],
+      "alignment_note": "As the speaker contrasts findings ('what's wrong') with risk ('what can go wrong', 'can I revert', 'how bad it will be') between 02:10 and 02:34, the left Findings list checks off all defects while the right Merge Risk card remains 'STILL HIGH' with those exact three questions."
+    },
+    {
+      "scene_index": 7,
+      "start_time": "02:36",
+      "end_time": "03:03",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Damage depends on what the code is for.",
+      "visual_summary": "Slide titled 'Q1 \u00b7 POTENTIAL DAMAGE: HOW MUCH DOES IT MATTER? \u2014 Damage depends on what the code is for.' Left side diagrams six components: 'payments-api' (HIGH | DECLARED), 'web-app' (MEDIUM | REPO, /billing -> HIGH), 'auth-service' (HIGH? | DISCOVERED), 'docs-site' (LOW | DECLARED), 'shared-lib' (CHANGED; LOW ITSELF -> HIGH VIA WHAT IT REACHES, with dependency arrows to payments-api, web-app, and auth-service), and 'internal-tools' (UNDECLARED, 'Shown as a gap. Never Low.'). Right side lists four numbered rules (01\u201304) and footer 'Owned by the platform. Read by the Risk Agent and the review cockpit.' Bottom bar displays 'SHIP IN PHASES': '1 Optional: agent judges, gap shown', '2 Repo level', '3 Sub-folder level'.",
+      "ocr_details": [
+        "Q1 \u00b7 POTENTIAL DAMAGE: HOW MUCH DOES IT MATTER?",
+        "Damage depends on what the code is for.",
+        "payments-api \u00b7 HIGH \u00b7 DECLARED \u00b7 Owner + reason + verify-after",
+        "web-app \u00b7 MEDIUM \u00b7 REPO \u00b7 /billing -> HIGH",
+        "auth-service \u00b7 HIGH? \u00b7 DISCOVERED \u00b7 A suggestion, with reasoning, until confirmed",
+        "docs-site \u00b7 LOW \u00b7 DECLARED \u00b7 Same diff, different stakes",
+        "shared-lib \u00b7 CHANGED \u00b7 LOW ITSELF \u00b7 HIGH VIA WHAT IT REACHES \u00b7 Take the highest across dependents",
+        "internal-tools \u00b7 UNDECLARED \u00b7 Shown as a gap. Never Low.",
+        "01 Auto-discovered, with reasoning \u2014 or nobody fills it in.",
+        "02 Declared beats discovered. Folder > repo > discovered.",
+        "03 Undeclared is never Low. A wrong Low hides damage.",
+        "04 Score what the change reaches, not only what it touches.",
+        "Owned by the platform. Read by the Risk Agent and the review cockpit.",
+        "SHIP IN PHASES: 1 Optional: agent judges, gap shown | 2 Repo level | 3 Sub-folder level"
+      ],
+      "structured_reconstruction": "flowchart BT\n    SL[shared-lib: CHANGED / LOW ITSELF -> HIGH VIA WHAT IT REACHES] --> PA[payments-api: HIGH / DECLARED]\n    SL --> WA[web-app: MEDIUM / REPO]\n    SL --> AS[auth-service: HIGH? / DISCOVERED]\n    DS[docs-site: LOW / DECLARED]\n    IT[internal-tools: UNDECLARED / Never Low]",
+      "spoken_segments": [
+        {
+          "timestamp": "02:36",
+          "text": "So there are a few question we want to ask because we don't want just like review merge risk to, merge risk medium. We need to break it down in order to be able to act upon. So the first question we want to ask, what's the potential"
+        },
+        {
+          "timestamp": "02:50",
+          "text": "damage? For example, if you're making a change in a shared library that is in charge of transaction, it's probably worse than something on your documentation."
+        },
+        {
+          "timestamp": "03:00",
+          "text": "which is important as well, of course, but it's not the same damage."
+        }
+      ],
+      "alignment_note": "When the speaker compares a change in a 'shared library that is in charge of transaction' against 'documentation' (02:50\u201303:02), the diagram explicitly depicts 'shared-lib' propagating HIGH damage via 'payments-api' vs. 'docs-site' marked 'LOW | DECLARED \u00b7 Same diff, different stakes'."
+    },
+    {
+      "scene_index": 8,
+      "start_time": "03:04",
+      "end_time": "03:25",
+      "visual_type": "SLIDE",
+      "screen_title": "How far does it reach? Can we take it back?",
+      "visual_summary": "Slide titled 'MERGE DANGER \u00b7 Q2 AND Q3 \u2014 How far does it reach? Can we take it back?' Split into two sections: left side 'Q2 \u00b7 BLAST RADIUS' shows expanding concentric radar rings from a glowing center node ('ONE BUTTON') out to 'EVERY CONSUMER' with caption 'If it breaks, how much breaks with it?'; right side 'Q3 \u00b7 CAN WE RECOVER? ONE-WAY OR TWO-WAY DOOR' shows an open green-lit 'TWO-WAY' door ('Revert the commit and you're back where you started.') next to a shut red-lit 'ONE-WAY' door with an X ('A migration drops a column. A rollback doesn't unsend the emails.').",
+      "ocr_details": [
+        "MERGE DANGER \u00b7 Q2 AND Q3",
+        "How far does it reach? Can we take it back?",
+        "Q2 \u00b7 BLAST RADIUS",
+        "ONE BUTTON",
+        "EVERY CONSUMER",
+        "If it breaks, how much breaks with it?",
+        "Q3 \u00b7 CAN WE RECOVER? ONE-WAY OR TWO-WAY DOOR",
+        "TWO-WAY: Revert the commit and you're back where you started.",
+        "ONE-WAY: A migration drops a column. A rollback doesn't unsend the emails.",
+        "FRAMING INSPIRED BY MATT... SKILL"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "03:04",
+          "text": "The second question you want to ask yourself, what is the blast radius? Like what's the reach? What are the user"
+        },
+        {
+          "timestamp": "03:10",
+          "text": "different user stories or different component that this change might impact implicitly? And then we want to understand, is it a one way door or a two-way"
+        },
+        {
+          "timestamp": "03:20",
+          "text": "door? Can we go back and return back? Or once we push this code to production, we cannot go back. One great example, although there are many, is migration"
+        },
+        {
+          "timestamp": "03:24",
+          "text": "of databases that is usually really hard to go back from."
+        }
+      ],
+      "alignment_note": "The speaker's 'one-way door or a two-way door' and 'migration of databases' example (03:18\u201303:24) directly align with the Q3 door graphics and the text 'A migration drops a column.'"
+    },
+    {
+      "scene_index": 9,
+      "start_time": "03:25",
+      "end_time": "03:32",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "Speaker Webcam View",
+      "visual_summary": "Full-screen webcam shot of the speaker transitioning to the fourth risk question (complexity).",
+      "ocr_details": [],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "03:25",
+          "text": "Now, the last thing I want you to think about is complexity. It's important. By the way, size doesn't mean"
+        }
+      ],
+      "alignment_note": "The full-screen speaker introduces the next slide's headline thesis ('size doesn't mean complexity') right before the slide appears at 03:33."
+    },
+    {
+      "scene_index": 10,
+      "start_time": "03:33",
+      "end_time": "04:08",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "Size isn't complexity.",
+      "visual_summary": "Slide titled 'Q4 \u00b7 HOW HARD IS IT TO GET RIGHT? \u2014 Size isn't complexity.' Compares two diff snippets side-by-side: left card ('1 LINE CHANGED', 'Complexity: High') shows a complex regex lookaround diff with caption 'Lookarounds, edge cases, every caller's input.'; middle card ('+3,214 -3,214 \u00b7 84 FILES', 'Complexity: Low') shows repetitive Python import path renames with caption 'A mechanical rename. Big diff, nothing to reason about.' Right column separates 'COUNTS' ('Interacting conditions and states', 'Concurrency, ordering, retries', 'Subtle algorithms and invariants') from 'DOESN'T COUNT' ('Lines changed, files touched', 'Reach (that's Q2)', 'What it's for (that's Q1)'). Bottom caption: 'The one question diff size lies about. It's also where agents slip \u2014 and reviewers skim.'",
+      "ocr_details": [
+        "Q4 \u00b7 HOW HARD IS IT TO GET RIGHT?",
+        "Size isn't complexity.",
+        "1 LINE CHANGED \u00b7 Complexity High",
+        "Lookarounds, edge cases, every caller's input.",
+        "+3,214 -3,214 \u00b7 84 FILES \u00b7 Complexity Low",
+        "A mechanical rename. Big diff, nothing to reason about.",
+        "COUNTS: Interacting conditions and states | Concurrency, ordering, retries | Subtle algorithms and invariants",
+        "DOESN'T COUNT: Lines changed, files touched | Reach (that's Q2) | What it's for (that's Q1)",
+        "The one question diff size lies about. It's also where agents slip \u2014 and reviewers skim."
+      ],
+      "structured_reconstruction": "# High Complexity (1 LINE CHANGED)\n- re.match(r\"^[a-z]+$\", name)\n+ re.match(r\"^(?!.*--)[a-z0-9_]{3,20}$\", name)\n\n# Low Complexity (+3,214 -3,214 \u00b7 84 FILES)\n- from billing.format import fmt\n+ from billing.utils import fmt\n- from billing.format import fmt\n+ from billing.utils import fmt\n- from billing.format import fmt\n+ from billing.utils import fmt",
+      "spoken_segments": [
+        {
+          "timestamp": "03:33",
+          "text": "complexity. Of course, there is correlation. But you can have like some uh change, algorithm change or concurrency uh change, ordering"
+        },
+        {
+          "timestamp": "03:50",
+          "text": "uh change and things like that uh that are really complex. And the problem is that not only human could, you know, have higher chance to"
+        },
+        {
+          "timestamp": "04:00",
+          "text": "to have issues understanding it but also AI. So, you might want to treat differently that the PR of high complexity or low complexity."
+        }
+      ],
+      "alignment_note": "The speaker's examples of 'algorithm change or concurrency change, ordering change' (03:43\u201303:51) correspond to the 'COUNTS' panel on the right, and 'not only human... but also AI' aligns with the bottom caption 'It's also where agents slip \u2014 and reviewers skim.'"
+    },
+    {
+      "scene_index": 11,
+      "start_time": "04:09",
+      "end_time": "04:43",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Three orthogonal questions, not one score.",
+      "visual_summary": "Slide titled 'PUTTING IT TOGETHER \u00b7 THE RISK AGENT \u2014 Three orthogonal questions, not one score.' Left side shows an animated 3-axis radar triangle plotting 'BLAST RADIUS' (top), 'COMPLEXITY' (bottom-left), and 'DAMAGE' (bottom-right), cycling through three sample shapes labeled underneath: 'Auth rule in a shared helper -> HIGH \u00b7 HUMAN REVIEW', 'New scheduling algorithm -> HIGH \u00b7 HUMAN REVIEW', and 'Shared CSS spacing tweak -> MEDIUM \u00b7 CAN AUTO-APPROVE'. Right side shows three stacked definition boxes ('01 BLAST RADIUS: How far can a fault reach?', '02 BEHAVIORAL COMPLEXITY: How hard is the change to get right? Not lines changed.', '03 POTENTIAL DAMAGE: How bad is it where it lands? Criticality, consequence, recovery.') and footer 'THE SHAPE IS A PICTURE \u00b7 TWO DECISION TABLES \u00b7 UNKNOWN IS NEVER SAFE.'",
+      "ocr_details": [
+        "PUTTING IT TOGETHER \u00b7 THE RISK AGENT",
+        "Three orthogonal questions, not one score.",
+        "BLAST RADIUS",
+        "COMPLEXITY",
+        "DAMAGE",
+        "Auth rule in a shared helper -> HIGH \u00b7 HUMAN REVIEW",
+        "New scheduling algorithm -> HIGH \u00b7 HUMAN REVIEW",
+        "Shared CSS spacing tweak -> MEDIUM \u00b7 CAN AUTO-APPROVE",
+        "01 BLAST RADIUS: How far can a fault reach?",
+        "02 BEHAVIORAL COMPLEXITY: How hard is the change to get right? Not lines changed.",
+        "03 POTENTIAL DAMAGE: How bad is it where it lands? Criticality, consequence, recovery.",
+        "THE SHAPE IS A PICTURE \u00b7 TWO DECISION TABLES",
+        "UNKNOWN IS NEVER SAFE."
+      ],
+      "structured_reconstruction": "flowchart TD\n    PR[Pull Request / Work Package] --> RA[The Risk Agent]\n    RA --> Q1[01 Blast Radius: How far can a fault reach?]\n    RA --> Q2[02 Behavioral Complexity: How hard is the change to get right?]\n    RA --> Q3[03 Potential Damage: How bad is it where it lands?]\n    Q1 --> DT[Two Decision Tables / Orthogonal Shape]\n    Q2 --> DT\n    Q3 --> DT\n    DT --> R1[High -> Human Review]\n    DT --> R2[Medium/Low -> Can Auto-Approve]",
+      "spoken_segments": [
+        {
+          "timestamp": "04:09",
+          "text": "So kind of recap, and I'm going to summarize into three topics: blast radius, behavioral complexity and potential damage."
+        },
+        {
+          "timestamp": "04:20",
+          "text": "These three are orthogonal, and that's why each one of them is useful. Considering if you, especially if you consider blast radius as the reach and not, you know, business"
+        },
+        {
+          "timestamp": "04:30",
+          "text": "criticality, I put that in the potential damage. So, these are the three things you want to teach your AI code review tool to be able to estimate in high accuracy"
+        },
+        {
+          "timestamp": "04:40",
+          "text": "in order to automate the pull request process, pull request review process."
+        }
+      ],
+      "alignment_note": "The speaker clarifies the orthogonality between blast radius ('reach') and potential damage ('business criticality') while boxes 01 and 03 on the right define those exact distinctions."
+    },
+    {
+      "scene_index": 12,
+      "start_time": "04:44",
+      "end_time": "04:58",
+      "visual_type": "SLIDE",
+      "screen_title": "Put the signal where triage already happens.",
+      "visual_summary": "Slide titled 'FACTOR ONE, ALREADY SHIPPED \u2014 Put the signal where triage already happens.' Left side shows a GitHub-style 'PULL REQUESTS \u00b7 5 OPEN' queue with PR titles and colored blast-radius badges ('Fix typo in onboarding copy' -> BLAST \u00b7 SMALL, 'Add retry to webhook dispatcher' -> BLAST \u00b7 MEDIUM, 'One-line Terraform change: shared VPC' -> BLAST \u00b7 LARGE, 'Bump lint config' -> BLAST \u00b7 SMALL, 'Persist resolving commit on findings' -> BLAST \u00b7 MEDIUM) and caption 'A label isn't enough. Every factor ships with its reason.' Right side lists four bullet points ('Native label in GitHub, GitLab and Azure DevOps', 'Built on the review-effort judge', 'One label per PR. It only goes up.', 'Drives auto-approve: Small + no high findings') above a pink quote card 'THE FIRST QUESTION DEVS ASKED: \"Why Medium?\"'.",
+      "ocr_details": [
+        "FACTOR ONE, ALREADY SHIPPED",
+        "Put the signal where triage already happens.",
+        "PULL REQUESTS \u00b7 5 OPEN",
+        "Fix typo in onboarding copy | BLAST \u00b7 SMALL",
+        "Add retry to webhook dispatcher | BLAST \u00b7 MEDIUM",
+        "One-line Terraform change: shared VPC | BLAST \u00b7 LARGE",
+        "Bump lint config | BLAST \u00b7 SMALL",
+        "Persist resolving commit on findings | BLAST \u00b7 MEDIUM",
+        "A label isn't enough. Every factor ships with its reason.",
+        "Native label in GitHub, GitLab and Azure DevOps",
+        "Built on the review-effort judge",
+        "One label per PR. It only goes up.",
+        "Drives auto-approve: Small + no high findings",
+        "THE FIRST QUESTION DEVS ASKED: \"Why Medium?\""
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "04:44",
+          "text": "So, once you have these, okay, the first thing that people think about"
+        },
+        {
+          "timestamp": "04:50",
+          "text": "is putting them in the labels for triage. I think it's important, but it's not enough. It doesn't like enable you enough information to act on it."
+        }
+      ],
+      "alignment_note": "The caption 'A label isn't enough. Every factor ships with its reason' and the 'Why Medium?' callout correspond directly to the speaker's critique that labels alone lack actionable context."
+    },
+    {
+      "scene_index": 13,
+      "start_time": "04:59",
+      "end_time": "05:50",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "Explain it like a senior reviewer would.",
+      "visual_summary": "Slide titled 'A REAL READOUT \u00b7 ONE OF OUR PRS \u2014 Explain it like a senior reviewer would.' Left side displays a rendered 'MERGE RISK ASSESSMENT \u00b7 BY QODO' PR comment card showing 'Merge risk: Medium', one-line factor justifications for Blast radius (High), Behavioral complexity (Medium), and Potential damage (Medium), 'Review priorities', an 'EVIDENCE: PARTIAL' warning bar ('Resolve outstanding evidence gaps before approval.'), and four action/collapsible links ('FULL REPORT', 'SUPPORTING CODE', 'CHECKS', 'COPY-TO-AGENT PROMPT'). Right side lists four numbered design principles ('1 Rating first', '2 One reason per factor', '3 Where to look', '4 What we don't know').",
+      "ocr_details": [
+        "A REAL READOUT \u00b7 ONE OF OUR PRS",
+        "Explain it like a senior reviewer would.",
+        "MERGE RISK ASSESSMENT \u00b7 BY QODO",
+        "Merge risk: Medium",
+        "Blast radius: High \u2014 two capabilities; attribution analysis and resolved-finding review integration.",
+        "Behavioral complexity: Medium \u2014 persistence, legacy/v2 rendering, provider compatibility branches.",
+        "Potential damage: Medium \u2014 recoverable, but a rollback alone does not repair persisted values.",
+        "Review priorities: keep the resolving commit across updates; verify provider-specific rendering; make sure cancellation isn't swallowed as a fallback.",
+        "EVIDENCE: PARTIAL | Resolve outstanding evidence gaps before approval.",
+        "FULL REPORT \u00b7 SUPPORTING CODE \u00b7 CHECKS \u00b7 COPY-TO-AGENT PROMPT",
+        "1 Rating first: Readable in 20 seconds.",
+        "2 One reason per factor: Linked to the code that supports it.",
+        "3 Where to look: Recommended review depth and checks.",
+        "4 What we don't know: Evidence gaps, said out loud."
+      ],
+      "structured_reconstruction": "### Merge risk: Medium\n- **Blast radius: High** \u2014 two capabilities; attribution analysis and resolved-finding review integration.\n- **Behavioral complexity: Medium** \u2014 persistence, legacy/v2 rendering, provider compatibility branches.\n- **Potential damage: Medium** \u2014 recoverable, but a rollback alone does not repair persisted values.\n\n**Review priorities:** keep the resolving commit across updates; verify provider-specific rendering; make sure cancellation isn't swallowed as a fallback.\n\n**EVIDENCE: PARTIAL** \u2014 Resolve outstanding evidence gaps before approval.\n\n[FULL REPORT] \u00b7 [SUPPORTING CODE] \u00b7 [CHECKS] \u00b7 [COPY-TO-AGENT PROMPT]",
+      "spoken_segments": [
+        {
+          "timestamp": "04:59",
+          "text": "what you want is like a senior reviewer level of description, it means not too much, not too little, concise. So here's an example of how you can do it."
+        },
+        {
+          "timestamp": "05:11",
+          "text": "Merge risk overall medium because blast radius is high, complexity is medium and potential damage is medium. And here's a little like one sentence of information"
+        },
+        {
+          "timestamp": "05:21",
+          "text": "for each and maybe some summary or property or what to do next. I do feel it's useful if you have more information that you can link to, like a"
+        },
+        {
+          "timestamp": "05:30",
+          "text": "full report supporting code and checks, whatever, which is to justify this. And also very useful to have some prompt for an agent if it wants to, you know,"
+        },
+        {
+          "timestamp": "05:40",
+          "text": "try to make a change that moves the merge risk from medium to low. We'll talk about it. That's like one of the major use cases for this estimation."
+        }
+      ],
+      "alignment_note": "The speaker walks line-by-line through the readout card: rating and one-sentence factor explanations (05:11\u201305:23), 'full report, supporting code, checks' links (05:28\u201305:34), and 'COPY-TO-AGENT PROMPT' (05:35\u201305:46)."
+    },
+    {
+      "scene_index": 14,
+      "start_time": "05:51",
+      "end_time": "06:37",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Risk is re-scored every review round.",
+      "visual_summary": "Slide titled 'MITIGATE, THEN RE-ASSESS \u00b7 A REAL PR \u2014 Risk is re-scored every review round.' Depicts a 3-column iterative workflow on PR `CODIUM-AI/PR-AGENT-PRO #8310` (`INTERNAL DOGFOODING`): '1 \u00b7 ASSESS' (round 1 `a2c09d9`: Blast radius Medium, Complexity Medium, Potential damage Medium -> Risk: Medium, 'Qodo also finds 4 real correctness bugs.'); '2 \u00b7 MITIGATE' (contrasts 'FOCUSED \u00b7 CHOSEN HERE: Fix the findings. The author fixed all four bugs, each pinned by a test.' with 'BROADER \u00b7 FOR A WORK PACKAGE: Feed the risk report to your coding agent. It changes the design across PRs.'); '3 \u00b7 RE-ASSESS' (round 2 `47bcd20`: Blast radius `-> Small`, Complexity `^ High`, Potential damage `Medium` -> 'Risk: still Medium', 'The fixes narrowed the reach, but added an ordering dependency.'). Bottom caption: 'Fixing findings changed the shape, not the verdict. Show the change every review round. Still High? A human reviews.'",
+      "ocr_details": [
+        "MITIGATE, THEN RE-ASSESS \u00b7 A REAL PR",
+        "Risk is re-scored every review round.",
+        "1 \u00b7 ASSESS (round 1 a2c09d9): Blast radius Medium, Complexity Medium, Potential damage Medium -> Risk: Medium. Qodo also finds 4 real correctness bugs.",
+        "2 \u00b7 MITIGATE: FOCUSED \u00b7 CHOSEN HERE \u2014 Fix the findings. The author fixed all four bugs, each pinned by a test. | BROADER \u00b7 FOR A WORK PACKAGE \u2014 Feed the risk report to your coding agent. It changes the design across PRs.",
+        "3 \u00b7 RE-ASSESS (round 2 47bcd20): Blast radius -> Small, Complexity ^ High, Potential damage Medium -> Risk: still Medium. The fixes narrowed the reach, but added an ordering dependency.",
+        "Fixing findings changed the shape, not the verdict. Show the change every review round. Still High? A human reviews.",
+        "CODIUM-AI/PR-AGENT-PRO #8310 \u00b7 INTERNAL DOGFOODING"
+      ],
+      "structured_reconstruction": "flowchart LR\n    A[1. Assess - Round 1 a2c09d9: Blast Medium, Complexity Medium, Damage Medium -> Risk: Medium] --> B[2. Mitigate: Fix 4 correctness bugs OR Feed risk report to coding agent]\n    B --> C[3. Re-Assess - Round 2 47bcd20: Blast Small, Complexity High, Damage Medium -> Risk: still Medium]\n    C -->|If Still High| D[Human Reviews]",
+      "spoken_segments": [
+        {
+          "timestamp": "05:51",
+          "text": "Okay? Now, once you have this risk, I suggest it's not a one-time thing, that you run at the end of the review and decide"
+        },
+        {
+          "timestamp": "06:00",
+          "text": "to merge or not. Basically what you want to do is being able to mitigate and act upon. And it also helps you to change the mindset of your developers. If you can reach the same specification,"
+        },
+        {
+          "timestamp": "06:11",
+          "text": "especially if it's exactly the same, but even similar specification but with lower risk, that's exactly what you want to do in order to automate. So basically, you"
+        },
+        {
+          "timestamp": "06:20",
+          "text": "want this estimation to be independent to the findings review. You can have them in one commit if you don't want too many commits. But I suggest to also have it independent. Because"
+        },
+        {
+          "timestamp": "06:30",
+          "text": "you want to have the risk being mitigated if possible and then reestimated again. And that's like a separate unit."
+        }
+      ],
+      "alignment_note": "The speaker emphasizes mitigating risk and re-estimating iteratively rather than running a single check at the end, mirroring the Assess -> Mitigate -> Re-Assess loop shown across rounds 1 and 2."
+    },
+    {
+      "scene_index": 15,
+      "start_time": "06:38",
+      "end_time": "08:00",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Risk decides who reviews, and how deep.",
+      "visual_summary": "Slide titled 'POLICY \u00b7 STRONG DEFAULT, CONFIGURABLE \u2014 Risk decides who reviews, and how deep.' On the left, the Qodo mascot sits at a judge's bench labeled 'MERGE RISK' with a gavel. On the right, PRs are routed into three horizontal policy lanes with animated colored squares flowing through: green 'LOW \u00b7 AUTO-APPROVE' ('Only if findings pass too. Unknown never does.'), yellow 'MEDIUM \u00b7 FOCUSED REVIEW' ('The riskiest parts first. Minutes, not an hour.'), and pink/red 'HIGH \u00b7 DEEP GUIDED REVIEW' ('A human \u2014 even with zero findings.', with a 'HUMAN REVIEWER' badge). Bottom banner: 'L4 \u00b7 Verified, bounded autonomy: routine calls run alone, risky ones escalate.'",
+      "ocr_details": [
+        "POLICY \u00b7 STRONG DEFAULT, CONFIGURABLE",
+        "Risk decides who reviews, and how deep.",
+        "MERGE RISK",
+        "LOW \u00b7 AUTO-APPROVE: Only if findings pass too. Unknown never does.",
+        "MEDIUM \u00b7 FOCUSED REVIEW: The riskiest parts first. Minutes, not an hour.",
+        "HIGH \u00b7 DEEP GUIDED REVIEW: A human \u2014 even with zero findings. (HUMAN REVIEWER)",
+        "L4 Verified, bounded autonomy: routine calls run alone, risky ones escalate."
+      ],
+      "structured_reconstruction": "flowchart LR\n    MR[Merge Risk Policy Judge] -->|Low + Findings Pass| L1[Green Lane: Low \u00b7 Auto-Approve]\n    MR -->|Medium| L2[Yellow Lane: Medium \u00b7 Focused Review - Riskiest parts first]\n    MR -->|High or Unknown| L3[Red Lane: High \u00b7 Deep Guided Review - Human Reviewer even with zero findings]",
+      "spoken_segments": [
+        {
+          "timestamp": "06:38",
+          "text": "Now, eventually when you have that, this is the framework I suggest to think about. You're probably not going to automate your entire software. But you want to have three lanes. In case of low risk,"
+        },
+        {
+          "timestamp": "06:50",
+          "text": "then you want to, even if it's just 30%, by the way, you want to auto approve. That's amazing because that lane of 30% have really high throughput, right?"
+        },
+        {
+          "timestamp": "07:00",
+          "text": "because it's auto-approved and you can make it more than 30% because of it, eventually on the overall throughput. And then, if you think about additional lane,"
+        },
+        {
+          "timestamp": "07:10",
+          "text": "I actually suggest to divide into two: medium and high, and why? Because you might want to have different policies, if it's medium, maybe you want"
+        },
+        {
+          "timestamp": "07:20",
+          "text": "a human reviewer on the PR or on the work package as a whole. But if it's high, not only you want a reviewer on the PR, maybe on the work package, maybe"
+        },
+        {
+          "timestamp": "07:30",
+          "text": "you want to review also the specification, the plans, and so on, okay? So you choose your policy, but these are the three lanes, and this"
+        },
+        {
+          "timestamp": "07:40",
+          "text": "is the setup that will actually help you to push towards software factory, level 4 of automation. Because now that when you have this, basically what you're"
+        },
+        {
+          "timestamp": "07:50",
+          "text": "trying to do is have as many PRs in the green lane, and then less in the yellow and as much as possible, less in the red, although I don't think like in the near future it will be zero, of course."
+        }
+      ],
+      "alignment_note": "The speaker explicitly references the 'three lanes' (green, yellow, red) and 'level 4 of automation' (07:40\u201307:55), matching the three animated tracks and the 'L4' footer on screen."
+    },
+    {
+      "scene_index": 16,
+      "start_time": "08:01",
+      "end_time": "08:53",
+      "visual_type": "SLIDE",
+      "screen_title": "How to build a risk signal people trust.",
+      "visual_summary": "Slide titled 'FIVE LESSONS, EACH ONE PAID FOR \u2014 How to build a risk signal people trust.' Presents five numbered cards in a horizontal row, with an animated border cycling sequentially across cards 01 through 05: '01 Orthogonal beats one number', '02 Explain, don't label', '03 Unknown is not Low', '04 Score the package', and '05 Make it composable'.",
+      "ocr_details": [
+        "FIVE LESSONS, EACH ONE PAID FOR",
+        "How to build a risk signal people trust.",
+        "01 Orthogonal beats one number: Three factors you can argue with. One score hides the Terraform one-liner.",
+        "02 Explain, don't label: A reason per factor, linked to code, plus where to look. Pictures over walls of text.",
+        "03 Unknown is not Low: Partial evidence and undeclared criticality are said out loud, never rounded down.",
+        "04 Score the package: Each PR as a unit, and the work package as a whole: merge order, cross-PR interactions.",
+        "05 Make it composable: Every part can be turned off. Bring your own blast-radius agent, keep the policy."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "08:01",
+          "text": "So, kind of summarizing orthogonal metrics is better than one number because you can act on and explain. You"
+        },
+        {
+          "timestamp": "08:10",
+          "text": "don't only want the label, you want explanation. Do not allow unknown. That's high risk and improve your software factory and all the signals you can bring"
+        },
+        {
+          "timestamp": "08:20",
+          "text": "to make it high accuracy signal. You want to score to PR, but you also want to score a work package. You don't want PRs that are not going to be used because other parts of the PRs are going"
+        },
+        {
+          "timestamp": "08:30",
+          "text": "to be wasted. Don't tell me that it's easy these days to change code etc. Let's talk about a different talk about software drift and if it is really easy"
+        },
+        {
+          "timestamp": "08:40",
+          "text": "to fight that drift with AI. And then eventually, I'm suggesting to make this signal, the ultimate signal of merge risk as composable,"
+        },
+        {
+          "timestamp": "08:50",
+          "text": "independent because you might want to rerun it quite a few times."
+        }
+      ],
+      "alignment_note": "The speaker walks sequentially through all five cards (01 Orthogonal -> 02 Explain -> 03 Unknown -> 04 Score the package -> 05 Make it composable) from 08:01 to 08:53."
+    },
+    {
+      "scene_index": 17,
+      "start_time": "08:54",
+      "end_time": "09:26",
+      "visual_type": "SLIDE",
+      "screen_title": "L4 isn't humans watching. It's the system knowing when to call one.",
+      "visual_summary": "Purple closing slide titled 'THE TAKEAWAY' displaying large white text 'L4 isn't humans watching. It's the system knowing when to call one.', a 'THANK YOU' badge, 'QODO.AI', 'Itamar Friedman \u00b7 Qodo', and an illustration on the right of the Qodo mascot meditating in a white circle.",
+      "ocr_details": [
+        "THE TAKEAWAY",
+        "L4 isn't humans watching.",
+        "It's the system knowing when to call one.",
+        "THANK YOU",
+        "QODO.AI",
+        "Itamar Friedman \u00b7 Qodo",
+        "qodo"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "08:54",
+          "text": "So basically as you are on your process to automate your software development and want to reach L4 automation. The idea is that humans are not watching and making all the little annoying"
+        },
+        {
+          "timestamp": "09:10",
+          "text": "judgment points like reviewing every PR. It's about system that knows when to call a human. Okay, and that's exactly what we talk about today and why merge risk is a killer signal,"
+        },
+        {
+          "timestamp": "09:20",
+          "text": "the ultimate signal for that. Okay, the talk ended, but I do have some appendix for those who want to hear a bit more."
+        }
+      ],
+      "alignment_note": "The speaker reads and expands on the slide's exact headline ('L4 isn't humans watching. It's the system knowing when to call one.') before transitioning into the appendix slides."
+    },
+    {
+      "scene_index": 18,
+      "start_time": "09:27",
+      "end_time": "09:56",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "The author can't grade its own merge.",
+      "visual_summary": "Slide titled 'APPENDIX \u00b7 SEPARATION OF DUTIES \u2014 The author can't grade its own merge.' Top half contrasts 'CODING AGENT' ('Goal: finish this task', green box around 'TASK A + TESTS' while B, C, D remain dark; 'Its self-check passes. It only measures the task it is optimizing. The damage lands in capabilities it never looks at.') against 'INDEPENDENT RISK AGENT' ('Goal: what else could break', inspecting A, B, C, D; 'Reach found: 3 capabilities \u00b7 HIGH \u00b7 HUMAN. Assesses the whole system, with no stake in the task getting merged.'). Bottom half displays four academic/industry research cards: 'SELF-GATES ONE BAD TASK' (Chen et al. 2025), 'SHARED CONTEXT CUTS BOTH WAYS' (Chen et al. 2026 \u2014 6.8 points), 'MODELS FAVOR THEIR OWN WORK' (Panickssery et al. \u00b7 NeurIPS 2024), and 'TRUSTED MONITORING' (Greenblatt et al. 2024).",
+      "ocr_details": [
+        "APPENDIX \u00b7 SEPARATION OF DUTIES",
+        "The author can't grade its own merge.",
+        "CODING AGENT | Goal: finish this task | TASK A + TESTS | B | C | D",
+        "Its self-check passes. It only measures the task it is optimizing. The damage lands in capabilities it never looks at.",
+        "INDEPENDENT RISK AGENT | Goal: what else could break | A | B | C | D",
+        "Reach found: 3 capabilities \u00b7 HIGH \u00b7 HUMAN. Assesses the whole system, with no stake in the task getting merged.",
+        "SELF-GATES ONE BAD TASK: An agent that accepts its own edits by scoring the active task looks stable only because it rejects half the fixes of them. Drop the gate and it breaks other tasks. (CHEN ET AL. 2025 \u00b7 DEEPSWE-MILA 2025)",
+        "SHARED CONTEXT CUTS BOTH WAYS: A rule learned for SQL tasks cut accuracy on a tool-use task by 6.8 points \u2014 before that task ever arrived. (CHEN ET AL. 2026)",
+        "MODELS FAVOR THEIR OWN WORK: LLM evaluators rate their own generations higher, and the bias grows with how well they recognize them. (PANICKSSERY ET AL. 2024 \u00b7 NEURIPS 2024)",
+        "TRUSTED MONITORING: A separate trusted model watches the untrusted model's code and escalates the suspicious cases to a human. (GREENBLATT ET AL. 2024)"
+      ],
+      "structured_reconstruction": "flowchart LR\n    subgraph CodingAgent[Coding Agent - Goal: Finish This Task]\n        TA[Task A + Tests] --> SC[Self-Check Passes]\n    end\n    subgraph RiskAgent[Independent Risk Agent - Goal: What Else Could Break]\n        SYS[System Capabilities A, B, C, D] --> RF[Reach Found: 3 Capabilities -> HIGH \u00b7 HUMAN]\n    end\n    CodingAgent -. vs .- RiskAgent",
+      "spoken_segments": [
+        {
+          "timestamp": "09:27",
+          "text": "So, first of all, one thing I'm hearing, why not, you know, use a coding agent to score themselves, provide their own merge risk? So, there's plenty of papers and tweets out there, basically, just one example, if you do that in the same session,"
+        },
+        {
+          "timestamp": "09:40",
+          "text": "then there is bias there inside the session itself that agents and LLMs love to comply with. And even the harness"
+        },
+        {
+          "timestamp": "09:50",
+          "text": "itself has some bias that you want to counterpart, okay? I suggest you look for some material and you'll find."
+        }
+      ],
+      "alignment_note": "The speaker cites 'plenty of papers' and in-session/harness bias (09:33\u201309:52), pointing visually to the four citation cards along the bottom and the Coding Agent vs. Independent Risk Agent comparison above."
+    },
+    {
+      "scene_index": 19,
+      "start_time": "09:57",
+      "end_time": "11:12",
+      "visual_type": "SLIDE",
+      "screen_title": "Risk lives where triage happens: PR labels.",
+      "visual_summary": "Slide titled 'APPENDIX \u00b7 REAL PRS \u00b7 INTERNAL DOGFOODING \u2014 Risk lives where triage happens: PR labels.' Compares two GitHub PR label sets side-by-side: left 'PR #8146 \u00b7 ENHANCEMENT \u00b7 ROUTER MODEL CONFIG' ('Blast radius: Large', 'Complexity: Low', 'enhancement', 'Potential Damage: Medium', 'Qodo: eligible for approval', 'Risk: Medium'; summary 'One setting, two capabilities reach it. Simple change, recoverable.'; status 'RISK \u00b7 MEDIUM | ELIGIBLE FOR APPROVAL') versus right 'PR #8310 \u00b7 BUG FIX \u00b7 APPROVAL GUARDS' ('Blast radius: Small', 'bug', 'Complexity: High', 'Potential Damage: Medium', 'Risk: Medium'; summary 'Fixes narrowed the reach, but added an ordering dependency.'; status 'RISK \u00b7 MEDIUM | NOT ELIGIBLE YET'). Bottom bar reads: 'Same rating, different shape. Labels re-run every review round; eligibility is re-earned each time. The comment explains why.' (Page marker A3).",
+      "ocr_details": [
+        "APPENDIX \u00b7 REAL PRS \u00b7 INTERNAL DOGFOODING",
+        "Risk lives where triage happens: PR labels.",
+        "PR #8146 \u00b7 ENHANCEMENT \u00b7 ROUTER MODEL CONFIG",
+        "Labels: Blast radius: Large | Complexity: Low | enhancement | Potential Damage: Medium | Qodo: eligible for approval | Risk: Medium",
+        "One setting, two capabilities reach it. Simple change, recoverable.",
+        "RISK \u00b7 MEDIUM | ELIGIBLE FOR APPROVAL",
+        "PR #8310 \u00b7 BUG FIX \u00b7 APPROVAL GUARDS",
+        "Labels: Blast radius: Small | bug | Complexity: High | Potential Damage: Medium | Risk: Medium",
+        "Fixes narrowed the reach, but added an ordering dependency.",
+        "RISK \u00b7 MEDIUM | NOT ELIGIBLE YET",
+        "Same rating, different shape. Labels re-run every review round; eligibility is re-earned each time. The comment explains why.",
+        "A3"
+      ],
+      "structured_reconstruction": "| Attribute | PR #8146 (Enhancement - Router Model Config) | PR #8310 (Bug Fix - Approval Guards) |\n| :--- | :--- | :--- |\n| **Blast Radius** | Large | Small |\n| **Complexity** | Low | High |\n| **Potential Damage** | Medium | Medium |\n| **Overall Risk** | Medium | Medium |\n| **Approval Eligibility** | `Qodo: eligible for approval` | `NOT ELIGIBLE YET` |\n| **Summary** | One setting, two capabilities reach it. Simple change, recoverable. | Fixes narrowed the reach, but added an ordering dependency. |",
+      "spoken_segments": [
+        {
+          "timestamp": "09:57",
+          "text": "The second thing is like how these labels could look like. I got this question a few times. And I suggest not only to put the label of the risk, but actually putting the labels that are the independent"
+        },
+        {
+          "timestamp": "10:10",
+          "text": "orthogonal metrics. It really helps with different type of automation. So this is how it could look like. And then another question is why is the left side, the"
+        },
+        {
+          "timestamp": "10:20",
+          "text": "left example got Qodo eligible for approval and the right side did not. Yeah, the risk is the same but orthogonal are different. Is it because of that? Spoiler,"
+        },
+        {
+          "timestamp": "10:31",
+          "text": "no. So, indeed complexity is high versus low, blast radius large versus small, um but potential damage is medium and I think it's one of the most important by the way"
+        },
+        {
+          "timestamp": "10:40",
+          "text": "metrics out of the three. Um but it's not because of these differences. Because I want to make sure that do not mistake the fact that I think that merge risk"
+        },
+        {
+          "timestamp": "10:50",
+          "text": "is a very important signal with the fact that there should be other signals. For example, were all the rest of the findings being addressed. Doesn't mean like agreeing with"
+        },
+        {
+          "timestamp": "11:00",
+          "text": "everything, but being addressed. Security, AI code review findings and so on. This is by the way the kind of findings and merge risk information that you"
+        },
+        {
+          "timestamp": "11:10",
+          "text": "can get from Qodo. Everything I just presented so far, you can get from Qodo."
+        }
+      ],
+      "alignment_note": "The speaker directly contrasts the left card ('PR #8146', labeled 'Qodo: eligible for approval') with the right card ('PR #8310', 'NOT ELIGIBLE YET') between 10:18 and 10:50, explaining that both share 'Risk: Medium' while differing in Blast Radius and Complexity, and that approval eligibility also depends on addressing other review findings."
+    },
+    {
+      "scene_index": 20,
+      "start_time": "11:13",
+      "end_time": "11:41",
+      "visual_type": "SLIDE",
+      "screen_title": "Every label comes with its reason.",
+      "visual_summary": "Slide titled 'APPENDIX \u00b7 EXPLAINABILITY \u00b7 INTERNAL DOGFOODING \u2014 Every label comes with its reason.' Left side displays a real GitHub PR UI screenshot (`qodo-pantoai-1` comment on a PR with top labels `Risk: Pending`, `Medium: Risk (partial)`, `Medium potential damage`, `Medium complexity`, `Large blast radius`). Inside the `Merge Risk Assessment` comment box: `Medium risk`, one-line summaries for Blast radius (`High \u00b7 2 capabilities`), Behavioral complexity (`Medium \u00b7 Compatibility cases, interacting branches`), and Potential damage (`Medium \u00b7 Recoverable`), followed by three collapsed accordion sections (`Risk overview`, `Risk mitigation`, `Risk analysis report`). Right side lists four numbered callouts (`1 Labels for triage`, `2 One overall rating`, `3 Three factors, each with a reason`, `4 Depth on demand`) and footer `SOURCE: CODIUM-AI/PR-AGENT-PRO \u00b7 RISK AGENT \u00b7 HUSSAM LAWIN`.",
+      "ocr_details": [
+        "APPENDIX \u00b7 EXPLAINABILITY \u00b7 INTERNAL DOGFOODING",
+        "Every label comes with its reason.",
+        "Merge Risk Assessment",
+        "Medium risk",
+        "Blast radius: High \u00b7 2 capabilities",
+        "Behavioral complexity: Medium \u00b7 Compatibility cases, interacting branches",
+        "Potential damage: Medium \u00b7 Recoverable",
+        "> Risk overview",
+        "> Risk mitigation",
+        "> Risk analysis report",
+        "1 Labels for triage: Overall risk and each factor land as PR labels: PR lists and workflows can filter on them.",
+        "2 One overall rating: Medium risk, at a glance.",
+        "3 Three factors, each with a reason: Blast radius High - 2 capabilities; Complexity Medium - interacting branches; Damage Medium - recoverable.",
+        "4 Depth on demand: Overview, mitigation and the full report stay folded.",
+        "SOURCE: CODIUM-AI/PR-AGENT-PRO \u00b7 RISK AGENT \u00b7 HUSSAM LAWIN"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "11:13",
+          "text": "So this is how Qodo looks like, as it's one user interface, we have a few. Basically, Qodo will give you like the general risk and this is in addition to the label of course. And give you like high level, really high level explanation about the blast radius,"
+        },
+        {
+          "timestamp": "11:30",
+          "text": "behavioral complexity, potential damage. And if you open it up, there will be that one sentence that I talked about. And even there is more information that you can get and that helps humans and agents"
+        },
+        {
+          "timestamp": "11:40",
+          "text": "if they want to dig into."
+        }
+      ],
+      "alignment_note": "The speaker describes the general risk rating ('2 One overall rating'), the three factor summaries ('3 Three factors, each with a reason'), and the expandable sections ('4 Depth on demand': Risk overview, Risk mitigation, Risk analysis report) shown in the GitHub PR screenshot."
+    },
+    {
+      "scene_index": 21,
+      "start_time": "11:41",
+      "end_time": "11:42",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "Speaker Webcam View",
+      "visual_summary": "Brief closing cut back to the full-screen webcam view of the speaker as the video ends.",
+      "ocr_details": [],
+      "structured_reconstruction": "",
+      "spoken_segments": [],
+      "alignment_note": "Final visual sign-off frame after the speaker concludes his explanation of the Qodo UI."
+    }
+  ]
+}
