@@ -1,0 +1,950 @@
+{
+  "estimated_duration_seconds": 1641,
+  "scenes": [
+    {
+      "scene_index": 1,
+      "start_time": "00:00",
+      "end_time": "00:11",
+      "visual_type": "SLIDE",
+      "screen_title": "AI Engineer Code Summit \u2014 Title & Sponsor Cards",
+      "visual_summary": "Animated conference title card for AI Engineer Code Summit, transitioning to 'PRESENTED BY Google DeepMind' and a 'PLATINUM SPONSORS' card displaying six sponsor logos on a black background.",
+      "ocr_details": [
+        "AI Engineer Code Summit",
+        "PRESENTED BY Google DeepMind",
+        "PLATINUM SPONSORS",
+        "aws",
+        "Devin",
+        "databricks",
+        "exa",
+        "FACTORY",
+        "Sonar"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [],
+      "alignment_note": "Opening conference bumper plays silently before the speaker takes the stage."
+    },
+    {
+      "scene_index": 2,
+      "start_time": "00:11",
+      "end_time": "00:49",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "Speaker Introduction at Podium",
+      "visual_summary": "George Fraser stands at the AI Engineer Code Summit podium with his laptop open in front of him against a dark blue curtain backdrop, speaking without slides displayed.",
+      "ocr_details": [
+        "AI Engineer Code Summit"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:13",
+          "text": "I'm going to talk to you about the data team. So Fivetran serves data teams. Fivetran and dbt Labs\u2014if you're in the data world, you probably heard earlier this year that these two companies merged, a match made in heaven."
+        },
+        {
+          "timestamp": "00:23",
+          "text": "Now we can move your data and transform it, and we do it for thousands of companies. We've been doing it for over 10 years. This is almost the only job I've ever had\u2014it's the only job after I was a scientist. So we've been doing this for a while."
+        },
+        {
+          "timestamp": "00:34",
+          "text": "But this, like many worlds, is in an era of rapid change. And it's an era of rapid change for us as vendors, but it is also an era of rapid change for engineers who work with data in any way, and for data teams in particular."
+        }
+      ],
+      "alignment_note": "Camera stays on the speaker at the podium as he introduces Fivetran, dbt Labs, and the theme of rapid change for data teams before bringing up his first slide."
+    },
+    {
+      "scene_index": 3,
+      "start_time": "00:49",
+      "end_time": "01:13",
+      "visual_type": "SLIDE",
+      "screen_title": "The new job of the data team is providing context to AI",
+      "visual_summary": "Title slide in picture-in-picture layout showing George Fraser at the podium on the left, conference branding ('AI Engineer Code Summit', 'PRESENTED BY Google DeepMind', 'NOVEMBER 10, 2026 | Fighting Slop'), and Slide 01 on the right with a dark navy background, bold white title text, speaker bio, and headshot.",
+      "ocr_details": [
+        "The new job of the data team is providing context to AI",
+        "George Fraser",
+        "CEO, Fivetran + dbt Labs",
+        "01",
+        "AI Engineer Code Summit",
+        "PRESENTED BY Google DeepMind",
+        "NOVEMBER 10, 2026 | Fighting Slop"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:51",
+          "text": "AI agents are really good at writing SQL queries and making charts, and a lot of the activities of the data team are things that AIs can do."
+        },
+        {
+          "timestamp": "01:02",
+          "text": "But there is good news, which is that data teams have a new job, which is to connect that AI to context."
+        }
+      ],
+      "alignment_note": "The speaker states the core thesis of his talk ('connect that AI to context') directly matching the slide headline 'The new job of the data team is providing context to AI'."
+    },
+    {
+      "scene_index": 4,
+      "start_time": "01:13",
+      "end_time": "02:38",
+      "visual_type": "SLIDE",
+      "screen_title": "Business intelligence is dead. Long live context!",
+      "visual_summary": "Slide 02 with a light cream background, blue bold heading, a quote from a hypothetical Head of Sales on the left, and a browser-style chat UI illustration on the right.",
+      "ocr_details": [
+        "Business intelligence is dead. Long live context!",
+        "\"Give me your 3 best ideas for improving pipeline conversion.\"",
+        "When your head of sales asks their AI assistant this question, can it give a good answer?",
+        "02"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "01:13",
+          "text": "So their old job was business intelligence, but business intelligence is dead. We have artifacts now instead of dashboards. Don't call them dashboards\u2014they are artifacts."
+        },
+        {
+          "timestamp": "01:24",
+          "text": "But this is not just vacuous marketing speak. Something really has changed. A lot of the dashboard work that used to be done by humans really can and should be done by AIs now, and we should probably have more dashboards that are shorter lived because they're so fast to make now. But those dashboards need to give correct answers."
+        },
+        {
+          "timestamp": "01:48",
+          "text": "And not only do we need to build dashboards, but we want to connect autonomous AI agents to data. And those autonomous AI agents have questions as well that they need data-grounded answers to."
+        },
+        {
+          "timestamp": "02:02",
+          "text": "And so we have to ask: how do we make this possible? How do we make it so that your head of sales, when he goes into their AI assistant\u2014Claude or ChatGPT or Slack\u2014and asks, 'Give me your three best ideas for improving pipeline conversion'\u2014people love asking very open-ended questions of AI agents\u2014how do we make sure that it will actually give real, high-quality answers to these kinds of questions?"
+        },
+        {
+          "timestamp": "02:30",
+          "text": "Well, in the last six months a pattern has started to emerge of how to do this well, and we've seen it in a bunch of different tech-forward companies."
+        }
+      ],
+      "alignment_note": "At 02:02\u201302:20, the speaker reads verbatim the prompt shown on the slide ('Give me your 3 best ideas for improving pipeline conversion') and gestures toward the chat assistant illustration."
+    },
+    {
+      "scene_index": 5,
+      "start_time": "02:38",
+      "end_time": "03:46",
+      "visual_type": "SLIDE",
+      "screen_title": "Everyone is building data agents",
+      "visual_summary": "Slide 03 featuring three engineering blog post screenshots on the left (Ramp, Stripe, DoorDash) and corresponding architectural summaries on the right.",
+      "ocr_details": [
+        "Everyone is building data agents",
+        "ramp | Business blog \u2014 Meet Ramp Research: Our Agentic Data Analyst (September 18, 2025)",
+        "Meet Stripe's Knowledge AI Platform",
+        "Blog | Inside Vera, DoorDash's Data Agent",
+        "Ramp Research: Business context from dbt, Looker and Snowflake",
+        "Stripe Kai: Company tools and expertise, available where people work",
+        "DoorDash Vera: Modeled data with business knowledge",
+        "03"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "02:39",
+          "text": "So here are some examples. Ramp, a company a lot of you probably know\u2014they make corporate credit cards and tools connected to that\u2014they have been out ahead in this area for a while. They started doing this last year. What they did is they made an agentic data analyst that is connected to their data, which they model with dbt and store in Snowflake. They made an agentic data analyst that connects to that data."
+        },
+        {
+          "timestamp": "03:13",
+          "text": "Stripe has done something similar. People like to give their analysts fun names\u2014they call it Kai, and it's their knowledge AI agent. You know, I just realized that Kai is an acronym five seconds ago\u2014I put that together. So Kai, similar to Ramp, connects to their data in Stripe's data platform."
+        },
+        {
+          "timestamp": "03:33",
+          "text": "DoorDash has one they call Vera, which again connects to modeled data. DoorDash is actually a big Fivetran customer\u2014Fivetran and dbt. They replicate their data, they model it, and then they connect AI to that modeled data."
+        }
+      ],
+      "alignment_note": "The speaker walks down the three examples on the right ('Ramp Research', 'Stripe Kai', 'DoorDash Vera') while referencing the corresponding blog cards on the left."
+    },
+    {
+      "scene_index": 6,
+      "start_time": "03:46",
+      "end_time": "04:34",
+      "visual_type": "SLIDE",
+      "screen_title": "Even the AI labs",
+      "visual_summary": "Slide 04 with a dark background showcasing two engineering blog cards side by side: OpenAI's in-house data agent on the left and Anthropic's self-service data analytics post on the right, with summaries beneath each.",
+      "ocr_details": [
+        "Even the AI labs",
+        "January 29, 2026 | Engineering \u2014 Inside OpenAI's in-house data agent",
+        "How Anthropic enables self-service data analytics with Claude",
+        "OpenAI: Warehouse queries enriched with company context",
+        "Anthropic: Data foundations, shared definitions and skills",
+        "04"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "03:47",
+          "text": "And it's not just startups\u2014the AI labs are doing the same thing. OpenAI and Anthropic, both longtime Fivetran customers since they set up their first data stack, have both built in-house data agents that connect to their data platforms."
+        },
+        {
+          "timestamp": "04:06",
+          "text": "And they've written about it on their blog, and I encourage you to go read about it as a way to learn about best practices. What all these have in common is that they are connecting their AIs to the same data stack that they built for serving business intelligence. So the same data stack that has been serving humans for years at these companies, they are using as the source of truth for AI agents who have questions about data."
+        }
+      ],
+      "alignment_note": "Speaker points to the OpenAI and Anthropic blog screenshots and encourages the audience to read them for best practices on connecting agents to existing warehouse foundations."
+    },
+    {
+      "scene_index": 7,
+      "start_time": "04:34",
+      "end_time": "06:26",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "AI is a new consumer of the data stack",
+      "visual_summary": "Slide 05 displaying a left-to-right data flow diagram: 'Business systems' feeds into a blue 'Data warehouse or lakehouse' box, which splits out to two consumers on the right: 'Business intelligence' and 'AI agents', with a blue question at the bottom.",
+      "ocr_details": [
+        "AI is a new consumer of the data stack",
+        "Business systems",
+        "Data warehouse or lakehouse",
+        "Business intelligence",
+        "AI agents",
+        "How do we help AI agents navigate the data warehouse?",
+        "05"
+      ],
+      "structured_reconstruction": "flowchart LR\n  BS[Business systems] --> DW[Data warehouse or lakehouse]\n  DW --> BI[Business intelligence]\n  DW --> AI[AI agents]",
+      "spoken_segments": [
+        {
+          "timestamp": "04:34",
+          "text": "It looks kind of like this. AI is, from this point of view, a new consumer of the data stack. You have all of your business systems, you replicate the data into a data warehouse or data lake, and you used to connect your business intelligence tools to that data warehouse\u2014you still do for a little while longer\u2014and now you connect your AI agents to that same data stack, and this turns out to work extremely well."
+        },
+        {
+          "timestamp": "05:01",
+          "text": "One of the funny things about AIs is they are so anthropomorphic\u2014they act a lot like people. And so the very same things that make data work well for people make data work well for AIs. You have to take the data from all the business systems, you want to put it in one database so that you can do joins across systems, and you want to model that data in a way that is specific to your business."
+        },
+        {
+          "timestamp": "05:30",
+          "text": "And modeling is fundamentally an exercise of simplification. You're presenting a simplified view of what is probably some very messy and complicated data that lives in the systems of record. So all of the investments that you've been making to organize your data estate for humans for years are the exact same ones that you want to build on for AIs."
+        },
+        {
+          "timestamp": "05:48",
+          "text": "There are some new things you want to do. AIs can traverse domains that previously were difficult for people. The big one is unstructured data\u2014you can actually do meaningful things with unstructured data with AI, because their ability to speed read is so extraordinary that they can actually go and read like a thousand transcripts of calls with customers who meet certain characteristics and things like that. So there's some new things that you need to do, but there's a lot of existing patterns that work well that you should build on when you want to connect AI to data."
+        }
+      ],
+      "alignment_note": "Speaker gestures from left to right across the diagram, tracing 'Business systems' into 'Data warehouse or lakehouse' and branching to 'Business intelligence' and 'AI agents'."
+    },
+    {
+      "scene_index": 8,
+      "start_time": "06:26",
+      "end_time": "09:02",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "The anti-pattern: an MCP server for every app",
+      "visual_summary": "Slide 06 showing a hub-and-spoke anti-pattern diagram where a blue 'AI assistant' box connects directly via arrows to four separate app MCP boxes ('Salesforce MCP', 'Jira MCP', 'Slack MCP', 'Other app MCPs'), alongside three bullet points explaining why this fails.",
+      "ocr_details": [
+        "The anti-pattern: an MCP server for every app",
+        "AI assistant",
+        "Salesforce MCP",
+        "Jira MCP",
+        "Slack MCP",
+        "Other app MCPs",
+        "The data is messy",
+        "The query \"language\" is terrible (SOQL, JQL, Slack Search)",
+        "You can't join across sources",
+        "06"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Assistant[AI assistant] --> SF[Salesforce MCP]\n  Assistant --> Jira[Jira MCP]\n  Assistant --> Slack[Slack MCP]\n  Assistant --> Other[Other app MCPs]",
+      "spoken_segments": [
+        {
+          "timestamp": "06:26",
+          "text": "Now, what you should not do\u2014and what none of these companies that I just mentioned are doing\u2014is the MCP web approach, where you connect your AI assistant via MCP connections to all of your different systems of record."
+        },
+        {
+          "timestamp": "06:41",
+          "text": "This is a little counterintuitive. You might ask, 'If I want to connect my AI agent to my Salesforce data, shouldn't I connect it to the Salesforce connector?' That sounds like a good idea. I agree. This does not work well."
+        },
+        {
+          "timestamp": "06:55",
+          "text": "And the reason it does not work well: think about a person. If you told an analyst, 'I want you to answer a question about what's happening in our business, and I want you to do it by just logging into all these different systems and clicking around,' they could do it, it would take them like a year, and they would make a lot of mistakes. It's a very error-prone process. Trying to answer questions about data through MCP tools is kind of like that."
+        },
+        {
+          "timestamp": "07:22",
+          "text": "You run into these problems: the data is very messy in these source systems. If you do not have a messy Salesforce, get the hell out of here\u2014I am mad at you if you do not have a messy Salesforce. We have an especially messy Salesforce, though I would not claim to be the champion because that is a contest which has a champion. So the data is very messy. The data in the data warehouse has been cleaned up and organized according to the rules of your business\u2014that's why we have data warehouses\u2014but it is not that way in the systems of record."
+        },
+        {
+          "timestamp": "07:49",
+          "text": "Also, the query languages are terrible. If you ask questions about data to an agent and that agent is connected to these MCP servers, it's going to have to run SOQL queries, which is Salesforce's dumb dialect of SQL. It's going to have to run JQL queries, which is so dumb it's not even a dialect of SQL\u2014if you know JQL, I'm sorry; I know JQL because I wrote our original Jira connector long ago. Or if you connect with the Slack MCP server, all you have is the search terms that you type in the Slack bar. That's your tool for searching through the data. Imagine trying to answer a data question with those query languages."
+        },
+        {
+          "timestamp": "08:25",
+          "text": "And you can't even do joins across sources, right? The data all lives in different systems. So even though it sounds like a good idea to use MCP to solve this problem of getting context for your AI agents, it's actually a terrible idea because it fails in practice."
+        },
+        {
+          "timestamp": "08:38",
+          "text": "MCP tools are still useful\u2014they're useful for taking action, or for retrieving individual records that have just been updated. MCPs are federated, so they have no latency. So they have a role to play in this system, but they are not the way that you should gather context about the world and your business for your AI agents. You should build it on your data stack like all those companies I just mentioned do."
+        }
+      ],
+      "alignment_note": "The speaker walks through the three bullet points beneath 'AI assistant'\u2014messy data, poor query languages ('SOQL, JQL, Slack Search'), and inability to join across sources\u2014corresponding directly to the 'Salesforce MCP', 'Jira MCP', and 'Slack MCP' boxes."
+    },
+    {
+      "scene_index": 9,
+      "start_time": "09:02",
+      "end_time": "11:06",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Database-native AI at Fivetran",
+      "visual_summary": "Slide 07 illustrating Fivetran's internal architecture: three clients on the left ('Slack', 'Claude', 'Support agent') connect through a central blue 'MCP' box into a dark 'Data warehouse' container holding four blue boxes ('Structured data', 'Unstructured data', 'AGENTS schema', 'Embeddings + search indexes'). Below the warehouse, 'Looker' feeds 'Metadata' into 'AGENTS schema'.",
+      "ocr_details": [
+        "Database-native AI at Fivetran",
+        "Conversational analytics and automated support use the same context.",
+        "Slack",
+        "Claude",
+        "Support agent",
+        "MCP",
+        "Data warehouse",
+        "Structured data",
+        "Unstructured data",
+        "AGENTS schema",
+        "Embeddings + search indexes",
+        "Metadata",
+        "Looker",
+        "07"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Slack[Slack] --> MCP[MCP]\n  Claude[Claude] --> MCP\n  Support[Support agent] --> MCP\n  MCP --> DW\n  subgraph DW[Data warehouse]\n    SD[Structured data]\n    UD[Unstructured data]\n    AS[AGENTS schema]\n    ESI[Embeddings + search indexes]\n  end\n  Looker[Looker] -->|Metadata| AS",
+      "spoken_segments": [
+        {
+          "timestamp": "09:02",
+          "text": "And this is how we do it at Fivetran\u2014we've been doing it this way for a couple years. So this is a little diagram of how this actually looks at Fivetran."
+        },
+        {
+          "timestamp": "09:12",
+          "text": "We have several different clients that read the data. We have Slack\u2014actually we have a data bot in Slack like a lot of those companies I mentioned earlier. We have Claude connected directly, so you can ask questions of Claude\u2014I asked a question of Claude on the train on the way over here, and it's still working on it, I don't know the answer yet."
+        },
+        {
+          "timestamp": "09:34",
+          "text": "And you can connect autonomous agents to the same infrastructure. So at Fivetran, our autonomous support agent, which will answer some of your questions if you're a Fivetran user and you ask the right kind of question where the agent can be highly confident that it knows the right answer, will just go ahead and answer your question. And the way it does that is it connects to this very same data stack. The same data stack we originally built to serve BI now supports an autonomous support agent, and it works great."
+        },
+        {
+          "timestamp": "10:04",
+          "text": "They all connect through an MCP server, because MCP is at its bottom a protocol that you just use for connecting external tools of any kind. There's nothing good or bad about MCP, even though I just said don't rely on MCP servers in the previous slide\u2014it's not actually MCP that's the problem there, it's the tools."
+        },
+        {
+          "timestamp": "10:21",
+          "text": "And they connect to our BigQuery data warehouse, which has inside of it a giant dbt model that has been gradually evolved over the last 10 years, that again is the same one that supports our BI tools."
+        },
+        {
+          "timestamp": "10:36",
+          "text": "There are a couple of problems you have to find solutions to in order to bring in the unstructured domain and in order to give the agent a map of the database. You do not just want to connect the agent to the database and then say, 'Go look around and see what you find.' You will not get good answers\u2014we have tried it. You will get better answers than you did six months ago because they are getting better at that, but in general, that is not a good approach. You have to give it some kind of map of the database."
+        }
+      ],
+      "alignment_note": "Speaker maps each box on the slide to Fivetran's production stack: the three client boxes ('Slack', 'Claude', 'Support agent'), the single 'MCP' server bridge, and the BigQuery 'Data warehouse' containing modeled dbt tables plus unstructured data and metadata."
+    },
+    {
+      "scene_index": 10,
+      "start_time": "11:06",
+      "end_time": "12:22",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "AGENTS schema",
+      "visual_summary": "Slide 08 showing a clean tree diagram on a cream background of the AGENTS schema: 'root' at the top pointing to 'dbt_tables', which branches down via dashed lines to 'dbt_columns' and 'dbt_joins'.",
+      "ocr_details": [
+        "AGENTS schema",
+        "root",
+        "dbt_tables",
+        "dbt_columns",
+        "dbt_joins"
+      ],
+      "structured_reconstruction": "flowchart TD\n  root[root] --> dbt_tables[dbt_tables]\n  dbt_tables -.-> dbt_columns[dbt_columns]\n  dbt_tables -.-> dbt_joins[dbt_joins]",
+      "spoken_segments": [
+        {
+          "timestamp": "11:06",
+          "text": "So the way that we recommend that you solve this\u2014there are a lot of vendors that will sell you tools to give you some kind of context catalog to put in front of your database, and I am here to tell you that you do not need any of them."
+        },
+        {
+          "timestamp": "11:22",
+          "text": "Database metadata is a kind of data. Do you know where you could put that metadata about what's in your database? Also in your database. And this is our modest proposal for solving it\u2014it has a website, it's a standard, it's the world's simplest standard, kind of like agents.md but for databases."
+        },
+        {
+          "timestamp": "11:42",
+          "text": "We suggest that a great way to solve this problem\u2014the way that we solve this problem\u2014is you make a special schema in your database called AGENTS. And then you put in a table called root, which literally has a column of markdown blobs that describe the rest of the tables in the AGENTS schema. And the rest of the tables are dependent\u2014I'm going to show you a demo here where it looks like this, but the Fivetran production instance actually has a bunch of metadata from Looker in it, so the tables after the root table are a representation of the Looker model because that's the best source of metadata at Fivetran right now."
+        }
+      ],
+      "alignment_note": "Speaker explains the exact hierarchy shown on screen: starting at 'root' (markdown blobs describing metadata tables) and pointing down to 'dbt_tables', 'dbt_columns', and 'dbt_joins' (noting Fivetran internally mirrors Looker metadata there)."
+    },
+    {
+      "scene_index": 11,
+      "start_time": "12:22",
+      "end_time": "13:51",
+      "visual_type": "SLIDE",
+      "screen_title": "Agents and databases: Besties!",
+      "visual_summary": "Slide 09 on a dark blue background featuring a cartoon illustration of an AI agent robot high-fiving a cylinder database icon, flanked by three complementary bullet points under 'Agents' on the left and three under 'Databases' on the right.",
+      "ocr_details": [
+        "Agents and databases: Besties!",
+        "Agents",
+        "Interprets open-ended questions",
+        "Connects ideas across sources",
+        "Explains findings in plain language",
+        "Databases",
+        "Stores facts over time",
+        "Makes relationships explicit",
+        "Runs repeatable calculations"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "12:22",
+          "text": "And this pattern works extremely well because agents and databases are just like this perfect combination\u2014they have exactly the mirror image of each other's strengths and weaknesses."
+        },
+        {
+          "timestamp": "12:34",
+          "text": "So agents\u2014they are kind of crazy if you're used to deterministic software\u2014they can interpret open-ended questions, which is not really a thing that any other kind of software can do. They can actually exhibit some kind of comprehension of ideas, and they can explain answers back to you in plain language."
+        },
+        {
+          "timestamp": "12:55",
+          "text": "Those are amazing attributes; however, they cannot remember literally anything. They're like the guy in Memento who has to write notes for himself. I don't know if you ever saw that movie\u2014if you haven't, great movie\u2014it's kind of the one that made Christopher Nolan famous. There's probably some Christopher Nolan fan here who's like, 'That is not the one, there was this other movie before it.' So the agents can't remember anything, and they are very non-deterministic."
+        },
+        {
+          "timestamp": "13:21",
+          "text": "Databases are like the exact opposite. They only remember things\u2014they can't do anything else. And so they represent this perfect marriage to agents. You can store the data about your business in there, and then you can also store, in a bunch of little tables in a special schema, a map of the rest of the database that acts as a guide for that agent. And you haven't even had to buy anything you didn't already have if you're a user of the modern data stack."
+        }
+      ],
+      "alignment_note": "Speaker contrasts the left column (agent strengths: open-ended interpretation, synthesis, plain-language explanation) with the right column (database strengths: persistent facts, explicit relationships, deterministic repeatable calculations)."
+    },
+    {
+      "scene_index": 12,
+      "start_time": "13:51",
+      "end_time": "13:55",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "AGENTS schema (transition back)",
+      "visual_summary": "Brief four-second view of Slide 08 ('AGENTS schema') as the speaker clicks backward two slides to return to the Fivetran architecture diagram.",
+      "ocr_details": [
+        "AGENTS schema",
+        "root",
+        "dbt_tables",
+        "dbt_columns",
+        "dbt_joins"
+      ],
+      "structured_reconstruction": "flowchart TD\n  root[root] --> dbt_tables[dbt_tables]\n  dbt_tables -.-> dbt_columns[dbt_columns]\n  dbt_tables -.-> dbt_joins[dbt_joins]",
+      "spoken_segments": [
+        {
+          "timestamp": "13:47",
+          "text": "So I'm going to show you a little demo of\u2014oh, and one last thing about unstructured data, which I showed you in this previous slide."
+        }
+      ],
+      "alignment_note": "Speaker steps backward past Slide 08 to reach Slide 07 in order to discuss unstructured data and vector indexes."
+    },
+    {
+      "scene_index": 13,
+      "start_time": "13:55",
+      "end_time": "14:44",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Database-native AI at Fivetran (Unstructured data focus)",
+      "visual_summary": "Slide 07 revisited, showing the Data warehouse container with 'Unstructured data' and 'Embeddings + search indexes' on the right side of the warehouse diagram.",
+      "ocr_details": [
+        "Database-native AI at Fivetran",
+        "Conversational analytics and automated support use the same context.",
+        "Slack",
+        "Claude",
+        "Support agent",
+        "MCP",
+        "Data warehouse",
+        "Structured data",
+        "Unstructured data",
+        "AGENTS schema",
+        "Embeddings + search indexes",
+        "Metadata",
+        "Looker",
+        "07"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Slack[Slack] --> MCP[MCP]\n  Claude[Claude] --> MCP\n  Support[Support agent] --> MCP\n  MCP --> DW\n  subgraph DW[Data warehouse]\n    SD[Structured data]\n    UD[Unstructured data]\n    AS[AGENTS schema]\n    ESI[Embeddings + search indexes]\n  end\n  Looker[Looker] -->|Metadata| AS",
+      "spoken_segments": [
+        {
+          "timestamp": "13:55",
+          "text": "The unstructured domain, which is kind of new in the world of analytics\u2014usually we didn't really bother with unstructured data if we're just building dashboards because dashboards can't really do anything with unstructured data, but now agents can just read it."
+        },
+        {
+          "timestamp": "14:10",
+          "text": "You need a way to make that unstructured data searchable. And another thing that you do not need to buy is a separate vector database, because all of the major data platforms are now offering built-in vector indexes, and they also work great."
+        },
+        {
+          "timestamp": "14:26",
+          "text": "And it's really convenient to have everything in one database\u2014a theme I will return to again and again. Even if there are other vector indexes that are slightly better, having it all in a single system where you can write hybrid queries is really helpful, as you will see. So use the vector indexes of the database."
+        }
+      ],
+      "alignment_note": "Speaker refers directly to the 'Unstructured data' and 'Embeddings + search indexes' boxes inside the 'Data warehouse' block on Slide 07."
+    },
+    {
+      "scene_index": 14,
+      "start_time": "14:44",
+      "end_time": "16:14",
+      "visual_type": "SLIDE",
+      "screen_title": "DEMO: OpenF1",
+      "visual_summary": "After briefly clicking forward through Slides 08 and 09 (14:44\u201314:46), Slide 10 ('DEMO: OpenF1') appears with a Formula 1 race background photo and two translucent glass boxes overlaying the cars: 'Structured data' (left) and 'Unstructured data' (right).",
+      "ocr_details": [
+        "DEMO: OpenF1",
+        "Structured data: Races, laps, telemetry",
+        "Unstructured data: Rules and glossary, Press conferences"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "14:47",
+          "text": "So I'm going to give you a little demo of how we can actually put this together. And we need a use case\u2014I'm not actually going to show you Fivetran's internal data, which is all very large and would take a long time to explain; I'd have to onboard you to the company first."
+        },
+        {
+          "timestamp": "15:02",
+          "text": "Instead, I'm going to give a demo of some data from F1. Hopefully there's some F1 fans in the audience who can ask questions. There we go\u2014there's always a couple."
+        },
+        {
+          "timestamp": "15:15",
+          "text": "And the F1 dataset is really nice because, first of all, there's a great public data portal that has all of the F1 data. It's very detailed\u2014it has even things like telemetry of where each car is at each moment in time. So it's a meaty structured dataset, but then it also has an unstructured domain: there's the rules of F1 and a glossary of all the terminology, which is on the F1 website, which we're also going to ingest to the database."
+        },
+        {
+          "timestamp": "15:44",
+          "text": "Fun fact: you can put unstructured text in SQL databases. Unless you are in 1975 and you're using Oracle from 1975, you can put giant blobs of text in databases\u2014they are great at that now. Sometimes people seem to think that anytime you have a file or a long string of text you got to put it over in S3 or something. Not so\u2014text columns work great. So we're going to put that unstructured data right in the same database. And we also have the transcripts of the press conferences. So it's a nice meaty dataset, but it's something everyone knows something about\u2014everyone knows what cars are and what races are."
+        }
+      ],
+      "alignment_note": "Speaker introduces the two data domains depicted in the two glass overlay cards: structured telemetry/race data on the left and unstructured F1 rules, glossary, and press conference transcripts on the right."
+    },
+    {
+      "scene_index": 15,
+      "start_time": "16:14",
+      "end_time": "18:30",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "The complete system, from API to agent",
+      "visual_summary": "End-to-end architecture diagram across four columns ('Sources', 'Fivetran', 'dbt defines the data workflow', 'Experience'): OpenF1 APIs and Documents flow through Fivetran connectors into 'Source tables', which branch via dbt into 'Normalized models' -> 'AGENTS context' and 'Incremental passages' -> 'Embeddings + indexes'. On the right, 'F1 Analyst data agent' uses a 'System prompt' and connects to 'Evals: 100 questions', which feeds 'BigQuery eval results' inside the warehouse.",
+      "ocr_details": [
+        "The complete system, from API to agent",
+        "Sources",
+        "OpenF1 APIs: Races, laps, telemetry",
+        "Documents: Rules, glossary, transcripts",
+        "Fivetran",
+        "OpenF1 connector",
+        "Documents connector",
+        "dbt defines the data workflow",
+        "Source tables",
+        "Normalized models",
+        "AGENTS context",
+        "Incremental passages",
+        "Embeddings + indexes",
+        "BigQuery eval results",
+        "Experience",
+        "F1 Analyst data agent",
+        "System prompt",
+        "Evals: 100 questions"
+      ],
+      "structured_reconstruction": "flowchart LR\n  subgraph Sources\n    API[OpenF1 APIs: Races, laps, telemetry]\n    Docs[Documents: Rules, glossary, transcripts]\n  end\n  subgraph Fivetran\n    OC[OpenF1 connector]\n    DC[Documents connector]\n  end\n  subgraph Warehouse[dbt defines the data workflow]\n    ST[Source tables]\n    NM[Normalized models]\n    AC[AGENTS context]\n    IP[Incremental passages]\n    EI[Embeddings + indexes]\n    BER[BigQuery eval results]\n  end\n  subgraph Experience\n    Agent[F1 Analyst data agent / System prompt]\n    Evals[Evals: 100 questions]\n  end\n  API --> OC --> ST\n  Docs --> DC --> ST\n  ST --> NM --> AC\n  ST --> IP --> EI\n  AC <--> Agent\n  EI <--> Agent\n  Agent --> Evals --> BER",
+      "spoken_segments": [
+        {
+          "timestamp": "16:14",
+          "text": "So our sources are there on the left: we have the OpenF1 API which has all the structured data, and we have the F1 website which has all of the unstructured domain and all the transcripts of all the post-match press conferences."
+        },
+        {
+          "timestamp": "16:36",
+          "text": "And then we're going to use Fivetran to write and run a couple of connectors that replicate all this data. So I\u2014and by I, I mean my friend Codex\u2014made two connectors using the Fivetran Connector SDK, which is a way to write the capture portion of a Fivetran connector that you can then run on the Fivetran platform. It reflects all the lessons that we've learned over the years about how to make great connectors in a nice Python API. And I recommend that you don't use it\u2014I recommend that you just have your AI agent use it with our Connector SDK skill, and it will write you beautiful connectors to any data source you desire."
+        },
+        {
+          "timestamp": "17:14",
+          "text": "And that lands all the data in BigQuery in this demo\u2014I used BigQuery\u2014in a bunch of source tables. And then we use dbt to model that data. The data comes out of the API in a little bit of a funky format\u2014APIs are often kind of funky\u2014and so we have to normalize the data some to make it easy for the agent to navigate and understand."
+        },
+        {
+          "timestamp": "17:35",
+          "text": "And that's where we do our vectorization. So we just use a regular dbt model in the data warehouse to incrementally vectorize the unstructured domain so that we can search it."
+        },
+        {
+          "timestamp": "17:47",
+          "text": "And then we're going to use a Gemini agent just because it was convenient when I set this up to set it up in Google Cloud, but you could use anything\u2014it could be your own agent, it could be Claude, it could be ChatGPT. None of these components are really proprietary; this is really just a pattern of how you put these things together. And the system prompt of that agent just says, 'Go look at agents.root and you'll find out everything else you need to know there.' So as the data in the database evolves, the agent is automatically going to pick up those changes because its system prompt is like one line."
+        },
+        {
+          "timestamp": "18:20",
+          "text": "And then we have a bunch of evals. All agentic systems need evals\u2014they're the equivalent of performance benchmarks. These are just questions that have known correct answers, and they're used to make sure you don't break it after you build it in the first place."
+        }
+      ],
+      "alignment_note": "Speaker walks sequentially from left to right across the four columns of the diagram: 'Sources', 'Fivetran' connectors, the 'dbt defines the data workflow' BigQuery container, and 'Experience' ('F1 Analyst data agent' and 'Evals: 100 questions')."
+    },
+    {
+      "scene_index": 16,
+      "start_time": "18:30",
+      "end_time": "18:47",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "Connector: sync the OpenF1 API",
+      "visual_summary": "Code slide displaying Python excerpts from 'connectors/openf1/connector.py' showing an HTTP request to OpenF1 API, Fivetran SDK row upserts, and state checkpointing.",
+      "ocr_details": [
+        "Connector: sync the OpenF1 API",
+        "connectors/openf1/connector.py (selected excerpts)",
+        "Fetch API records. Upsert typed rows. Checkpoint progress."
+      ],
+      "structured_reconstruction": "# OpenF1 API client\nr = requests.get(\n    \"https://api.openf1.org/v1/\" + endpoint, params=params, timeout=180\n)\nr.raise_for_status()\nrows = r.json()\n\n# Fivetran SDK ingestion\nfor raw in rows:\n    row = typed_row(endpoint, raw)\n    op.upsert(table=endpoint, data=row)\n\nstate[\"completed\"][token] = generation\nop.checkpoint(state)",
+      "spoken_segments": [
+        {
+          "timestamp": "18:32",
+          "text": "So a quick whirlwind tour of what these pieces look like. This is a little snippet of the connector: it calls the APIs, it interprets the responses, it sticks the rows into the destination."
+        }
+      ],
+      "alignment_note": "Speaker summarizes the three sections shown in the Python excerpt: requests.get API call, op.upsert ingestion loop, and op.checkpoint state saving."
+    },
+    {
+      "scene_index": 17,
+      "start_time": "18:47",
+      "end_time": "19:26",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "dbt: prepare passages for search",
+      "visual_summary": "Code slide displaying a Jinja-templated dbt SQL model ('models/documents/glossary_sections.sql') configured for incremental merge materialization, a post-hook to ensure the document index, and embedding generation.",
+      "ocr_details": [
+        "dbt: prepare passages for search",
+        "models/documents/glossary_sections.sql",
+        "Preserve passage boundaries. Embed new text. Merge by document and position."
+      ],
+      "structured_reconstruction": "{{ config(materialized='incremental',\n          incremental_strategy='merge',\n          unique_key=['document_id', 'position'],\n          on_schema_change='append_new_columns',\n          full_refresh=false,\n          post_hook=\"{{ ensure_document_index() }}\") }}\n\nselect\n    document_id,\n    position,\n    text,\n    section,\n    _fivetran_synced,\n    [embedding_fn]('embed_text')(text) as embedding\nfrom {{ source('documents', 'glossary_sections') }}\n{% if is_incremental() %}\nwhere _fivetran_synced > (\n    select coalesce(max(_fivetran_synced), timestamp('1970-01-01'))\n    from {{ this }}\n)\n{% endif %}",
+      "spoken_segments": [
+        {
+          "timestamp": "18:48",
+          "text": "This is an example of what a dbt model looks like. If you are not a dbt user, dbt models are basically just SQL queries with some little sort of pragmas in Jinja blocks that tell things like how to turn this into a data pipeline."
+        },
+        {
+          "timestamp": "19:07",
+          "text": "And you can see that what we're basically saying here is I want to vectorize the text of the F1 glossary into embeddings, and then another part of the dbt model says please create a vector index so that I can search this thing."
+        }
+      ],
+      "alignment_note": "Speaker points out the Jinja config block ('{{ config(...) }}'), the incremental embedding generation expression for the F1 glossary, and the 'post_hook=\"{{ ensure_document_index() }}\"' line that ensures the vector index."
+    },
+    {
+      "scene_index": 18,
+      "start_time": "19:26",
+      "end_time": "19:46",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "An eval: check a grounded racing answer",
+      "visual_summary": "Code slide showing a Python dictionary entry from 'evals/questions.py' defining a 10-choice structured evaluation question about Nico Hulkenberg's position gain at the 2025 British Grand Prix.",
+      "ocr_details": [
+        "An eval: check a grounded racing answer",
+        "evals/questions.py",
+        "Shuffle the choices, ask F1 Analyst, then check its returned letter."
+      ],
+      "structured_reconstruction": "    {\n        'id': '04_hulkenberg_gain',\n        'category': 'structured',\n        'question': (\n            'How many positions did Nico Hulkenberg gain from his '\n            'starting-grid position to his classified finish in the '\n            '2025 British Grand Prix?'\n        ),\n        'choices': [\n            '10', '11', '12', '13', '14',\n            '15', '16', '17', '18', '19',\n        ],\n        'answer': '16',\n    },",
+      "spoken_segments": [
+        {
+          "timestamp": "19:26",
+          "text": "And then the evals look like this: they're just a bunch of questions in a simple bit of Python code that runs in CI that have correct answers. I set it up as like 10 options and then one of them is correct. There's multiple ways people do evals, but this works well for this demonstration."
+        }
+      ],
+      "alignment_note": "Speaker explains the 10-option multiple-choice structure visible in 'choices' ('10' through '19') and the expected ground-truth 'answer': '16'."
+    },
+    {
+      "scene_index": 19,
+      "start_time": "19:46",
+      "end_time": "20:42",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "SQL and hybrid search",
+      "visual_summary": "Code slide presenting a BigQuery SQL query that combines 'vector_search' (with 'ai.generate_embedding' and lexical search parameters) over 'f1.transcript_passages' with relational joins to 'f1.transcripts' and 'f1.meetings' filtered to 2025 post-race conferences.",
+      "ocr_details": [
+        "SQL and hybrid search",
+        "2025 post-race comments about tyre degradation"
+      ],
+      "structured_reconstruction": "select\n    m.meeting_name, t.title, t.source_url,\n    p.speaker_name, p.text\nfrom vector_search(\n    table `f1.transcript_passages`, 'embedding',\n    query => ai.generate_embedding(\n        'tyre degradation',\n        connection_id => 'us.f1_document_embeddings',\n        endpoint => 'gemini-embedding-2').result,\n    lexical_search_columns => ['text'],\n    lexical_search_query_value => 'tyre degradation',\n    top_k => 100, distance_type => 'COSINE'\n) as p\njoin `f1.transcripts` as t\n  on p.base.document_id = t.document_id\njoin `f1.meetings` as m\n  on t.meeting_key = m.meeting_key\nwhere t.conference_type = 'post-race'\n  and m.year = 2025\norder by p.distance, t.document_id, p.base.position\nlimit 5;",
+      "spoken_segments": [
+        {
+          "timestamp": "19:47",
+          "text": "And then the agent is going to write queries that look like this. This is a fun example of a query because we're trying to find out what did people say about tire problems in 2025. It's hybrid\u2014it has both structured and unstructured elements."
+        },
+        {
+          "timestamp": "20:03",
+          "text": "A lot of the questions that people ask and agents ask end up having one predicate that's like an unstructured search looking for content about a topic, and that's what you see higher up there in the vector_search function, which is just the BigQuery function for doing vector search\u2014and all of the major data platforms have this now."
+        },
+        {
+          "timestamp": "20:20",
+          "text": "And then at the bottom it says, 'Okay, I want post-race transcripts and I want them from 2025.' So that's a structured predicate, and that's a very common pattern. One of the advantages of putting everything in one database is it's very easy to do stuff like this."
+        }
+      ],
+      "alignment_note": "Speaker points to the upper 'vector_search' block for unstructured semantic/lexical search on 'tyre degradation' and the lower 'where t.conference_type = \"post-race\" and m.year = 2025' clause for structured filtering."
+    },
+    {
+      "scene_index": 20,
+      "start_time": "20:42",
+      "end_time": "21:30",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "The same system, seen as tables",
+      "visual_summary": "Entity-relationship diagram grouped into three columns: 'SOURCE' ('f1_openf1 + f1_documents'), 'NORMALIZED' ('f1'), and 'AGENTS' ('agents'). The AGENTS schema shows exact table schemas for 'dbt_tables', 'dbt_columns', and 'dbt_joins'.",
+      "ocr_details": [
+        "The same system, seen as tables",
+        "SOURCE (f1_openf1 + f1_documents): drivers, laps, location, pit, position, race_control, session_result",
+        "NORMALIZED (f1): session_entries, session_result, stints, intervals, team_radio, laps, car_data",
+        "AGENTS (agents): dbt_tables (string table_name, string description, array primary_key, string row_filter), dbt_columns (string table_name, string column_name, string column_type, string description), dbt_joins (string join_name, string from_table, string to_table, string join_type, string sql_express...)"
+      ],
+      "structured_reconstruction": "erDiagram\n  SOURCE_drivers ||--o{ SOURCE_laps : \"\"\n  SOURCE_drivers ||--o{ SOURCE_location : \"\"\n  SOURCE_drivers ||--o{ SOURCE_pit : \"\"\n  SOURCE_drivers ||--o{ SOURCE_position : \"\"\n  SOURCE_drivers ||--o{ SOURCE_race_control : \"\"\n  SOURCE_drivers ||--o{ SOURCE_session_result : \"\"\n  NORMALIZED_session_entries ||--o{ NORMALIZED_session_result : \"\"\n  NORMALIZED_session_entries ||--o{ NORMALIZED_stints : \"\"\n  NORMALIZED_session_entries ||--o{ NORMALIZED_intervals : \"\"\n  NORMALIZED_session_entries ||--o{ NORMALIZED_team_radio : \"\"\n  NORMALIZED_session_entries ||--o{ NORMALIZED_laps : \"\"\n  NORMALIZED_session_entries ||--o{ NORMALIZED_car_data : \"\"\n  AGENTS_dbt_tables {\n    string table_name\n    string description\n    array primary_key\n    string row_filter\n  }\n  AGENTS_dbt_columns {\n    string table_name\n    string column_name\n    string column_type\n    string description\n  }\n  AGENTS_dbt_joins {\n    string join_name\n    string from_table\n    string to_table\n    string join_type\n    string sql_expression\n  }\n  AGENTS_dbt_tables ||--o{ AGENTS_dbt_columns : \"\"\n  AGENTS_dbt_tables ||--o{ AGENTS_dbt_joins : \"\"",
+      "spoken_segments": [
+        {
+          "timestamp": "20:42",
+          "text": "This is what it looks like as tables. The schemas are reasonably large, so this is kind of a zoomed-in view of pieces of the schemas. But basically, you've got a source schema\u2014that's what comes out of the connectors. You've got a normalized schema\u2014that's what dbt produces, that's the one that has the vectorization and indexes on it."
+        },
+        {
+          "timestamp": "21:01",
+          "text": "And then you have an AGENTS schema, which is just three tables in this example: it's just tables, joins, and columns\u2014which is basically just descriptions of what's in the normalized tables that get described, descriptions of what's in the columns, and how to join these things together. If you tell the agent those three things, it will take you a long way. We're still experimenting with what is the best amount of information to give the agent in order to make this work well\u2014it's still kind of an open question\u2014but it doesn't take much."
+        }
+      ],
+      "alignment_note": "Speaker walks left to right across the three schema columns: 'SOURCE', 'NORMALIZED', and 'AGENTS' ('dbt_tables', 'dbt_columns', 'dbt_joins')."
+    },
+    {
+      "scene_index": 21,
+      "start_time": "21:30",
+      "end_time": "21:46",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "github.com/fivetran/f1-demo",
+      "visual_summary": "Slide showing the public GitHub repository link 'github.com/fivetran/f1-demo', the build effort '~5 hours of total human time', and a four-row technology stack table with vendor logos.",
+      "ocr_details": [
+        "github.com/fivetran/f1-demo",
+        "~5 hours of total human time",
+        "Connectors | Fivetran",
+        "Transformation | dbt",
+        "Database | BigQuery",
+        "Agent | Gemini Enterprise"
+      ],
+      "structured_reconstruction": "| Layer | Tool |\n| --- | --- |\n| Connectors | Fivetran |\n| Transformation | dbt |\n| Database | BigQuery |\n| Agent | Gemini Enterprise |",
+      "spoken_segments": [
+        {
+          "timestamp": "21:30",
+          "text": "And I think I spent about five hours in total building this thing. I spent about two hours building it without really looking at it, then I gave the talk once, and then I went back and looked at the code and I was like, 'Oh man, this needs a little architecture,' and I spent about another three hours cleaning it up."
+        }
+      ],
+      "alignment_note": "Speaker cites the '~5 hours of total human time' figure displayed below the GitHub URL."
+    },
+    {
+      "scene_index": 22,
+      "start_time": "21:46",
+      "end_time": "21:58",
+      "visual_type": "SLIDE",
+      "screen_title": "Let's ask some questions!",
+      "visual_summary": "Blue Keynote slide reading 'Let's ask some questions!' with a white 'link' button; at 21:50 the speaker exits full-screen slideshow mode into the macOS Keynote editor window to click the link.",
+      "ocr_details": [
+        "Let's ask some questions!",
+        "link"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "21:48",
+          "text": "So let's ask some questions of our friend, the data agent here. Uh, where's my cursor?"
+        }
+      ],
+      "alignment_note": "Speaker exits presentation mode to locate his cursor and open the live demo link in Chrome."
+    },
+    {
+      "scene_index": 23,
+      "start_time": "21:58",
+      "end_time": "23:22",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "Gemini Enterprise \u2014 F1 Analyst Setup & Wi-Fi Recovery",
+      "visual_summary": "Speaker switches to Google Chrome ('Gemini Enterprise' at business.gemini.google) showing the 'F1 Analyst' agent. Clicking to open a new chat triggers a 'No internet' Chrome dinosaur screen (22:28\u201322:50); he connects via iPhone hotspot, encounters an initial 'HTTP Error 400' / 'Something went wrong' error, and types a live prompt into 'Ask F1 Analyst'.",
+      "ocr_details": [
+        "Gemini Enterprise",
+        "F1 Analyst",
+        "No internet \u2014 Press space to play",
+        "Agent failed with error: ADK request failed: HTTP Error 400: Invalid request: content cannot be empty.",
+        "Something went wrong while answering your question. Please try again later.",
+        "who is the most improved driver this year?"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "22:00",
+          "text": "So this is what it looks like in Gemini. This is just Google Gemini's basic interface. Like I said, you could do this with any\u2014whoops, come here. This is my little F1 Analyst agent. And why did it disappear? The curse of demos."
+        },
+        {
+          "timestamp": "22:34",
+          "text": "Oh, I'm not on the Wi-Fi. That's why. Slight problem. All right, we're going to use my iPhone as a hotspot here. Is there conference Wi-Fi here? What is it?"
+        },
+        {
+          "timestamp": "23:01",
+          "text": "Oh, you know what? Oh, that's right there. Okay, cool. I think my phone might be getting the job done here. Yeah, yeah. For some reason Gemini has been giving me error messages today, but it is working. So let's say: 'who is the most improved driver this year?' All right."
+        }
+      ],
+      "alignment_note": "Speaker troubleshoots his laptop's dropped Wi-Fi connection (visible via Chrome's 'No internet' screen), tethers to his phone, and submits the live query."
+    },
+    {
+      "scene_index": 24,
+      "start_time": "23:22",
+      "end_time": "24:03",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "F1 Analyst \u2014 Reasoning Trace & Metric Clarification",
+      "visual_summary": "Gemini Enterprise streams the 'F1 Analyst' thinking trace: 'Analyzing request', 'Content retrieved: Retrieved context from 30 tables', 'Determining the \"Most Improved Driver\"', and 'Running a query' to probe seasons. It then responds with four numbered definitions of 'most improved driver' and asks the user to pick one.",
+      "ocr_details": [
+        "F1 Analyst",
+        "Analyzing request \u2014 Retrieving context for 30 tables",
+        "Content retrieved \u2014 Retrieved context from 30 tables",
+        "Determining the \"Most Improved Driver\"",
+        "Running a query \u2014 Query execution completed",
+        "\"Most improved driver\" can be measured in several ways across the dataset. Could you please clarify how you would like to evaluate improvement for the 2025 season?",
+        "1. Year-Over-Year Points Increase: Greatest increase in championship points earned from 2024 to 2025.",
+        "2. Year-Over-Year Championship Position Improvement: Largest jump in championship standings from 2024 to 2025.",
+        "3. Race Positions Gained (Grid vs. Finish): Most positions gained on track on average from starting grid to finishing position in 2025.",
+        "4. Average Finishing Position Improvement: Biggest improvement in average classified finishing position between 2024 and 2025."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "23:27",
+          "text": "Let's see what it's got. So you can see the thinking trace of this thing. And the first thing it does\u2014because this is what we told it to do\u2014is it looks at the three tables in the AGENTS schema, and that tells it about the 30 tables in the normalized schema."
+        },
+        {
+          "timestamp": "23:43",
+          "text": "And then it's thinking about how to interpret that. It does a little reconnaissance query to understand what's in the database\u2014that's what that was\u2014which is a common thing for it to do. It'll often do these little queries to kind of probe and find out what's in there."
+        },
+        {
+          "timestamp": "23:58",
+          "text": "And let's say it wants us to clarify the question. Let's say it's race positions gained, all right?"
+        }
+      ],
+      "alignment_note": "Speaker narrates the live collapsible thinking trace ('Retrieving context for 30 tables' and 'Running a query') and selects option 3 ('Race Positions Gained') in response to the agent's clarification prompt."
+    },
+    {
+      "scene_index": 25,
+      "start_time": "24:03",
+      "end_time": "24:45",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "F1 Analyst \u2014 Multi-Join SQL Execution",
+      "visual_summary": "Speaker submits 'Race Positions Gained'. The agent expands a long thinking trace showing BigQuery SQL generation with multiple joins across 'f1.session_result', 'f1.starting_grid', 'f1.sessions', 'f1.meetings', and 'f1.drivers', executes the query, and begins streaming the narrative answer.",
+      "ocr_details": [
+        "Running a query",
+        "FROM `f1.session_result` AS sr",
+        "JOIN `f1.starting_grid` AS sg",
+        "JOIN `f1.sessions` AS s",
+        "JOIN `f1.meetings` AS m",
+        "JOIN `f1.drivers` AS d",
+        "Query execution completed",
+        "Ambiguity Approach to Determining \"Race Positions Gained (Grid vs. Finish)\" for the 2025 Season",
+        "Among regular drivers in the 2024 season, Lance Stroll (+3.50 average positions gained across 4 races) and Sergio Perez (+1.37 average across 14 races, with a season-high +11) led the field in net positions gained from their starting grid to final race finish."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "24:09",
+          "text": "And it's thinking again, and it's going to write probably a more complicated query this time."
+        },
+        {
+          "timestamp": "24:22",
+          "text": "And there's our longer query\u2014lots of joins in there. These look a lot like the queries that human analysts write. That's what happens when you have a big schema. And let's see."
+        }
+      ],
+      "alignment_note": "Speaker highlights the multi-join BigQuery SQL query visible inside the agent's 'Running a query' trace block before the result table renders."
+    },
+    {
+      "scene_index": 26,
+      "start_time": "24:45",
+      "end_time": "25:22",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "F1 Analyst \u2014 Positions Gained Result Table & Chart",
+      "visual_summary": "Gemini Enterprise renders a 10-row BigQuery SQL result table ('query result for positions gained (2024)') and a horizontal bar chart below it ('Average Positions Gained (Grid vs. Finish)'). At 25:15, the speaker scrolls down to reveal 'Top Net Gainers' and 'Single-Race Overtakes' highlights.",
+      "ocr_details": [
+        "Here is the query result for positions gained (2024):",
+        "driver_name | team_name | races | avg_positions_gained | total_positions_gained | total_points | avg_grid_pos",
+        "1: Lance STROLL | Aston Martin | 4 | 3.50 | 14 | 11.0 | 14.50",
+        "2: Sergio PEREZ | Red Bull Racing | 14 | 1.36 | 19 | 152.0 | 10.50",
+        "Average Positions Gained (Grid vs. Finish)",
+        "Top Net Gainers: Sergio Perez led all drivers in total positions gained (+19 over 14 races)..."
+      ],
+      "structured_reconstruction": "| # | driver_name | team_name | races | avg_positions_gained | total_positions_gained | total_points | avg_grid_pos |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | Lance STROLL | Aston Martin | 4 | 3.50 | 14 | 11.0 | 14.50 |\n| 2 | Sergio PEREZ | Red Bull Racing | 14 | 1.36 | 19 | 152.0 | 10.50 |\n| 3 | Esteban OCON | Alpine | 14 | 1.14 | 16 | 23.0 | 14.57 |\n| 4 | Pierre GASLY | Alpine | 14 | 1.00 | 14 | 26.0 | 13.57 |\n| 5 | Kevin MAGNUSSEN | Haas F1 Team | 13 | 1.00 | 13 | 16.0 | 13.85 |\n| 6 | Zhou GUANYU | Kick Sauber | 14 | 0.86 | 12 | 4.0 | 17.36 |\n| 7 | Nico HULKENBERG | Haas F1 Team | 14 | 0.64 | 9 | 41.0 | 10.86 |\n| 8 | Valtteri BOTTAS | Kick Sauber | 14 | 0.64 | 9 | 0.0 | 16.43 |\n| 9 | Alexander ALBON | Williams | 14 | 0.57 | 8 | 12.0 | 13.71 |\n| 10 | Yuki TSUNODA | RB | 14 | 0.50 | 7 | 30.0 | 12.00 |",
+      "spoken_segments": [
+        {
+          "timestamp": "24:43",
+          "text": "There we go. So the most improved driver by this metric is Lance Stroll. I am not an F1 nerd, so I don't actually know a lot about F1\u2014I chose this because it's such a good dataset."
+        },
+        {
+          "timestamp": "25:00",
+          "text": "[Audience member: He's like the worst driver.] Is he? But most improved, right? Like that often is the worst. It's like your fastest-growing product, right? Is always kind of a questionable endorsement, right? And that poor guy has gone way down."
+        }
+      ],
+      "alignment_note": "Speaker reads the top row ('Lance STROLL', avg_positions_gained 3.50, avg_grid_pos 14.50) from the rendered table and laughs with an audience member about why starting far back on the grid makes 'positions gained' favor struggling drivers."
+    },
+    {
+      "scene_index": 27,
+      "start_time": "25:22",
+      "end_time": "25:42",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Toughest corners \u2014 Saved Conversation",
+      "visual_summary": "Speaker clicks a previously saved chat ('Toughest corners') in the left sidebar. The main pane displays a Markdown table answering 'What are the toughest corners this season?' combining driver quotes from 2025/2026 press conference transcripts with clickable original transcript links.",
+      "ocr_details": [
+        "Toughest corners",
+        "What are the toughest corners this season?",
+        "Corner | Why It Is Challenging | Speaker | Original F1 Transcript URL",
+        "Monaco (Turns 5 / 6...) | ... | Charles LECLERC | Monaco GP Transcript",
+        "Montreal (Circuit Gilles-Villeneuve - Turn 8 & Turn 10) | Bumpy curbs trigger hard braking into the Turn 10 hairpin, while severe offline bumps at Turn 8 cause straight-line braking instability | Alex ALBON | Canadian GP Post-Qualifying",
+        "Barcelona (Circuit de Barcelona-Catalunya - Turn 3) | Very intense load through the high-speed right-hander stresses front-left tires, leading to thermal loss and instability entering Turn 4 | Lewis HAMILTON | Spanish GP Transcript",
+        "Corner Demands Under 2026 Regulations"
+      ],
+      "structured_reconstruction": "| Corner | Why It Is Challenging | Speaker | Original F1 Transcript URL |\n| --- | --- | --- | --- |\n| Monaco (Turns 5 / 6) | Slow-speed bumpy corners where drivers \"grind at the limit\" without run-off | Charles LECLERC | Monaco GP Transcript |\n| Montreal (Circuit Gilles-Villeneuve - Turn 8 & Turn 10) | Bumpy curbs trigger hard braking into the Turn 10 hairpin, while severe offline bumps at Turn 8 cause straight-line braking instability | Alex ALBON | Canadian GP Post-Qualifying |\n| Barcelona (Circuit de Barcelona-Catalunya - Turn 3) | Very intense load through the high-speed right-hander stresses front-left tires, leading to thermal loss and instability entering Turn 4 | Lewis HAMILTON | Spanish GP Transcript |",
+      "spoken_segments": [
+        {
+          "timestamp": "25:21",
+          "text": "And I've got zillions more examples of questions here I asked recently. So, you know, I asked it like, 'What are the toughest corners this season?' and it'll go and it'll look at the actual crash data and the press conference transcripts and say which are the hardest corners."
+        }
+      ],
+      "alignment_note": "Speaker opens the 'Toughest corners' thread from the history sidebar to demonstrate unstructured press conference retrieval with citations."
+    },
+    {
+      "scene_index": 28,
+      "start_time": "25:42",
+      "end_time": "26:20",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "Handsomest F1 driver \u2014 Saved Conversation",
+      "visual_summary": "Speaker clicks the 'Handsomest F1 driver' chat in the left sidebar. The screen shows the initial prompt ('Who is the handsomest F1 driver?'), the agent's refusal noting the database only contains objective metrics, the user's follow-up ('c'mon there must be something in the press conferences.'), and the agent's answer quoting Lewis Hamilton describing Charles Leclerc in the 2025 Australian Grand Prix Thursday press conference alongside the underlying BigQuery result row.",
+      "ocr_details": [
+        "Handsomest F1 driver",
+        "Who is the handsomest F1 driver?",
+        "The database contains objective Formula 1 telemetry, race results, standings, and regulations, so there is no metric or ranking for \"handsomest\" driver.",
+        "c'mon there must be something in the press conferences.",
+        "While attractiveness isn't an official metric, in the 2025 Australian Grand Prix Thursday press conference, Lewis Hamilton praised his Ferrari teammate Charles Leclerc...",
+        "\"Beside me, great hair? No, I mean, he's a good looking lad, you know.\" \u2014 Lewis Hamilton",
+        "Here is the query result for search press conferences:"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "25:42",
+          "text": "And I asked it who the handsomest F1 driver was\u2014very important question. At first it refused to answer, which I think is AI safety run amok. And then I really had to push it, and it said Charles Leclerc, which we all know is the correct answer."
+        },
+        {
+          "timestamp": "26:02",
+          "text": "So you can see it has structured data, it has unstructured data. It's ultimately a very simple pattern, and as the AI models have gotten smarter, this pattern has worked better and better. This way of connecting AI to data works better the smarter the models get, because you're really putting them in charge rather than trying to hamstring them with some elaborate, over-engineered context assistant."
+        }
+      ],
+      "alignment_note": "Speaker points to the initial refusal message, the follow-up prompt nudging it to check press conferences, and the retrieved Lewis Hamilton quote about Charles Leclerc with its BigQuery source row."
+    },
+    {
+      "scene_index": 29,
+      "start_time": "26:20",
+      "end_time": "26:47",
+      "visual_type": "SLIDE",
+      "screen_title": "Your data team should own your context",
+      "visual_summary": "Speaker switches back to Keynote (briefly passing the blue 'Let's ask some questions!' slide at 26:20\u201326:26) and lands on the final takeaway slide inside the Keynote editor window: white background with bold dark heading and three takeaway bullets.",
+      "ocr_details": [
+        "Your data team should own your context",
+        "Use standard components: SQL, database, skills, MCP.",
+        "Keep your definitions and logic in code.",
+        "Don't get trapped in a walled garden."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "26:30",
+          "text": "And my takeaway for you is that you should really think about this as a responsibility of your data team. The data team should own your context\u2014the exact same skills that made them good at delivering analytics are going to make them good at delivering context."
+        },
+        {
+          "timestamp": "26:44",
+          "text": "And use standard components to do this\u2014don't get locked in to anyone's walled garden. Agents and databases are really all you need; you can go a long way with that pattern. And keep your definitions in code, because then the agents can write the code for you."
+        }
+      ],
+      "alignment_note": "Speaker reads and elaborates on the three final takeaway bullets visible on the closing Keynote slide."
+    },
+    {
+      "scene_index": 30,
+      "start_time": "26:47",
+      "end_time": "27:05",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "Closing Remarks at Podium",
+      "visual_summary": "Full-frame view of George Fraser at the podium wrapping up his talk, closing his laptop, and thanking the audience as applause begins.",
+      "ocr_details": [],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "26:56",
+          "text": "And that's it. And we're at time. Thank you very much."
+        }
+      ],
+      "alignment_note": "Camera cuts back to the speaker alone at the podium for his final sign-off."
+    },
+    {
+      "scene_index": 31,
+      "start_time": "27:05",
+      "end_time": "27:21",
+      "visual_type": "SLIDE",
+      "screen_title": "AI Engineer Code Summit \u2014 Outro Card",
+      "visual_summary": "Closing conference title card on a black background displaying 'AI Engineer Code Summit' and the URL 'HTTPS://AI.ENGINEER' while audience applause fades.",
+      "ocr_details": [
+        "AI Engineer Code Summit",
+        "HTTPS://AI.ENGINEER"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [],
+      "alignment_note": "Closing conference outro card concludes the video."
+    }
+  ]
+}
