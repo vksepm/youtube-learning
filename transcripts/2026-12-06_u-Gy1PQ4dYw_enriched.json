@@ -1,0 +1,1314 @@
+{
+  "estimated_duration_seconds": 1471,
+  "scenes": [
+    {
+      "scene_index": 1,
+      "start_time": "00:00",
+      "end_time": "00:12",
+      "visual_type": "SLIDE",
+      "screen_title": "AI Engineer Code Summit",
+      "visual_summary": "Conference intro bumper sequence showing the AI Engineer Code Summit logo, followed by 'Presented by Google DeepMind', and a Platinum Sponsors card.",
+      "ocr_details": [
+        "AI Engineer Code Summit",
+        "PRESENTED BY Google DeepMind",
+        "PLATINUM SPONSORS",
+        "aws",
+        "Devin",
+        "databricks",
+        "exa",
+        "FACTORY",
+        "Sonar"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [],
+      "alignment_note": "Silent conference intro bumper preceding the speaker's entrance."
+    },
+    {
+      "scene_index": 2,
+      "start_time": "00:12",
+      "end_time": "00:16",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "AI Engineer Code Summit",
+      "visual_summary": "Philip Kiely stands at the podium behind an AI Engineer Code Summit lectern with his laptop, greeting the audience.",
+      "ocr_details": [
+        "AI Engineer Code Summit"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:13",
+          "text": "Hello everyone. My name is Philip, I work at Baseten, I work on inference and recently that"
+        }
+      ],
+      "alignment_note": "Full-screen camera shot of the speaker at the podium as he begins introducing himself."
+    },
+    {
+      "scene_index": 3,
+      "start_time": "00:16",
+      "end_time": "00:30",
+      "visual_type": "SLIDE",
+      "screen_title": "Hi I'm Philip",
+      "visual_summary": "Title slide introducing Philip and his role at Baseten alongside colorful pixel-art block graphics on a dark grid background, with a lower-third conference overlay.",
+      "ocr_details": [
+        "Hi I'm Philip",
+        "I work on inference and agents at Baseten",
+        "NOVEMBER 10, 2026",
+        "Fighting Slop"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:16",
+          "text": "means I also work a lot on agents. I've been speaking at AI Engineer of various forms one or another since 2024."
+        },
+        {
+          "timestamp": "00:28",
+          "text": "Um, in June July over the summer at the AI Engineer World's Fair,"
+        }
+      ],
+      "alignment_note": "The slide text 'I work on inference and agents at Baseten' mirrors Philip's opening introduction of his work on inference and agents."
+    },
+    {
+      "scene_index": 4,
+      "start_time": "00:30",
+      "end_time": "01:26",
+      "visual_type": "SLIDE",
+      "screen_title": "What I talked about last time",
+      "visual_summary": "Review slide listing three topics from Philip's July 2026 talk on the left, paired with a YouTube video thumbnail of that previous talk on the right.",
+      "ocr_details": [
+        "IN REVIEW",
+        "What I talked about last time",
+        "TurboQuant",
+        "KV Compaction",
+        "DFlash Speculation",
+        "AI Engineer World's Fair July 2026",
+        "What is TurboQuant?",
+        "The Hyped Quantization Trick That Failed"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:32",
+          "text": "I gave a talk called what's new in inference engineering."
+        },
+        {
+          "timestamp": "00:41",
+          "text": "Um and it's just it's fun. This was four months ago. And when we look up there and we look at the topics that were on the menu back then,"
+        },
+        {
+          "timestamp": "00:52",
+          "text": "I was like, all right, TurboQuant, like we're not really doing that anymore. Uh KV compaction. Okay, yeah, people do that. Uh DFlash got replaced"
+        },
+        {
+          "timestamp": "01:00",
+          "text": "pretty much instantly by DSpark, because you need that extra Markov head to create a sort of meaningfully sequential chain so that you have a higher token acceptance rate. Anyway, so all of this stuff is moving extremely fast in the inference"
+        },
+        {
+          "timestamp": "01:20",
+          "text": "space. Very fun, gives me, you know, always a new topic to talk about every time I come here."
+        }
+      ],
+      "alignment_note": "Philip gestures toward the three listed topics ('TurboQuant', 'KV Compaction', 'DFlash Speculation') while giving a quick four-month status update on each."
+    },
+    {
+      "scene_index": 5,
+      "start_time": "01:26",
+      "end_time": "02:20",
+      "visual_type": "SLIDE",
+      "screen_title": "What we'll cover",
+      "visual_summary": "Agenda slide displaying four color-coded topic cards on the right side.",
+      "ocr_details": [
+        "What we'll cover",
+        "REQUEST ROUTING",
+        "KV CACHE MANAGEMENT",
+        "SPECULATION",
+        "AGENTS FOR INFERENCE"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "01:26",
+          "text": "So, today we're going to talk about a few topics that are specifically relevant to coding agents. Um the first thing we're going to talk about is routing, um which is not exactly an inference problem, but we've"
+        },
+        {
+          "timestamp": "01:40",
+          "text": "just built some really cool stuff here that I want to talk about, um and it helps sort of set up the problem by making sure that we are already optimizing all of the other layers in the stack to make sure that we're not, you know, trying to save 5% here on inference where we could save 50% somewhere else."
+        },
+        {
+          "timestamp": "01:58",
+          "text": "I will talk a little bit about speculation. I'll give that update on DSpark. Um, we're going to talk about KV cache management, um, just a little bit of stuff with subagent session affinity."
+        },
+        {
+          "timestamp": "02:11",
+          "text": "Um, and then we're going to look at agents for inference. We're going to look at optimizing kernels and why that isn't always enough to make your inference faster."
+        }
+      ],
+      "alignment_note": "Speaker walks through each of the four agenda cards on screen: Request Routing, Speculation, KV Cache Management, and Agents for Inference."
+    },
+    {
+      "scene_index": 6,
+      "start_time": "02:20",
+      "end_time": "02:25",
+      "visual_type": "SLIDE",
+      "screen_title": "Request routing",
+      "visual_summary": "Bright green section divider slide announcing 'Request routing'.",
+      "ocr_details": [
+        "Request routing"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "02:21",
+          "text": "Cool, so let's start with request routing."
+        }
+      ],
+      "alignment_note": "Transition divider into the first main section of the talk."
+    },
+    {
+      "scene_index": 7,
+      "start_time": "02:25",
+      "end_time": "02:32",
+      "visual_type": "SLIDE",
+      "screen_title": "Before we spend time on optimization...",
+      "visual_summary": "Large statement slide on a pale yellow background reading 'Before we spend time on optimization...'.",
+      "ocr_details": [
+        "Before we spend time on optimization..."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "02:26",
+          "text": "Before we spend time on optimization, before we go do all of this difficult inference engineering work,"
+        }
+      ],
+      "alignment_note": "First half of a two-slide setup statement."
+    },
+    {
+      "scene_index": 8,
+      "start_time": "02:32",
+      "end_time": "02:45",
+      "visual_type": "SLIDE",
+      "screen_title": "...let's be sure we're optimizing the right thing",
+      "visual_summary": "Continuation statement slide on a pale yellow background reading '...let's be sure we're optimizing the right thing'.",
+      "ocr_details": [
+        "...let's be sure we're optimizing the right thing"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "02:33",
+          "text": "let's make sure that we're optimizing the right thing. Let's make sure that we're using the correct model, that we're using whatever the sort of like balance of cheapest, fastest, most intelligent model for our specific task is."
+        }
+      ],
+      "alignment_note": "Completes the framing thesis before introducing model routing."
+    },
+    {
+      "scene_index": 9,
+      "start_time": "02:45",
+      "end_time": "03:46",
+      "visual_type": "SLIDE",
+      "screen_title": "Agents can use many models",
+      "visual_summary": "Slide stating 'Agents can use many models / But they only need two: One frontier model, One flash model' on the left, paired with a screenshot of a multi-model spending and usage bar chart on the right.",
+      "ocr_details": [
+        "Agents can use many models",
+        "But they only need two",
+        "One frontier model",
+        "One flash model"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "02:46",
+          "text": "And the way we do that is by using a router. And there's a lot of models out there in the world. Uh, there's something like 3 million of them on Hugging Face these days, plus all of the frontier ones. And I think that routing becomes a little bit of an overwhelming topic when you think about okay, we have this Pareto frontier with dozens of models and dozens of different use cases."
+        },
+        {
+          "timestamp": "03:11",
+          "text": "And how am I supposed to build a router that can most appropriately, you know, pick across all of this landscape? And the answer right now is that you kind of don't. Most coding agent routers have like two, sometimes three models, you know, you've got your frontier model and you've got your flash model. And maybe if you're feeling really fancy, you've got a model in the middle. We see this, you know, if you look at Claude Code and Codex, you've got two or three models that you're picking from, we also see this in many of the open source harnesses."
+        }
+      ],
+      "alignment_note": "The dashboard chart on the right illustrates the overwhelming landscape of models, contrasting with the two-bullet simplification on the left ('One frontier model', 'One flash model')."
+    },
+    {
+      "scene_index": 10,
+      "start_time": "03:46",
+      "end_time": "04:34",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "What is a router?",
+      "visual_summary": "System flow diagram showing a 'PROMPT' passing into a green 'ROUTER' block, which routes to one of five candidate models on the right, with 'GLM 5.3 FLASH' highlighted in bright green.",
+      "ocr_details": [
+        "What is a router?",
+        "PROMPT",
+        "ROUTER",
+        "MODELS",
+        "SGL 0.1",
+        "OPUS 5.5",
+        "KIMI K2.1 PRO",
+        "GLM 5.3 FLASH",
+        "DEEPSEEK V4.1 FLASH"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Prompt[\"PROMPT\"] --> Router[\"ROUTER\"]\n  subgraph Models[\"MODELS\"]\n    M1[\"SGL 0.1\"]\n    M2[\"OPUS 5.5\"]\n    M3[\"KIMI K2.1 PRO\"]\n    M4[\"GLM 5.3 FLASH\"]\n    M5[\"DEEPSEEK V4.1 FLASH\"]\n  end\n  Router -.-> M1\n  Router -.-> M2\n  Router -.-> M3\n  Router --> M4\n  Router -.-> M5",
+      "spoken_segments": [
+        {
+          "timestamp": "03:48",
+          "text": "So, a router is going to, you know, take your input, decide based on some heuristic what model to send it to, and send it to that model. Um, I have a question for the folks in the room here."
+        },
+        {
+          "timestamp": "04:00",
+          "text": "Can anyone tell me about a time where you\u2014this sounds like an interview question, 'Tell me about a time when you...', but it's not\u2014tell me about a time when you accurately estimated how long a task would take in your own work. Like 'I'm going to sit down and I'm going to write this code and it's going to take me two hours' and it actually took two hours. Has that happened to anybody ever in the last year? Okay, yeah. Me neither. Hasn't happened to me either. It's actually like very, very difficult to estimate how difficult a task is going to be before you get started on it. And it turns out that it's also difficult for language models."
+        }
+      ],
+      "alignment_note": "Diagram depicts the basic routing flow from Prompt through Router to a selected model while the speaker poses the core difficulty estimation challenge."
+    },
+    {
+      "scene_index": 11,
+      "start_time": "04:34",
+      "end_time": "05:06",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Start by routing between two models",
+      "visual_summary": "Side-by-side comparison cards for 'GLM 5.3 Flash' and 'Opus 5.5' detailing Artificial Analysis v5 intelligence scores and per-million-token pricing.",
+      "ocr_details": [
+        "Start by routing between two models",
+        "GLM 5.3 Flash",
+        "Intelligence: 28 (AA v5 composite)",
+        "Input: $0.15 / 1M tokens",
+        "Cached input: $0.03 / 1M tokens",
+        "Output: $0.50 / 1M tokens",
+        "Opus 5.5",
+        "Intelligence: 59 (AA v5, Max)",
+        "Input: $4.00 / 1M tokens",
+        "Cached input: $0.20 / 1M tokens",
+        "Output: $20.00 / 1M tokens"
+      ],
+      "structured_reconstruction": "| Metric | GLM 5.3 Flash | Opus 5.5 |\n|---|---|---|\n| Intelligence | 28 (AA v5 composite) | 59 (AA v5, Max) |\n| Input | $0.15 / 1M tokens | $4.00 / 1M tokens |\n| Cached input | $0.03 / 1M tokens | $0.20 / 1M tokens |\n| Output | $0.50 / 1M tokens | $20.00 / 1M tokens |",
+      "spoken_segments": [
+        {
+          "timestamp": "04:36",
+          "text": "So how do we do this? How do we, you know, let's say we're going to start with routing between two models. Let's say we've got Opus 5.5, which is, you know, very smart and pretty expensive. And we've got GLM 5.3 Flash, which is good at some things and going to be substantially cheaper and substantially faster. How do we decide just looking at like, hey, build me this web page, build me this application, fix my code, which model is actually going to be up to the task?"
+        }
+      ],
+      "alignment_note": "The table concretely quantifies the cost and intelligence gap between GLM 5.3 Flash and Opus 5.5."
+    },
+    {
+      "scene_index": 12,
+      "start_time": "05:06",
+      "end_time": "05:46",
+      "visual_type": "SLIDE",
+      "screen_title": "Formulating the problem",
+      "visual_summary": "Slide defining the mathematical objective function for routing as predicted success minus a cost penalty.",
+      "ocr_details": [
+        "Formulating the problem",
+        "Predicted success rate minus a penalty proportional to the predicted cost.",
+        "score(m, x) = p_success(m, x) - \u03bb \u00b7 cost(m, x)",
+        "This favors Opus when its higher predicted success justifies its additional cost."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "05:08",
+          "text": "And basically the routing decision that we want to make is\u2014you could model it as like if GLM is smart equals true, route there, because it's cheap and fast, else route Opus. But if you want to do it a little bit more mathematically, you want to say, okay, we're going to make a score and that's going to be the probability of success minus the penalty, which is the cost. And that cost is not just expressed in per million tokens cost, it's actually going to be a task-based cost, because if our model uses 10 times as many tokens, if the tokens are 10 times cheaper, actual cost per task is the same."
+        }
+      ],
+      "alignment_note": "Speaker translates the on-screen formula score(m, x) = p_success(m, x) - \u03bb * cost(m, x) and emphasizes that cost(m, x) is task-based rather than per-token."
+    },
+    {
+      "scene_index": 13,
+      "start_time": "05:46",
+      "end_time": "06:42",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Building the training and test sets",
+      "visual_summary": "Horizontal bar chart titled 'Training data mix' grouping benchmarks into Software Engineering (92.7%), Coding (2.9%), and Terminal Use (4.4%).",
+      "ocr_details": [
+        "Building the training and test sets",
+        "Training data mix",
+        "92.7% SOFTWARE ENGINEERING",
+        "SWE-REBENCH 28.8%",
+        "R2E-GYM 17.2%",
+        "MULTI-SWE-RL 14.6%",
+        "SWE-BENCH-PRO 4.1%",
+        "FEATUREBENCH 3.2%",
+        "2.9% CODING",
+        "4.4% TERMINAL USE",
+        "TERMINUS-2 2.6%"
+      ],
+      "structured_reconstruction": "| Category | Share | Key Benchmarks |\n|---|---|---|\n| Software Engineering | 92.7% | SWE-REBENCH (28.8%), 24.8% benchmark, R2E-GYM (17.2%), MULTI-SWE-RL (14.6%), SWE-BENCH-PRO (4.1%), FEATUREBENCH (3.2%) |\n| Coding | 2.9% | 1.8% benchmark, 1.1% benchmark |\n| Terminal Use | 4.4% | TERMINUS-2 (2.6%), 1.8% terminal benchmark |",
+      "spoken_segments": [
+        {
+          "timestamp": "05:48",
+          "text": "So, how do we, you know, build some kind of predictive model to figure this out? Um, to train the router, we need to generate a bunch of traces on coding tasks. And you could theoretically, if you have your own custom data set of a bunch of traces from your coding agent, you could train a router that's more applicable to what you're working on. We ended up having to use generalized public benchmark data. So we ran all of these benchmarks a bunch of times with each model."
+        },
+        {
+          "timestamp": "06:20",
+          "text": "Uh we did do some cleaning of these data sets, corrected some grader errors, some broken task environments, added some safeguards against cheating, removed some tasks that were sort of in distribution. But overall, we were able to use these public benchmarks and as you can see, more than 90% of the data came from software engineering type benchmarks, like SWE-bench."
+        }
+      ],
+      "alignment_note": "Speaker points to the '92.7% SOFTWARE ENGINEERING' bar group on the slide when noting that over 90% of the training mix came from software engineering benchmarks."
+    },
+    {
+      "scene_index": 14,
+      "start_time": "06:42",
+      "end_time": "07:10",
+      "visual_type": "SLIDE",
+      "screen_title": "Why start with coding benchmarks",
+      "visual_summary": "Two-column slide explaining the rationale for starting with public coding benchmarks under three cards: Shared Tasks, Data Quality, and Production.",
+      "ocr_details": [
+        "Why start with coding benchmarks",
+        "Coding benchmarks provide a controlled and transparent framework.",
+        "SHARED TASKS: Compare different routers on shared tasks with clear success criteria and cost calculations.",
+        "DATA QUALITY: Being methodical about data quality, quantifying noise, and comparing against meaningful baselines.",
+        "PRODUCTION: Strong performance on coding benchmarks as an important milestone toward deploying in production."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "06:44",
+          "text": "So, you know, why did we choose this data set? Um it's mostly just about having a standard ground to work from. Um if you have a production data set, that's fantastic. Um but again, we wanted to have something that was fairly standardized that we could compare across models and where we could build in our own sharing and soundness around data quality."
+        }
+      ],
+      "alignment_note": "Speaker summarizes the three justification cards ('SHARED TASKS', 'DATA QUALITY', 'PRODUCTION')."
+    },
+    {
+      "scene_index": 15,
+      "start_time": "07:10",
+      "end_time": "07:54",
+      "visual_type": "SLIDE",
+      "screen_title": "Controlling for noise",
+      "visual_summary": "Side-by-side comparison cards defining 'LABEL NOISE' (grey) and 'SELECTION NOISE' (bright green).",
+      "ocr_details": [
+        "Controlling for noise",
+        "LABEL NOISE: The same model can pass the same task during one run and fail it during another.",
+        "SELECTION NOISE: A random router can route tasks, by chance, to GLM where it succeeds, making it seem more effective than it actually is."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "07:12",
+          "text": "So, you know, if you just run this sort of thing once, you're going to have a lot of noise in this. Your results are also really noisy and that can actually materially impact the quality of your router. Um so there's two different types of noise. The first is the label noise, like the idea that the model can pass a test during one run and fail it during another. Um so that's kind of like the difference between pass@k and pass^k."
+        },
+        {
+          "timestamp": "07:44",
+          "text": "And then selection noise, so if we have a random router, it might by chance route to GLM and have it succeed, which could make the random router seem more effective than it actually is."
+        }
+      ],
+      "alignment_note": "Speaker defines each of the two noise boxes displayed side by side."
+    },
+    {
+      "scene_index": 16,
+      "start_time": "07:54",
+      "end_time": "08:30",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Label noise",
+      "visual_summary": "Table quantifying variance and signal-to-noise ratio (SNR) across benchmarks when increasing from single runs to 4 Opus runs and 8 GLM runs per task.",
+      "ocr_details": [
+        "Label noise",
+        "Test benchmark",
+        "r^2",
+        "\u03c3^2_O",
+        "\u03c3^2_G",
+        "SNR (K_O = K_G = 1)",
+        "SNR (K_O = 4, K_G = 8)",
+        "DeepSWE: 0.068 | 0.097 | 0.137 | 0.29 | 1.63",
+        "SWE Atlas QnA: 0.030 | 0.097 | 0.108 | 0.15 | 0.80",
+        "Terminal-Bench 2.1: 0.063 | 0.040 | 0.097 | 0.46 | 2.77",
+        "Pooled: 0.054 | 0.082 | 0.116 | 0.27 | 1.51",
+        "Four Opus runs and eight GLM runs per task: pooled SNR 0.27 -> 1.51."
+      ],
+      "structured_reconstruction": "| Test benchmark | r^2 | \u03c3^2_O | \u03c3^2_G | SNR (K_O = K_G = 1) | SNR (K_O = 4, K_G = 8) |\n|---|---|---|---|---|---|\n| DeepSWE | 0.068 | 0.097 | 0.137 | 0.29 | 1.63 |\n| SWE Atlas QnA | 0.030 | 0.097 | 0.108 | 0.15 | 0.80 |\n| Terminal-Bench 2.1 | 0.063 | 0.040 | 0.097 | 0.46 | 2.77 |\n| **Pooled** | **0.054** | **0.082** | **0.116** | **0.27** | **1.51** |",
+      "spoken_segments": [
+        {
+          "timestamp": "07:56",
+          "text": "So, to control for this noise, create a high signal-to-noise ratio so that we can precisely measure the router's performance, we wanted to run multiple times. So we ended up running each task four times through Opus and eight times with GLM, which massively increased the signal-to-noise ratio versus just running once on each model."
+        },
+        {
+          "timestamp": "08:20",
+          "text": "Um so everything after this is based on an average over runs. Yes, it costs a lot more tokens, but like one thing that we got a lot of hanging around is tokens. And it's worth it to have a much better signal-to-noise ratio."
+        }
+      ],
+      "alignment_note": "The bottom caption 'Four Opus runs and eight GLM runs per task: pooled SNR 0.27 -> 1.51' directly backs up the speaker's multi-run methodology."
+    },
+    {
+      "scene_index": 17,
+      "start_time": "08:30",
+      "end_time": "09:05",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Selection noise",
+      "visual_summary": "Scatter plot titled 'Beating random routing' plotting Pass Rate (%) against Cost per Task (USD), showing the 95% confidence envelope of random routers between Always GLM 5.3 Flash and Always Opus 5.5, with Router-0 inside the band and Router-1 above it.",
+      "ocr_details": [
+        "Selection noise",
+        "Beating random routing",
+        "PASS RATE (%)",
+        "COST PER TASK (USD)",
+        "ALWAYS GLM 5.3 FLASH: 60.7% | $0.02",
+        "ALWAYS OPUS 5.5: 66.2% | $0.15",
+        "ROUTER-0 - IN THE NOISE: 62.6% PASS | $0.045 COST | +0.2 PTS | RANDOM: 62.4% | p = 0.72",
+        "ROUTER-1 - OVER THE BAR: 65.2% PASS | $0.072 COST | +2.1 PTS | RANDOM: 63.1% | p = 0.002",
+        "ORACLE MODEL",
+        "RANDOM ROUTING (MEAN)",
+        "95% OF RANDOM ROUTERS",
+        "EVALUATED ROUTERS"
+      ],
+      "structured_reconstruction": "| Strategy / Point | Pass Rate (%) | Cost per Task (USD) | Delta vs Random | p-value |\n|---|---|---|---|---|\n| Always GLM 5.3 Flash | 60.7% | $0.020 | - | - |\n| Always Opus 5.5 | 66.2% | $0.150 | - | - |\n| Router-0 (In the noise) | 62.6% | $0.045 | +0.2 pts (vs 62.4% random) | 0.72 |\n| Router-1 (Over the bar) | 65.2% | $0.072 | +2.1 pts (vs 63.1% random) | 0.002 |",
+      "spoken_segments": [
+        {
+          "timestamp": "08:32",
+          "text": "Cool. So, let's look at a random router. Um, a random router is basically the request comes in, you flip a coin, if it's heads, you send it to Opus, if it's tails, you send it to GLM. Uh, this might work if you're lucky. Um, I think that luck-based routing is perhaps an underexplored area. But no, in seriousness, like if we want to demonstrate that the router has actually learned a useful signal, it needs to, you know, beat these random routers in a statistically significant way."
+        }
+      ],
+      "alignment_note": "The pink callout 'ROUTER-1 - OVER THE BAR' (p = 0.002) visually demonstrates the statistically significant win above the grey '95% OF RANDOM ROUTERS' cloud, unlike the blue 'ROUTER-0 - IN THE NOISE' (p = 0.72)."
+    },
+    {
+      "scene_index": 18,
+      "start_time": "09:05",
+      "end_time": "09:18",
+      "visual_type": "SLIDE",
+      "screen_title": "Experimenting with architectures",
+      "visual_summary": "Pale yellow statement slide framing the architecture search objective.",
+      "ocr_details": [
+        "Experimenting with architectures",
+        "Find signals in a task that predict the value of choosing one model over the other."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "09:06",
+          "text": "So, you know, we want to find signals in a task that predict the value of choosing one model over another. Those signals can be around the difficulty of the task or the cost of the task."
+        }
+      ],
+      "alignment_note": "Speaker reads and elaborates on the statement shown on the slide."
+    },
+    {
+      "scene_index": 19,
+      "start_time": "09:18",
+      "end_time": "10:09",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Exploring embeddings",
+      "visual_summary": "Line chart titled 'Gain over random routing' plotting Gain Over Random (%) against Cost per Task (USD) for three predictor setups: Cost + Success Predictor (green), Success Pred. Only (purple), and Cost Pred. Only (blue), relative to the 95% random router band.",
+      "ocr_details": [
+        "Exploring embeddings",
+        "Gain over random routing",
+        "GAIN OVER RANDOM (%)",
+        "COST PER TASK (USD)",
+        "COST + SUCCESS PREDICTOR",
+        "SUCCESS PRED. ONLY",
+        "COST PRED. ONLY",
+        "95% OF RANDOM ROUTERS",
+        "ALWAYS GLM 5.3 FLASH",
+        "ALWAYS OPUS 5.5"
+      ],
+      "structured_reconstruction": "| Predictor Setup | Relative Peak Gain Over Random (%) | Position vs 95% Random Band |\n|---|---|---|\n| Cost + Success Predictor (green) | ~2.7% | Well above 95% random band across cost range |\n| Success Pred. Only (purple) | ~1.9% | Above 95% random band at lower/mid cost |\n| Cost Pred. Only (blue) | ~0.9% | Mostly within 95% random band |",
+      "spoken_segments": [
+        {
+          "timestamp": "09:20",
+          "text": "So, maybe one thing to look at is some kind of semantic embedding, right? If we can embed the task instructions and fit separate heads to predict each model's probability of success and expected cost, you can take a model like Qwen3-Embedding or EmbeddingGemma as a starting point to capture the semantic features of the task without training an entire model from scratch."
+        },
+        {
+          "timestamp": "09:42",
+          "text": "And so we wanted to look at three different setups: one where we would predict the success advantage alone, one where we would predict the cost advantage alone, and one where we'd compare the two relative to one another. Um it turns out that what you want to do, no surprises, is compare the two relative to one another. You want to have some kind of encoding of a cost predictor, some kind of encoding of a success predictor, and route based on that ratio."
+        }
+      ],
+      "alignment_note": "The three plotted lines correspond directly to the three setups described: predicting success alone (purple), cost alone (blue), and combining cost + success predictors (green, highest curve)."
+    },
+    {
+      "scene_index": 20,
+      "start_time": "10:09",
+      "end_time": "10:46",
+      "visual_type": "SLIDE",
+      "screen_title": "Looking beyond semantic similarity",
+      "visual_summary": "Slide analyzing whether embedding models rely on benchmark identity shortcuts versus genuine task attributes, with three callout cards on the right.",
+      "ocr_details": [
+        "Looking beyond semantic similarity",
+        "Benchmark identity was available as a routing shortcut.",
+        "89% BALANCED ACCURACY: We trained a linear probe to test whether benchmark identity was encoded in the embeddings.",
+        "WEAKLY CORRELATED: The observed advantage of Opus over GLM on those tasks was only weakly correlated.",
+        "STRUCTURED TASK ATTRIBUTES: A task's scope, the domain knowledge it requires, and its level of ambiguity."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "10:11",
+          "text": "So, you know, beyond similarity, we wanted to see which of these features were actually responsible for driving the gains. So, like task category actually emerged as a fairly legitimate routing category, but not every feature that you encode in these embedding models\u2014you know, these things are going to spit out vectors of hundreds or thousands of numbers\u2014not every single one of those is actually going to be like a legitimate signal that you're going to want your router to move based on."
+        }
+      ],
+      "alignment_note": "Slide highlights the probe finding (89% accuracy predicting benchmark identity, weakly correlated with actual advantage) and points toward structured task attributes."
+    },
+    {
+      "scene_index": 21,
+      "start_time": "10:46",
+      "end_time": "11:26",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Reading cost signals from model activations",
+      "visual_summary": "Line chart showing Spearman correlation with number of agent steps across GLM 5.3 Flash transformer layers (0 to 47), peaking at layers 28 and 34.",
+      "ocr_details": [
+        "Reading cost signals from model activations",
+        "Intermediate layers predict agent step count",
+        "SPEARMAN CORRELATION WITH NUM AGENT STEPS",
+        "GLM 5.3 FLASH LAYER",
+        "0.596 (Layer 28)",
+        "0.625 (Layer 34)",
+        "SELECTED LAYERS TO READ ACTIVATION SIGNAL"
+      ],
+      "structured_reconstruction": "| GLM 5.3 Flash Layer | Approximate Spearman Correlation |\n|---|---|\n| 0 | ~0.07 |\n| 7 | ~0.12 |\n| 14 | ~0.17 |\n| 21 | ~0.35 |\n| 28 (Selected) | 0.596 |\n| 34 (Selected) | 0.625 |\n| 40 | ~0.58 |\n| 44 | ~0.54 |\n| 47 | ~0.50 |",
+      "spoken_segments": [
+        {
+          "timestamp": "10:48",
+          "text": "So in parallel to this, another really interesting source of data was looking at the model's internal state for useful routing information. Obviously, we can't do this for Opus 5.5, but for GLM-5.3 Flash, if we run it on the task without generating a response and capture the intermediate activations, we can fit a prediction head on that to estimate the number of steps in the subsequent response. Um and this actually ended up being like a very strong signal because if the model was like working very hard on a task as expressed by that internal state, then that's a pretty good signal of the difficulty of said task."
+        }
+      ],
+      "alignment_note": "The two green-highlighted bars at layers 28 (0.596) and 34 (0.625) show the exact intermediate layers selected to extract the activation signal."
+    },
+    {
+      "scene_index": 22,
+      "start_time": "11:26",
+      "end_time": "11:42",
+      "visual_type": "SLIDE",
+      "screen_title": "Putting the experiments together",
+      "visual_summary": "Summary slide listing the three signal groups combined in the final router: Structured Task Attributes, Internal Model Activations, and Success and Expected Cost.",
+      "ocr_details": [
+        "Putting the experiments together",
+        "Our final router combines the most useful signals from our experiments.",
+        "STRUCTURED TASK ATTRIBUTES: The scope, domain knowledge, and ambiguity of a task.",
+        "INTERNAL MODEL ACTIVATIONS: Intermediate activations predicted the number of agent steps with a Spearman correlation of approximately 0.6.",
+        "SUCCESS AND EXPECTED COST: Predict each model's success and expected cost."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "11:28",
+          "text": "So when you put all of this together, you have your structured task attributes, your internal model activations, your success and expected cost predictions\u2014all of these signals together can be combined to form a Pareto optimal router."
+        }
+      ],
+      "alignment_note": "Speaker enumerates the three right-hand cards as the combined inputs to the final router."
+    },
+    {
+      "scene_index": 23,
+      "start_time": "11:42",
+      "end_time": "11:54",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "72% cheaper / -0.8 pts",
+      "visual_summary": "Benchmark scatter chart comparing 'OUR ROUTER' (highlighted green) against Always Opus 5.5, Always GLM 5.3 Flash, random routing, and external routers on Pass Rate (%) vs Cost per Task (USD), topped by two pink KPI boxes showing '72% cheaper' and '-0.8 pts'.",
+      "ocr_details": [
+        "OUR ROUTER vs. OPUS 5.5: 72% cheaper",
+        "OUR ROUTER vs. OPUS 5.5: -0.8 pts",
+        "OUR ROUTER",
+        "PASS RATE (%)",
+        "COST PER TASK (USD)",
+        "ALWAYS OPUS 5.5",
+        "ALWAYS GLM 5.3 FLASH",
+        "95% OF RANDOM ROUTERS"
+      ],
+      "structured_reconstruction": "| Metric (Our Router vs. Opus 5.5) | Value |\n|---|---|\n| Cost Savings | 72% cheaper |\n| Quality / Pass Rate Delta | -0.8 pts |\n| Cost per Task (Our Router) | ~$0.043 USD |\n| Pass Rate (Our Router) | ~65.4% |",
+      "spoken_segments": [
+        {
+          "timestamp": "11:44",
+          "text": "Um so this is where we ended up. You know, it's always tough to put your thing on a graph and put a bunch of other people's thing on the graph and make that graph like actually plausible whatsoever."
+        }
+      ],
+      "alignment_note": "Slide displays the multi-router comparison plot; the speaker immediately caveats external comparisons before moving to the fairness slide."
+    },
+    {
+      "scene_index": 24,
+      "start_time": "11:54",
+      "end_time": "12:34",
+      "visual_type": "SLIDE",
+      "screen_title": "Comparing the routers fairly",
+      "visual_summary": "Two-column slide explaining caveats around comparing routers across different training distributions and model pools.",
+      "ocr_details": [
+        "Comparing the routers fairly",
+        "TRAINING DISTRIBUTION",
+        "Router performance depends on the underlying training distribution and optimization objective.",
+        "Relative router performance may differ on other benchmarks.",
+        "MODEL POOLS",
+        "Model pools are not identical across routers.",
+        "Our comparison evaluates each router as offered."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "11:56",
+          "text": "So I do want to say that like this is our benchmark, other people's routers might be trained for a different benchmark or trained for a different purpose. The real outcome to look at here is less that like this particular router is the best router in the world, although it's quite good, and more to say like okay this is the process of creating a router between two models. And so for your application, for the models that you might care to route between, these are the kinds of signals that you're going to want to capture in order to train that router and the kind of methodology you would want to use to test its quality."
+        }
+      ],
+      "alignment_note": "Speaker reinforces the 'TRAINING DISTRIBUTION' and 'MODEL POOLS' caveats on screen."
+    },
+    {
+      "scene_index": 25,
+      "start_time": "12:34",
+      "end_time": "13:04",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "End-to-end latency",
+      "visual_summary": "Line chart plotting router end-to-end latency (ms) against concurrent requests (2, 4, 8) for P95 and P50.",
+      "ocr_details": [
+        "End-to-end latency",
+        "LATENCY (MS)",
+        "CONCURRENT REQUESTS",
+        "2",
+        "4",
+        "8",
+        "P95",
+        "P50"
+      ],
+      "structured_reconstruction": "| Concurrent Requests | P50 Latency (ms) | P95 Latency (ms) |\n|---|---|---|\n| 2 | ~110 | ~195 |\n| 4 | ~275 | 429 |\n| 8 | ~500 | ~660 |",
+      "spoken_segments": [
+        {
+          "timestamp": "12:36",
+          "text": "The other thing of course is like the router will add a little bit of latency and cost, you want to make sure that the gains that you're getting from the router outweigh that. So we measure the end-to-end latency of our router, the actual routing model. We're adding, you know, at most 429 milliseconds on a P95 basis. So this is well worth it"
+        }
+      ],
+      "alignment_note": "The speaker cites '429 milliseconds on a P95 basis' corresponding to the P95 curve at 4 concurrent requests."
+    },
+    {
+      "scene_index": 26,
+      "start_time": "13:04",
+      "end_time": "13:11",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "72% cheaper / -0.8 pts",
+      "visual_summary": "Speaker clicks back briefly past 'Comparing the routers fairly' (13:05) to the '72% cheaper / -0.8 pts' Pareto chart (13:06-13:11) to reference the exact savings and quality figures.",
+      "ocr_details": [
+        "OUR ROUTER vs. OPUS 5.5: 72% cheaper",
+        "OUR ROUTER vs. OPUS 5.5: -0.8 pts",
+        "OUR ROUTER"
+      ],
+      "structured_reconstruction": "| Metric (Our Router vs. Opus 5.5) | Value |\n|---|---|\n| Cost Savings | 72% cheaper |\n| Quality / Pass Rate Delta | -0.8 pts |",
+      "spoken_segments": [
+        {
+          "timestamp": "13:04",
+          "text": "for, you know, well worth it to be able to save substantially. Let's see, in this one, it was 72% cheaper with a less than one point reduction in output quality."
+        }
+      ],
+      "alignment_note": "Speaker explicitly navigates back to this slide to read '72% cheaper' and '-0.8 pts' ('less than one point reduction') directly off the pink KPI boxes."
+    },
+    {
+      "scene_index": 27,
+      "start_time": "13:11",
+      "end_time": "13:15",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "End-to-end latency",
+      "visual_summary": "Speaker clicks forward through 'End-to-end latency' while concluding the latency trade-off point.",
+      "ocr_details": [
+        "End-to-end latency",
+        "P95",
+        "P50"
+      ],
+      "structured_reconstruction": "| Concurrent Requests | P50 Latency (ms) | P95 Latency (ms) |\n|---|---|---|\n| 2 | ~110 | ~195 |\n| 4 | ~275 | 429 |\n| 8 | ~500 | ~660 |",
+      "spoken_segments": [
+        {
+          "timestamp": "13:11",
+          "text": "Um, well worth a half second penalty to get that outcome."
+        }
+      ],
+      "alignment_note": "Speaker refers to the ~429 ms P95 router latency as 'a half second penalty' while stepping forward to the next slide."
+    },
+    {
+      "scene_index": 28,
+      "start_time": "13:15",
+      "end_time": "14:06",
+      "visual_type": "SLIDE",
+      "screen_title": "Proving out performance in production",
+      "visual_summary": "Slide outlining three real-world production challenges for coding agent routing: less explicit requests, harder-to-measure success, and inherently multi-turn tasks.",
+      "ocr_details": [
+        "Proving out performance in production",
+        "Routing in production introduces three new challenges.",
+        "REQUESTS ARE LESS EXPLICIT: An engineer might simply write \"fix this\" and paste a stack trace.",
+        "SUCCESS IS HARDER TO MEASURE: Deriving signals from the session, such as whether the user corrects the agent and whether the code is kept in subsequent turns.",
+        "TASKS ARE INHERENTLY MULTI-TURN: Switching models can mean reprocessing conversation context and forfeiting the benefits of a warm KV cache."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "13:16",
+          "text": "So, of course, in production, you have different data that you're looking at. Um, I know that my prompts are not quite as nice as the prompts that, you know, maybe are in a coding benchmark. Uh, I am a little nicer in this. Sometimes I say, 'please fix this.' Um, but that's not necessarily going to be a super strong signal. Um, and the other thing is that these tasks are inherently multi-turn. So, if you start off saying, 'Hey, I need you to do this like very complex implementation,' and then you say, 'Also, you messed up, please center the div afterwards,' uh, you might not actually want to send that separate request to the cheaper model even though it is a much easier request, because you have the KV cache and context preloaded into your more expensive model."
+        }
+      ],
+      "alignment_note": "Speaker illustrates the first card ('write \"fix this\"') and the third card ('TASKS ARE INHERENTLY MULTI-TURN' / forfeiting a warm KV cache) with concrete examples."
+    },
+    {
+      "scene_index": 29,
+      "start_time": "14:06",
+      "end_time": "14:34",
+      "visual_type": "SLIDE",
+      "screen_title": "KV-aware routing",
+      "visual_summary": "Bright green section divider slide announcing 'KV-aware routing'.",
+      "ocr_details": [
+        "KV-aware routing"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "14:08",
+          "text": "So, uh, speaking of that, we'll get to KV-aware routing here in a second. But generally, before we get into inference optimization of a given model, let's make sure that we're using the right model\u2014is the general idea behind adding that routing layer on top of our inference engineering work for coding agents. Cool, so looking at prefix caching,"
+        }
+      ],
+      "alignment_note": "Section divider transitioning from model routing to KV-aware routing and prefix caching."
+    },
+    {
+      "scene_index": 30,
+      "start_time": "14:34",
+      "end_time": "15:38",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "Subagent session affinity",
+      "visual_summary": "Slide explaining subagent session affinity with an OpenAI Python SDK code snippet showing how to pass the `x-session-affinity` HTTP header.",
+      "ocr_details": [
+        "Subagent session affinity",
+        "Keep the value stable for one conversation or agent task, including its subagents.",
+        "Use a different value for unrelated work."
+      ],
+      "structured_reconstruction": "import os\nimport uuid\nfrom openai import OpenAI\n\nclient = OpenAI(\n    base_url=\"https://inference.baseten.co/v1\",\n    api_key=os.environ[\"BASETEN_API_KEY\"],\n)\nsession_id = str(uuid.uuid4())\n\nresponse = client.chat.completions.create(\n    model=\"zai-org/GLM-5.3\",\n    messages=[\n        {\"role\": \"user\", \"content\": \"Add tests for parser.py\"},\n    ],\n    extra_headers={\n        \"x-session-affinity\": session_id,\n    },\n)",
+      "spoken_segments": [
+        {
+          "timestamp": "14:35",
+          "text": "the one thing I really wanted to point out around KV-aware routing for coding agents is the subagent session affinity. So when we have a coding agent, we are sending requests iteratively. And in the client, whether it's chat completions or any other client, there's going to be some kind of header where you can say like, 'Hey, this is my session ID.' This is something that you're doing to help out us as the inference provider. Basically we really appreciate it when you do this. Please do this, um, and it lets us know that like, hey, this is part of an ongoing coding session. We're going to expect that this turn of the conversation is going to have a very, very long prefix match with something that is already very recent in cache."
+        },
+        {
+          "timestamp": "15:22",
+          "text": "Um, and the big question is for a subagent, whether you should keep the same session ID or whether you should pop out a new one. That really comes down to the degree of compaction involved with the subagent."
+        }
+      ],
+      "alignment_note": "The highlighted green line `\"x-session-affinity\": session_id` in the code block shows the exact header Philip asks developers to send."
+    },
+    {
+      "scene_index": 31,
+      "start_time": "15:38",
+      "end_time": "16:30",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Compaction has an upfront cost",
+      "visual_summary": "Cost comparison slide for compacting 1M cached tokens down to 250K compacted tokens on GLM-5.3-Flash, comparing Keep Cached Prefix ($0.0300) vs Compact ($0.1375).",
+      "ocr_details": [
+        "Compaction has an upfront cost",
+        "The next request: 1M cached tokens -> 250K compacted tokens",
+        "KEEP CACHED PREFIX: $0.0300 | 1,000,000 tokens at the cached-input price",
+        "COMPACT: $0.1375 | 250,000 tokens at the input price + $0.10 to compact",
+        "GLM-5.3-Flash: $0.15 / 1M input tokens \u00b7 $0.03 / 1M cached tokens"
+      ],
+      "structured_reconstruction": "| Option | Next Request Cost | Calculation Details |\n|---|---|---|\n| Keep Cached Prefix | $0.0300 | 1,000,000 tokens at cached-input price ($0.03/1M) |\n| Compact | $0.1375 | 250,000 tokens at input price ($0.15/1M) + $0.10 to compact |",
+      "spoken_segments": [
+        {
+          "timestamp": "15:40",
+          "text": "So, if we look at compaction, that's the process of taking your context of your coding agent and like squishing it down. By the way, if anyone\u2014this is just like a PSA\u2014if anyone is, you know, using some kind of deterministic process or letting the harness do the compaction, our research lead Charlie was telling me the other week like, 'Please stop doing that, the models are really good at compaction now, just let them do their own summarization work.' It's actually part of the RL environment that they're trained in that they have to do that themselves. So yeah, the compaction cost is going to be now just a prompt to the model. Um and we want to see if we're going to make up for that in the operation of our multi-turn inference on that subagent based on the number of turns."
+        }
+      ],
+      "alignment_note": "The $0.10 compaction fee inside the COMPACT card represents the model summarization prompt cost discussed by the speaker."
+    },
+    {
+      "scene_index": 32,
+      "start_time": "16:30",
+      "end_time": "17:25",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "But it pays off over multiple turns",
+      "visual_summary": "Cumulative cost comparison table across 1, 5, 6, and 20 future requests showing that compaction breaks even at 6 turns (-2.8% savings) and saves 53.3% at 20 turns.",
+      "ocr_details": [
+        "But it pays off over multiple turns",
+        "Total cost over future requests",
+        "Future requests | Keep cached prefix | Compact | Cost / savings",
+        "1 | $0.0300 | $0.1375 | +358.3%",
+        "5 | $0.1500 | $0.1675 | +11.7%",
+        "6 | $0.1800 | $0.1750 | -2.8%",
+        "20 | $0.6000 | $0.2800 | -53.3%",
+        "Assumes the compacted prefix stays cached on every later request."
+      ],
+      "structured_reconstruction": "| Future requests | Keep cached prefix | Compact | Cost / savings |\n|---|---|---|---|\n| 1 | $0.0300 | $0.1375 | +358.3% |\n| 5 | $0.1500 | $0.1675 | +11.7% |\n| **6** | **$0.1800** | **$0.1750** | **-2.8%** |\n| 20 | $0.6000 | $0.2800 | -53.3% |",
+      "spoken_segments": [
+        {
+          "timestamp": "16:32",
+          "text": "So in this kind of arbitrary example you get a very different break-even depending on the exact models you're using and the exact amount of compaction, the ratio of cost between cached input and standard input tokens. But generally what you're going to look at is: okay, do I expect that I'm going to do this many steps on my compacted context? If so, it's going to be worth it, you're going to get a good payoff over time, actually save quite a bit of money despite the fact that for one time you need to go recalculate these non-cached input tokens. If you're not\u2014if your subagent's only doing like a single turn or a very short sequence\u2014it's probably best to not compact, keep your same affinity header, run that quick side prompt, and then loop back into the main agent."
+        }
+      ],
+      "alignment_note": "Row 6 (highlighted in bright green at -2.8%) marks the break-even threshold discussed by the speaker."
+    },
+    {
+      "scene_index": 33,
+      "start_time": "17:25",
+      "end_time": "17:33",
+      "visual_type": "SLIDE",
+      "screen_title": "Domain-specific speculation",
+      "visual_summary": "Bright green section divider slide reading 'Domain-specific speculation'.",
+      "ocr_details": [
+        "Domain-specific speculation"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "17:25",
+          "text": "Cool. Um, I am in the interest of time going to skip the domain-specific speculation part."
+        }
+      ],
+      "alignment_note": "Speaker announces he will skip through this section due to time constraints."
+    },
+    {
+      "scene_index": 34,
+      "start_time": "17:33",
+      "end_time": "17:34",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "DSpark: Diffusion for speculation",
+      "visual_summary": "Briefly shown architecture diagram of DSpark diffusion-based speculative decoding showing Target Embedding, Target Model, Draft Layer 0 with KV Cache, Bidirectional Attention, MLP, RMS Norm, and Target LM Head.",
+      "ocr_details": [
+        "DSpark: Diffusion for speculation",
+        "FUSED TARGET CONTEXT FEATURE",
+        "TARGET DECODE TOKEN",
+        "MASK TOKEN",
+        "TARGET MODEL",
+        "TARGET EMBEDDING",
+        "DRAFT LAYER 0",
+        "KV CACHE",
+        "BIDIRECTIONAL ATTN",
+        "MLP",
+        "RMS NORM",
+        "TARGET LM HEAD"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Tokens[\"FOR + MASK Tokens\"] --> Emb[\"TARGET EMBEDDING\"]\n  Emb --> Target[\"TARGET MODEL\"]\n  Target --> Fused[\"FUSED Context + Decode Token\"]\n  Fused --> Draft[\"DRAFT LAYER 0 (KV CACHE, BIDIRECTIONAL ATTN, MLP)\"]\n  Draft --> Norm[\"RMS NORM\"]\n  Norm --> Head[\"TARGET LM HEAD\"]\n  Head --> Out[\"FOR / SPECULATIVE / DECODING / FOR\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "17:33",
+          "text": "Basically DSpark is good,"
+        }
+      ],
+      "alignment_note": "Speaker flashes the DSpark architecture diagram for one second while summarizing 'Basically DSpark is good'."
+    },
+    {
+      "scene_index": 35,
+      "start_time": "17:34",
+      "end_time": "17:44",
+      "visual_type": "SLIDE",
+      "screen_title": "Workload-specific speculator training data",
+      "visual_summary": "Slide explaining that narrower, deployment-representative training datasets improve speculator acceptance rates, detailing Exact Languages, Real Agent Trajectories, and Held-Out Repositories.",
+      "ocr_details": [
+        "Workload-specific speculator training data",
+        "A narrower dataset that is representative of expected usage for that specific deployment results in higher acceptance rates",
+        "EXACT LANGUAGES: Limit the corpus to the programming languages actually used by the deployment.",
+        "REAL AGENT TRAJECTORIES: Keep the harness' prompts, tool calls, diffs, tests, and multi-turn context; generate traces with the deployed target model.",
+        "HELD-OUT REPOSITORIES: Separate train and evaluation repositories. Measure accepted tokens and end-to-end decode speed on the real task mix."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "17:35",
+          "text": "and if you're doing coding agents make sure that you are, you know, limiting the training data for your DSpark speculator."
+        }
+      ],
+      "alignment_note": "Speaker briefly summarizes the three cards on narrowing speculator training data."
+    },
+    {
+      "scene_index": 36,
+      "start_time": "17:44",
+      "end_time": "17:54",
+      "visual_type": "CODE_DEMO",
+      "screen_title": "N-gram speculation: no draft model",
+      "visual_summary": "Slide describing draft-model-free n-gram speculation for code completion and revision alongside a Python code snippet and diff example.",
+      "ocr_details": [
+        "02.",
+        "N-gram speculation: no draft model",
+        "Mostly used for code completion and code revision",
+        "N-gram dictionary built during prefill in place of draft model"
+      ],
+      "structured_reconstruction": "# Prefill: build the dictionary from input code.\nngrams = {\"return\": \"name.strip().lower()\"}\n\n# Decode: propose a suffix, then let the target verify it.\ndraft = ngrams[\"return\"]\n# Accepted: name.strip().\n# Rejected: lower() -> target generates casefold()\n\ndef normalize(name):\n-   return name.strip().lower()\n+   return name.strip().casefold()",
+      "spoken_segments": [
+        {
+          "timestamp": "17:45",
+          "text": "Um and if you want to do code completion or code revision, you actually maybe don't even need a speculation model, you can do n-grams."
+        }
+      ],
+      "alignment_note": "Speaker summarizes the left panel's use cases ('code completion and code revision') and draft-free n-gram approach."
+    },
+    {
+      "scene_index": 37,
+      "start_time": "17:54",
+      "end_time": "18:15",
+      "visual_type": "SLIDE",
+      "screen_title": "Agentic kernels in production",
+      "visual_summary": "Bright green section divider slide announcing 'Agentic kernels in production'.",
+      "ocr_details": [
+        "Agentic kernels in production"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "17:55",
+          "text": "Anyway, the thing that I really want to talk about in the remaining five minutes that we have together is agentic kernels in production. Um, this is a lot, a lot more relevant and interesting. So, okay, agentic kernels in production. This is what like I thought this was when I first saw it and what I think a lot of people see is like, all right,"
+        }
+      ],
+      "alignment_note": "Section divider introducing the final part of the talk on agent-optimized GPU kernels."
+    },
+    {
+      "scene_index": 38,
+      "start_time": "18:15",
+      "end_time": "18:18",
+      "visual_type": "SLIDE",
+      "screen_title": "My GEMM takes 0.03ms",
+      "visual_summary": "Pale yellow statement slide reading 'My GEMM takes 0.03ms'.",
+      "ocr_details": [
+        "My GEMM takes 0.03ms"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "18:15",
+          "text": "my GEMM takes 0.03 milliseconds."
+        }
+      ],
+      "alignment_note": "First step of a 4-slide visual punchline about isolated kernel optimization."
+    },
+    {
+      "scene_index": 39,
+      "start_time": "18:18",
+      "end_time": "18:21",
+      "visual_type": "SLIDE",
+      "screen_title": "AI happens",
+      "visual_summary": "Pale yellow statement slide reading 'AI happens'.",
+      "ocr_details": [
+        "AI happens"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "18:18",
+          "text": "Then some AI happens,"
+        }
+      ],
+      "alignment_note": "Second step of the 4-slide sequence."
+    },
+    {
+      "scene_index": 40,
+      "start_time": "18:21",
+      "end_time": "18:26",
+      "visual_type": "SLIDE",
+      "screen_title": "My GEMM takes 0.02ms",
+      "visual_summary": "Pale yellow statement slide reading 'My GEMM takes 0.02ms'.",
+      "ocr_details": [
+        "My GEMM takes 0.02ms"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "18:21",
+          "text": "um, and then my GEMM takes 0.02 milliseconds. Success."
+        }
+      ],
+      "alignment_note": "Third step showing the microbenchmark improvement."
+    },
+    {
+      "scene_index": 41,
+      "start_time": "18:26",
+      "end_time": "18:42",
+      "visual_type": "SLIDE",
+      "screen_title": "My model isn't faster",
+      "visual_summary": "Pale yellow statement slide reading 'My model isn't faster'.",
+      "ocr_details": [
+        "My model isn't faster"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "18:27",
+          "text": "Uh, but my model isn't any faster. So, like, why does this happen? Why is optimizing the performance of an individual kernel using some kind of coding agent not actually all that useful for improving the end-to-end performance of a language model?"
+        }
+      ],
+      "alignment_note": "Punchline slide highlighting the gap between kernel microbenchmarks and end-to-end serving speed."
+    },
+    {
+      "scene_index": 42,
+      "start_time": "18:42",
+      "end_time": "19:38",
+      "visual_type": "SLIDE",
+      "screen_title": "Why vibe coded kernels aren't enough",
+      "visual_summary": "Four-card grid detailing why isolated agent-written kernels fail to accelerate production serving.",
+      "ocr_details": [
+        "Why vibe coded kernels aren't enough",
+        "01 The best kernel configuration depends on the production workload.",
+        "02 A faster microbenchmark doesn't necessarily translate to a faster model.",
+        "03 Optimizing kernels individually can miss higher-level opportunities.",
+        "04 Integrating a new kernel into a production serving engine is nontrivial."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "18:44",
+          "text": "Well, it's a few different things. Um, the first is that like the best kernel configuration does depend a ton on the production workload. So, if you change the batch size, if you change the nature of the traffic, if you change how full your batches are, there's a bunch of different things that can affect the performance of a given kernel in practice."
+        },
+        {
+          "timestamp": "19:08",
+          "text": "The second thing is that like the faster kernel benchmark doesn't necessarily translate to a faster model. Uh there's a lot of other overhead that we're going to talk about that in many cases is more important to optimize. Um, optimizing these kernels can miss these higher-level opportunities, and then integrating this new kernel into your production serving engine is not trivial. Um if you look at something like vLLM, SGLang, TensorRT-LLM, it's not as simple as just like, uh you know, rip this one out, drop this one in, and it's going to have ripple effects over the rest of the engine."
+        }
+      ],
+      "alignment_note": "Speaker walks sequentially through cards 01, 02, 03, and 04."
+    },
+    {
+      "scene_index": 43,
+      "start_time": "19:38",
+      "end_time": "20:06",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "The stack: model-level + kernel-level optimizations",
+      "visual_summary": "Two-column optimization loop diagram combining Model-Level Optimization (green) and Kernel-Level Optimization (blue) with a shared End-to-End Model Benchmark and bottleneck feedback loop.",
+      "ocr_details": [
+        "The stack: model-level + kernel-level optimizations",
+        "MODEL-LEVEL OPTIMIZATION",
+        "READ MODEL SOURCE CODE AND BENCHMARK HARNESS",
+        "PROFILE BASELINE RUN",
+        "IDENTIFY FUSION & GRAPH-LEVEL OPPORTUNITIES",
+        "PROPOSE HIGH-LEVEL OPTIMIZATIONS",
+        "FOR EXAMPLE: REDUCE PYTHON LAUNCH OVERHEAD",
+        "FOR EXAMPLE: SEQUENCE & QUANTIZATION FUSION",
+        "PROPOSE CHANGE",
+        "GENERATE CANDIDATE KERNELS",
+        "APPLY CHANGES TO MODEL SOURCE",
+        "EVALUATE",
+        "COMPARE AGAINST PREVIOUS BEST",
+        "KERNEL-LEVEL OPTIMIZATION",
+        "SELECT HIGH-IMPACT KERNELS FROM PROFILER",
+        "ANALYZE BOTTLENECKS (MEMORY, COMPUTE, LAUNCH)",
+        "PROPOSE TARGETED KERNEL CHANGES",
+        "EVALUATE CORRECTNESS AND END-TO-END PERFORMANCE",
+        "RETAIN SUCCESSFUL KERNEL CANDIDATES",
+        "END-TO-END MODEL BENCHMARK",
+        "GET KEY BOTTLENECKS"
+      ],
+      "structured_reconstruction": "flowchart TB\n  subgraph ModelLevel[\"MODEL-LEVEL OPTIMIZATION\"]\n    M1[\"READ MODEL SOURCE CODE AND BENCHMARK HARNESS\"] --> M2[\"PROFILE BASELINE RUN\"]\n    M2 --> M3[\"IDENTIFY FUSION & GRAPH-LEVEL OPPORTUNITIES\"]\n    M3 --> M4[\"PROPOSE HIGH-LEVEL OPTIMIZATIONS\"]\n    M4 --> M5[\"REDUCE PYTHON LAUNCH OVERHEAD / SEQUENCE & QUANTIZATION FUSION\"]\n    M5 --> M6[\"APPLY CHANGES TO MODEL SOURCE\"]\n    M6 --> M7[\"EVALUATE & COMPARE AGAINST PREVIOUS BEST\"]\n  end\n  subgraph KernelLevel[\"KERNEL-LEVEL OPTIMIZATION\"]\n    K1[\"SELECT HIGH-IMPACT KERNELS FROM PROFILER\"] --> K2[\"ANALYZE BOTTLENECKS (MEMORY, COMPUTE, LAUNCH)\"]\n    K2 --> K3[\"PROPOSE TARGETED KERNEL CHANGES\"]\n    K3 --> K4[\"EVALUATE CORRECTNESS AND END-TO-END PERFORMANCE\"]\n    K4 --> K5[\"RETAIN SUCCESSFUL KERNEL CANDIDATES\"]\n  end\n  M7 --> E2E[\"END-TO-END MODEL BENCHMARK\"]\n  K5 --> E2E\n  E2E --> Bottlenecks[\"GET KEY BOTTLENECKS\"]\n  Bottlenecks --> K1\n  Bottlenecks --> M3",
+      "spoken_segments": [
+        {
+          "timestamp": "19:40",
+          "text": "So when we look at, you know, our stack for optimizing kernels with language models, with coding agents, um, it's really looking at both layers at the same time. We want to look at the model-level optimization where we're understanding the full workload, profiling where the time is spent, and propose changes that actually address the bottlenecks. And then yes, on the kernel-level optimization, we are going to do that, but only once we've identified certain kernels as performance critical."
+        }
+      ],
+      "alignment_note": "Speaker contrasts the left green box ('MODEL-LEVEL OPTIMIZATION') with the right blue box ('KERNEL-LEVEL OPTIMIZATION') and their shared profiler/benchmark loop."
+    },
+    {
+      "scene_index": 44,
+      "start_time": "20:06",
+      "end_time": "20:38",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Learning across optimization runs",
+      "visual_summary": "Architecture flowchart showing how both successful and unsuccessful kernel optimization attempts feed into a Kernel Database and Knowledge Base for subsequent optimization loops.",
+      "ocr_details": [
+        "Learning across optimization runs",
+        "SUCCESSFUL OPTIMIZATIONS",
+        "KERNEL DATABASE",
+        "KERNEL PATCH + TEST CASES + BENCHMARKS + WORKLOAD DATA",
+        "KNOWLEDGE BASE",
+        "SUMMARIZE OPTIMIZATION + MEASUREMENTS",
+        "UNSUCCESSFUL OPTIMIZATIONS",
+        "CAUSE + REASON(S) IT FAILED",
+        "FEED INTO NEXT OPTIMIZATION LOOP"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Succ[\"SUCCESSFUL OPTIMIZATIONS\"] --> KD[\"KERNEL DATABASE: KERNEL PATCH + TEST CASES + BENCHMARKS + WORKLOAD DATA\"]\n  Succ --> KB1[\"KNOWLEDGE BASE: SUMMARIZE OPTIMIZATION + MEASUREMENTS\"]\n  Fail[\"UNSUCCESSFUL OPTIMIZATIONS\"] --> KB2[\"KNOWLEDGE BASE: CAUSE + REASON(S) IT FAILED\"]\n  KD --> Next[\"FEED INTO NEXT OPTIMIZATION LOOP\"]\n  KB1 --> Next\n  KB2 --> Next",
+      "spoken_segments": [
+        {
+          "timestamp": "20:08",
+          "text": "And then our framework also will have like some kind of self-improving mechanism. Um, you want your kernels to pass a correctness and end-to-end performance check, retain those as candidates, and then try again, see if you make another change to those kernels. Get lessons from both the successful and the failed attempts to, you know, record that in your agent memory, build this sort of evolving knowledge base of what it looks like to generate, you know, a useful optimization versus something that looks good in an isolated run, but doesn't actually improve end-to-end performance."
+        }
+      ],
+      "alignment_note": "Speaker maps 'successful and failed attempts' directly onto the green 'SUCCESSFUL OPTIMIZATIONS' and beige 'UNSUCCESSFUL OPTIMIZATIONS' branches feeding the 'KNOWLEDGE BASE'."
+    },
+    {
+      "scene_index": 45,
+      "start_time": "20:38",
+      "end_time": "21:22",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Kernel fusion",
+      "visual_summary": "Execution timeline diagram contrasting a typical MoE deployment (five separate kernels with VRAM HBM reads/writes and launch gaps) against Baseten's fused MoE kernel keeping intermediates in registers/shared memory.",
+      "ocr_details": [
+        "Kernel fusion",
+        "TYPICAL DEPLOYMENT",
+        "ROUTE",
+        "SCATTER",
+        "EXPERT GEMM",
+        "ACTIVATION",
+        "GATHER",
+        "WRITE",
+        "READ",
+        "LAUNCH GAP",
+        "VRAM (HBM)",
+        "BASETEN",
+        "FUSED MOE: ROUTE + SCATTER + EXPERT GEMM + ACTIVATION + GATHER",
+        "INTERMEDIATES STAY IN REGISTERS / SHARED MEMORY",
+        "TIME"
+      ],
+      "structured_reconstruction": "flowchart TB\n  subgraph Typical[\"TYPICAL DEPLOYMENT (with VRAM HBM round trips & launch gaps)\"]\n    T1[\"ROUTE\"] -->|WRITE / READ HBM| T2[\"SCATTER\"] -->|LAUNCH GAP + HBM| T3[\"EXPERT GEMM\"] --> T4[\"ACTIVATION\"] --> T5[\"GATHER\"]\n  end\n  subgraph Baseten[\"BASETEN (Single Fused Kernel)\"]\n    B1[\"FUSED MOE: ROUTE + SCATTER + EXPERT GEMM + ACTIVATION + GATHER (Registers / Shared Memory)\"]\n  end",
+      "spoken_segments": [
+        {
+          "timestamp": "20:40",
+          "text": "So what actually does help, what are some of the techniques that address that overhead instead of just looking at the performance of an individual kernel? Big one, I think this is a very well known one, is kernel fusion. Um, if we can combine multiple kernels together to avoid a round trip to and from memory, especially on decode, we're going to save quite a bit of time. Um, because we're going to have number one fewer launches, and number two, we're not going to be bottlenecked on our VRAM bandwidth reading weights from memory, reading/storing values to memory. Um, so fused kernels can yield quite a substantial improvement in performance."
+        }
+      ],
+      "alignment_note": "The diagram shows the eliminated 'WRITE/READ VRAM (HBM)' arrows and 'LAUNCH GAP' in the green Baseten timeline."
+    },
+    {
+      "scene_index": 46,
+      "start_time": "21:22",
+      "end_time": "22:06",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "PDL (Programmatic Dependent Launch)",
+      "visual_summary": "Timeline diagram comparing No PDL, PDL on Blackwell (grid-granular overlap via prelude), and PDL on Vera Rubin (thread-block granular overlap where each Kernel B block starts as soon as its Kernel A block finishes).",
+      "ocr_details": [
+        "PDL (Programmatic Dependent Launch)",
+        "NO PDL",
+        "cudaTriggerProgrammaticLaunchCompletion()",
+        "KERNEL A",
+        "LAUNCH GAP + SYNC BARRIER",
+        "KERNEL B",
+        "B launches only after A has finished and flushed",
+        "PDL ON BLACKWELL",
+        "PRELUDE",
+        "KERNEL B DEPENDENT WORK",
+        "grid-granular: dependent work waits for all of A",
+        "PDL ON VERA RUBIN",
+        "KERNEL A (8 THREAD BLOCKS)",
+        "ONE ROW PER BLOCK",
+        "thread-block granular: each B block starts when its A block is ready",
+        "TIME"
+      ],
+      "structured_reconstruction": "flowchart TB\n  subgraph NoPDL[\"NO PDL\"]\n    A1[\"KERNEL A\"] -->|LAUNCH GAP + SYNC BARRIER| B1[\"KERNEL B (after A finishes & flushes)\"]\n  end\n  subgraph Blackwell[\"PDL ON BLACKWELL (grid-granular)\"]\n    A2[\"KERNEL A\"] --- P2[\"KERNEL B PRELUDE (overlaps end of A)\"] --> B2[\"KERNEL B DEPENDENT WORK (waits for all of A)\"]\n  end\n  subgraph Rubin[\"PDL ON VERA RUBIN (thread-block granular)\"]\n    A3[\"KERNEL A (8 THREAD BLOCKS)\"] -->|each B block starts when its A block is ready| B3[\"KERNEL B (per-block overlap)\"]\n  end",
+      "spoken_segments": [
+        {
+          "timestamp": "21:24",
+          "text": "Um, the second thing is the PDL, programmatic dependent launch. So if you have kernel A and kernel B, usually kernel B can't start in the timeline until kernel A is fully finished and flushes its results in memory. So it's kind of blocking kernel B from scheduling. Um, and if we're able to make the overlap between these two kernels grid-granular, the prelude blocks can start, but the dependent part of B waits for every thread block of A to flush its results from global memory. In order to do this [on Vera Rubin], a single consumer block can begin its dependent work as soon as the data it needs has landed, rather than waiting on the whole grid, meaning that we're able to effectively overlap these kernels slightly and eliminate that gap in performance."
+        }
+      ],
+      "alignment_note": "Speaker walks down the three rows of the diagram: 'NO PDL', 'PDL ON BLACKWELL' (grid-granular prelude), and 'PDL ON VERA RUBIN' (thread-block granular)."
+    },
+    {
+      "scene_index": 47,
+      "start_time": "22:06",
+      "end_time": "22:42",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Host loop minimization",
+      "visual_summary": "CPU/GPU timeline diagram comparing Python Scheduler (one host launch per kernel with gaps) against Reusable CUDA Graphs (1 graph = N kernels, eliminating host loop overhead).",
+      "ocr_details": [
+        "Host loop minimization",
+        "PYTHON SCHEDULER: ONE LAUNCH PER KERNEL",
+        "CPU HOST LOOP",
+        "GPU",
+        "REUSABLE CUDA GRAPHS",
+        "1 GRAPH = N KERNELS",
+        "MUCH LESS TIME",
+        "TIME"
+      ],
+      "structured_reconstruction": "flowchart TB\n  subgraph PythonSched[\"PYTHON SCHEDULER: ONE LAUNCH PER KERNEL\"]\n    CPU1[\"CPU HOST LOOP (per-kernel launches)\"] --> GPU1[\"GPU (kernels separated by launch gaps)\"]\n  end\n  subgraph CudaGraphs[\"REUSABLE CUDA GRAPHS\"]\n    CPU2[\"CPU HOST LOOP (single launch)\"] --> GPU2[\"GPU (1 GRAPH = N KERNELS, much less time)\"]\n  end",
+      "spoken_segments": [
+        {
+          "timestamp": "22:08",
+          "text": "The final thing is host loop minimization. So this is the CPU-side control loop. Um as with many things in inference, we're looking less at the performance of a single component and more about the system as a whole. Um, so, you know, with asynchronous launches, the CPU should run ahead of the GPU and that leaves a backlog of pending work. But if we're able to break this out, instead of scheduling hundreds of kernels one by one, they can be grouped into minimal sets of graphs that reduces the number of launches required, which is going to reduce that host loop bottleneck."
+        }
+      ],
+      "alignment_note": "The diagram contrasts the repetitive blue CPU launch ticks in 'PYTHON SCHEDULER' with the single green graph launch in 'REUSABLE CUDA GRAPHS'."
+    },
+    {
+      "scene_index": 48,
+      "start_time": "22:42",
+      "end_time": "23:14",
+      "visual_type": "SLIDE",
+      "screen_title": "Example optimizations on image generation models",
+      "visual_summary": "Slide describing optimizations applied to Qwen-Image and FLUX.2 served with SGLang on B300 GPUs across three cards.",
+      "ocr_details": [
+        "Example optimizations on image generation models",
+        "Qwen-Image and FLUX.2 served with SGLang on B300 GPUs.",
+        "PRE-PACKED FP8 SCALES: Moving weight-scale packing to model load time.",
+        "FUSED QKV PROJECTION: Merges the three FP8 projections into one GEMM.",
+        "NORMALIZATION + QUANTIZATION: Eliminating the intermediate BF16 write-and-read round trip."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "22:44",
+          "text": "So, as an example, we ran this on some image generation models, Qwen-Image and FLUX.2. The reason for image generation models is that LLMs generally have like very, very well optimized kernels as part of vLLM, SGLang, TensorRT-LLM. Image generation is a little bit more of the Wild West, you can usually find some bigger uplifts there. And looked at some fusion and some other kernel optimization techniques here."
+        }
+      ],
+      "alignment_note": "Speaker introduces the Qwen-Image and FLUX.2 target models and highlights the fusion optimizations listed in the right-hand cards."
+    },
+    {
+      "scene_index": 49,
+      "start_time": "23:14",
+      "end_time": "23:26",
+      "visual_type": "BENCHMARK_TABLE",
+      "screen_title": "Per-step denoise time by configuration (median ms/step, lower is better)",
+      "visual_summary": "Grouped bar chart reporting median ms/step across four model/precision configurations (FLUX.2 FP8, FLUX.2 NVFP4, Qwen-Image FP8, Qwen-Image NVFP4) for Baseline, + Model Level Optimization, and + Kernel Level Optimization.",
+      "ocr_details": [
+        "Per-step denoise time by configuration (median ms/step, lower is better)",
+        "BASELINE",
+        "+ MODEL LEVEL OPTIMIZATION",
+        "+ KERNEL LEVEL OPTIMIZATION",
+        "FLUX.2 FP8: 129.9 | 118.2 | 115.2",
+        "FLUX.2 NVFP4: 84.5 | 74.2 | 72.7",
+        "QWEN-IMAGE FP8: 246.4 | 154.0 | 141.6",
+        "QWEN-IMAGE NVFP4: 161.3 | 145.6 | 131.5"
+      ],
+      "structured_reconstruction": "| Configuration | Baseline (ms/step) | + Model Level Optimization (ms/step) | + Kernel Level Optimization (ms/step) |\n|---|---|---|---|\n| FLUX.2 FP8 | 129.9 | 118.2 | 115.2 |\n| FLUX.2 NVFP4 | 84.5 | 74.2 | 72.7 |\n| Qwen-Image FP8 | 246.4 | 154.0 | 141.6 |\n| Qwen-Image NVFP4 | 161.3 | 145.6 | 131.5 |",
+      "spoken_segments": [
+        {
+          "timestamp": "23:15",
+          "text": "What we found is some pretty strong performance improvements from this agentic framework. And these optimizations were both proposed and implemented entirely by our agentic framework."
+        }
+      ],
+      "alignment_note": "The bar chart shows stepwise latency reductions from both model-level (blue) and kernel-level (green) optimizations across all four configurations."
+    },
+    {
+      "scene_index": 50,
+      "start_time": "23:26",
+      "end_time": "24:00",
+      "visual_type": "SLIDE",
+      "screen_title": "The end goal is agents that make models better and faster and models that make agents better and faster",
+      "visual_summary": "Closing thesis statement slide on a pale yellow background.",
+      "ocr_details": [
+        "The end goal is agents that make models better and faster and models that make agents better and faster"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "23:27",
+          "text": "So the end goal is that agents are making models better and faster and models are making agents better and faster. In order for us to do this, we have to not just point our models at small-scale kernel optimization work, but give them insights into the end-to-end performance of the system, have them identify bottlenecks, and then actually go after those rather than, you know, just pointing it at a single factor like just the speculator, just the KV cache, just the router, just the kernel\u2014you have to look at everything we think together."
+        }
+      ],
+      "alignment_note": "Speaker reads the closing thesis statement verbatim and ties back all four topics of the talk."
+    },
+    {
+      "scene_index": 51,
+      "start_time": "24:00",
+      "end_time": "24:04",
+      "visual_type": "SLIDE",
+      "screen_title": "Thank you!",
+      "visual_summary": "Closing slide with pixel-art blocks, 'Thank you!', and speaker's X/Twitter handle.",
+      "ocr_details": [
+        "Thank you!",
+        "x.com/philipkiely"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "24:00",
+          "text": "So, thank you so much. Um, I am Philip Kiely on Twitter if you want to chat more about this."
+        }
+      ],
+      "alignment_note": "Speaker directs the audience to his handle x.com/philipkiely shown on screen."
+    },
+    {
+      "scene_index": 52,
+      "start_time": "24:04",
+      "end_time": "24:14",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "AI Engineer Code Summit",
+      "visual_summary": "Full-screen camera shot of Philip at the podium wrapping up and packing his laptop.",
+      "ocr_details": [
+        "AI Engineer Code Summit"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "24:05",
+          "text": "I will also be outside hanging out for a little while. Uh, thank you all for your time, um, and have a great time at the rest of the conference."
+        }
+      ],
+      "alignment_note": "Closing remarks on camera at the podium."
+    },
+    {
+      "scene_index": 53,
+      "start_time": "24:14",
+      "end_time": "24:31",
+      "visual_type": "SLIDE",
+      "screen_title": "AI Engineer Code Summit",
+      "visual_summary": "Closing conference outro card displaying 'AI Engineer Code Summit' and 'HTTPS://AI.ENGINEER'.",
+      "ocr_details": [
+        "AI Engineer Code Summit",
+        "HTTPS://AI.ENGINEER"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [],
+      "alignment_note": "Silent conference outro card."
+    }
+  ]
+}
