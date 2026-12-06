@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inference Engineering for Coding Agents — Philip Kiely, Baseten — Handout</title>
+  
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mt-1{margin-top:.25rem}.mt-2{margin-top:.5rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.inline{display:inline}.flex{display:flex}.table{display:table}.grid{display:grid}.w-full{width:100%}.max-w-4xl{max-width:56rem}.cursor-pointer{cursor:pointer}.list-disc{list-style-type:disc}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-baseline{align-items:baseline}.justify-between{justify-content:space-between}.gap-2{gap:.5rem}.gap-4{gap:1rem}.gap-x-4{-moz-column-gap:1rem;column-gap:1rem}.gap-y-1{row-gap:.25rem}.space-y-1>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.25rem*var(--tw-space-y-reverse))}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-slate-100>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249/var(--tw-divide-opacity,1))}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded{border-radius:.25rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138/var(--tw-border-opacity,1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240/var(--tw-border-opacity,1))}.bg-amber-100{--tw-bg-opacity:1;background-color:rgb(254 243 199/var(--tw-bg-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-emerald-100{--tw-bg-opacity:1;background-color:rgb(209 250 229/var(--tw-bg-opacity,1))}.bg-sky-100{--tw-bg-opacity:1;background-color:rgb(224 242 254/var(--tw-bg-opacity,1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249/var(--tw-bg-opacity,1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-indigo-600{--tw-gradient-from:#4f46e5 var(--tw-gradient-from-position);--tw-gradient-to:rgba(79,70,229,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.to-violet-600{--tw-gradient-to:#7c3aed var(--tw-gradient-to-position)}.p-3{padding:.75rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:.375rem;padding-right:.375rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pl-5{padding-left:1.25rem}.pr-3{padding-right:.75rem}.pt-4{padding-top:1rem}.text-left{text-align:left}.align-top{vertical-align:top}.font-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-normal{font-weight:400}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-tight{line-height:1.25}.tracking-wide{letter-spacing:.025em}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14/var(--tw-text-opacity,1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70/var(--tw-text-opacity,1))}.text-indigo-100{--tw-text-opacity:1;color:rgb(224 231 255/var(--tw-text-opacity,1))}.text-indigo-200{--tw-text-opacity:1;color:rgb(199 210 254/var(--tw-text-opacity,1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229/var(--tw-text-opacity,1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202/var(--tw-text-opacity,1))}.text-rose-700{--tw-text-opacity:1;color:rgb(190 18 60/var(--tw-text-opacity,1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139/var(--tw-text-opacity,1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85/var(--tw-text-opacity,1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59/var(--tw-text-opacity,1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.accent-indigo-600{accent-color:#4f46e5}.shadow-sm{--tw-shadow:0 1px 2px 0 rgba(0,0,0,.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.hover\:text-slate-600:hover{--tw-text-opacity:1;color:rgb(71 85 105/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}@media (min-width:768px){.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:grid-cols-\[max-content_1fr\]{grid-template-columns:max-content 1fr}.md\:text-3xl{font-size:1.875rem;line-height:2.25rem}.md\:text-lg{font-size:1.125rem;line-height:1.75rem}}</style>
+  <style>
+    html { scroll-behavior: smooth; }
+    .mermaid-wrap svg { max-width: 100%; height: auto; margin: 0 auto; }
+    @media print {
+      body { background: #fff; }
+      header { background: #fff !important; color: #000 !important; }
+      header * { color: #000 !important; }
+      section, article, tr { break-inside: avoid; }
+      a { text-decoration: none; color: inherit; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+
+
+<body class="bg-slate-50 text-slate-800 antialiased">
+<header class="bg-gradient-to-r from-indigo-600 to-violet-600 text-white">
+  <div class="max-w-4xl mx-auto px-6 py-8">
+    <h1 class="text-2xl md:text-3xl font-bold leading-tight">Inference Engineering for Coding Agents — Philip Kiely, Baseten</h1>
+    <p class="mt-2 text-sm text-indigo-100">
+      AI Engineer · 24 min talk ·
+      <a class="underline hover:text-white" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw" target="_blank" rel="noopener">Watch</a> ·
+      <a class="underline hover:text-white" href="https://vksepm.github.io/youtube-learning/transcripts/2026-12-06_u-Gy1PQ4dYw_enriched.md">Transcript</a> ·
+      2026-12-06 20:40 UTC · <span class="text-indigo-200">gemini-4-hydrogen</span>
+    </p>
+    <p class="mt-4 text-base md:text-lg font-medium text-white">To serve coding agents efficiently, optimize the whole stack before the kernel: route each task to the cheapest capable model, keep KV caches warm across turns, and gate optimization on end-to-end benchmarks.</p>
+  </div>
+</header>
+
+<main class="max-w-4xl mx-auto px-6 py-6 space-y-6">
+
+  
+  <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+    <h2 class="text-lg font-bold text-indigo-700 mb-2">TL;DR</h2>
+    <ul class="list-disc pl-5 space-y-1">
+      <li>Route between one frontier and one flash model: the trained router ran 72% cheaper than always-Opus at -0.8 points pass rate.</li><li>Credible routing needs noise control: four Opus and eight GLM runs per task, then beating random routing with p-values.</li><li>Kernel microbenchmarks mislead - a 0.02ms GEMM didn&#39;t speed the model; end-to-end overheads are the real target.</li><li>Compaction pays back only over many future turns; keep session-affinity headers stable and skip compaction for short subagent turns.</li>
+    </ul>
+    <p class="mt-3 text-sm text-slate-600">Philip Kiely of Baseten (inference and agents) at AI Engineer Code Summit, November 10, 2026, updating a July 2026 talk. All router evidence is Baseten-generated on cleaned public coding benchmarks with multi-run averages, not customer production data; cross-router comparisons are confounded by differing training distributions and model pools. Kernel results come from image-generation models served with SGLang on B300 GPUs, chosen because LLM kernels are already mature.</p>
+  </section>
+  
+
+  
+  <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+      <h2 class="text-lg font-bold text-indigo-700">Evidence &amp; caveats</h2>
+      <p class="text-xs text-slate-500">
+        <span class="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">measured</span> on-screen data ·
+        <span class="px-1.5 py-0.5 rounded bg-sky-100 text-sky-800">stated</span> speaker claim ·
+        <span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">anecdote</span>
+      </p>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm">
+        <thead class="text-left text-xs uppercase tracking-wide text-slate-500 border-b border-slate-200">
+          <tr><th class="py-2 pr-3">When</th><th class="py-2 pr-3">Claim</th><th class="py-2 pr-3">Figures</th><th class="py-2">Caveat</th></tr>
+        </thead>
+        <tbody class="divide-y divide-slate-100 align-top">
+          
+          <tr>
+            <td class="py-2 pr-3 whitespace-nowrap"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=474s" target="_blank" rel="noopener">[07:54]</a><br><span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">measured</span></td>
+            <td class="py-2 pr-3">Averaging multiple runs per task lifts router evaluation above label noise.</td>
+            <td class="py-2 pr-3 text-slate-700">Pooled SNR 0.27 single-run to 1.51 multi-run; per-benchmark multi-run SNR 0.80 to 2.77</td>
+            <td class="py-2 text-slate-600">SWE Atlas QnA remains at 0.80, below 1.0, even after multi-run averaging.</td>
+          </tr>
+          
+          <tr>
+            <td class="py-2 pr-3 whitespace-nowrap"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=510s" target="_blank" rel="noopener">[08:30]</a><br><span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">measured</span></td>
+            <td class="py-2 pr-3">Only Router-1 beat random routing beyond the 95% confidence band; Router-0&#39;s gain stayed inside it.</td>
+            <td class="py-2 pr-3 text-slate-700">Router-1 65.2% pass, $0.072 per task, +2.1 pts versus 63.1% random, p=0.002; Router-0 62.6%, $0.045, p=0.72; always-Opus 66.2% at $0.15; always-GLM 60.7% at $0.02</td>
+            <td class="py-2 text-slate-600">Single public test benchmark; results averaged over runs.</td>
+          </tr>
+          
+          <tr>
+            <td class="py-2 pr-3 whitespace-nowrap"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=646s" target="_blank" rel="noopener">[10:46]</a><br><span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">measured</span></td>
+            <td class="py-2 pr-3">Flash-model intermediate activations predict agent step count, a difficulty signal unavailable for closed models.</td>
+            <td class="py-2 pr-3 text-slate-700">Spearman 0.596 at layer 28 and 0.625 at layer 34, GLM 5.3 Flash layers 0-47</td>
+            <td class="py-2 text-slate-600">Requires running the model without generating a response; Opus 5.5 internals unreadable.</td>
+          </tr>
+          
+          <tr>
+            <td class="py-2 pr-3 whitespace-nowrap"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=754s" target="_blank" rel="noopener">[12:34]</a><br><span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">measured</span></td>
+            <td class="py-2 pr-3">Router overhead stays modest: at most 429 ms P95 at 4 concurrent requests.</td>
+            <td class="py-2 pr-3 text-slate-700">P95 end-to-end router latency 429 ms at 4 concurrent requests, rising to about 660 ms at 8; P50 about 275 ms at 4</td>
+            <td class="py-2 text-slate-600">Measured at 2-8 concurrent requests only.</td>
+          </tr>
+          
+          <tr>
+            <td class="py-2 pr-3 whitespace-nowrap"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=1394s" target="_blank" rel="noopener">[23:14]</a><br><span class="text-[10px] px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800">measured</span></td>
+            <td class="py-2 pr-3">An agentic framework proposed and implemented fusion optimizations (pre-packed FP8 scales, fused QKV projection, normalization-quantization) cutting denoise time.</td>
+            <td class="py-2 pr-3 text-slate-700">Median ms/step, baseline to plus kernel level: Qwen-Image FP8 246.4 to 141.6; Qwen-Image NVFP4 161.3 to 131.5; FLUX.2 FP8 129.9 to 115.2; FLUX.2 NVFP4 84.5 to 72.7</td>
+            <td class="py-2 text-slate-600">Image-generation models on B300 GPUs; LLM kernels already mature, so transfer to LLM serving is unproven.</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+
+  
+  <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+    <h2 class="text-base font-bold text-indigo-700 mb-2">GLM 5.3 Flash versus Opus 5.5: intelligence and per-million-token pricing <a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=274s" target="_blank" rel="noopener">[04:34]</a></h2>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm text-left">
+        <thead class="bg-slate-100 text-slate-600"><tr><th class="px-3 py-1.5 font-semibold">Metric</th><th class="px-3 py-1.5 font-semibold">GLM 5.3 Flash</th><th class="px-3 py-1.5 font-semibold">Opus 5.5</th></tr></thead>
+        <tbody class="divide-y divide-slate-100">
+          <tr><td class="px-3 py-1.5">Intelligence</td><td class="px-3 py-1.5">28 (AA v5 composite)</td><td class="px-3 py-1.5">59 (AA v5, Max)</td></tr><tr><td class="px-3 py-1.5">Input price</td><td class="px-3 py-1.5">$0.15 / 1M tokens</td><td class="px-3 py-1.5">$4.00 / 1M tokens</td></tr><tr><td class="px-3 py-1.5">Cached input price</td><td class="px-3 py-1.5">$0.03 / 1M tokens</td><td class="px-3 py-1.5">$0.20 / 1M tokens</td></tr><tr><td class="px-3 py-1.5">Output price</td><td class="px-3 py-1.5">$0.50 / 1M tokens</td><td class="px-3 py-1.5">$20.00 / 1M tokens</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+  <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+    <h2 class="text-base font-bold text-indigo-700 mb-2">Compounding cost: 1M cached tokens compacted to 250K on GLM-5.3-Flash; assumes compacted prefix stays cached <a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=990s" target="_blank" rel="noopener">[16:30]</a></h2>
+    <div class="overflow-x-auto">
+      <table class="w-full text-sm text-left">
+        <thead class="bg-slate-100 text-slate-600"><tr><th class="px-3 py-1.5 font-semibold">Future requests</th><th class="px-3 py-1.5 font-semibold">Keep cached prefix</th><th class="px-3 py-1.5 font-semibold">Compact</th><th class="px-3 py-1.5 font-semibold">Cost / savings</th></tr></thead>
+        <tbody class="divide-y divide-slate-100">
+          <tr><td class="px-3 py-1.5">1</td><td class="px-3 py-1.5">$0.0300</td><td class="px-3 py-1.5">$0.1375</td><td class="px-3 py-1.5">+358.3%</td></tr><tr><td class="px-3 py-1.5">5</td><td class="px-3 py-1.5">$0.1500</td><td class="px-3 py-1.5">$0.1675</td><td class="px-3 py-1.5">+11.7%</td></tr><tr><td class="px-3 py-1.5">6</td><td class="px-3 py-1.5">$0.1800</td><td class="px-3 py-1.5">$0.1750</td><td class="px-3 py-1.5">-2.8%</td></tr><tr><td class="px-3 py-1.5">20</td><td class="px-3 py-1.5">$0.6000</td><td class="px-3 py-1.5">$0.2800</td><td class="px-3 py-1.5">-53.3%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  
+
+  
+  <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+    <h2 class="text-lg font-bold text-indigo-700 mb-2">System sketch</h2>
+    
+      <div class="mermaid-wrap overflow-x-auto"><svg id="my-svg" width="100%" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="flowchart" style="max-width: 744px; background-color: white;" viewBox="4 4 744 284" role="graphics-document document" aria-roledescription="flowchart-v2"><style>#my-svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;fill:#000000;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#my-svg .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#my-svg .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#my-svg .error-icon{fill:#552222;}#my-svg .error-text{fill:#552222;stroke:#552222;}#my-svg .edge-thickness-normal{stroke-width:1px;}#my-svg .edge-thickness-thick{stroke-width:3.5px;}#my-svg .edge-pattern-solid{stroke-dasharray:0;}#my-svg .edge-thickness-invisible{stroke-width:0;fill:none;}#my-svg .edge-pattern-dashed{stroke-dasharray:3;}#my-svg .edge-pattern-dotted{stroke-dasharray:2;}#my-svg .marker{fill:#666;stroke:#666;}#my-svg .marker.cross{stroke:#666;}#my-svg svg{font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:16px;}#my-svg p{margin:0;}#my-svg .label{font-family:"trebuchet ms",verdana,arial,sans-serif;color:#000000;}#my-svg .cluster-label text{fill:#333;}#my-svg .cluster-label span{color:#333;}#my-svg .cluster-label span p{background-color:transparent;}#my-svg .label text,#my-svg span{fill:#000000;color:#000000;}#my-svg .node rect,#my-svg .node circle,#my-svg .node ellipse,#my-svg .node polygon,#my-svg .node path{fill:#eee;stroke:#999;stroke-width:1px;}#my-svg .rough-node .label text,#my-svg .node .label text,#my-svg .image-shape .label,#my-svg .icon-shape .label{text-anchor:middle;}#my-svg .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#my-svg .rough-node .label,#my-svg .node .label,#my-svg .image-shape .label,#my-svg .icon-shape .label{text-align:center;}#my-svg .node.clickable{cursor:pointer;}#my-svg .root .anchor path{fill:#666!important;stroke-width:0;stroke:#666;}#my-svg .arrowheadPath{fill:#333333;}#my-svg .edgePaths .path{stroke:#666;stroke-width:1px;}#my-svg .flowchart-link{stroke:#666;fill:none;}#my-svg .edgeLabel{background-color:white;text-align:center;}#my-svg .edgeLabel p{background-color:white;}#my-svg .edgeLabel rect{opacity:0.5;background-color:white;fill:white;}#my-svg .labelBkg{background-color:rgba(255, 255, 255, 0.5);}#my-svg .cluster rect{fill:hsl(0, 0%, 98.9215686275%);stroke:#707070;stroke-width:1px;}#my-svg .cluster text{fill:#333;}#my-svg .cluster span{color:#333;}#my-svg .node .collapsed-indicator{fill:#707070;stroke:none;opacity:0.6;}#my-svg .node .collapsed-separator{stroke:#707070;stroke-width:0.75px;}#my-svg div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:"trebuchet ms",verdana,arial,sans-serif;font-size:12px;background:hsl(-160, 0%, 93.3333333333%);border:1px solid #707070;border-radius:2px;pointer-events:none;z-index:100;}#my-svg .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#000000;}#my-svg rect.text{fill:none;stroke-width:0;}#my-svg .icon-shape,#my-svg .image-shape{background-color:white;text-align:center;}#my-svg .icon-shape p,#my-svg .image-shape p{background-color:white;padding:2px;}#my-svg .icon-shape .label rect,#my-svg .image-shape .label rect{opacity:0.5;background-color:white;fill:white;}#my-svg .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#my-svg .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#my-svg .node .neo-node{stroke:#999;}#my-svg [data-look="neo"].node rect,#my-svg [data-look="neo"].cluster rect,#my-svg [data-look="neo"].node polygon{stroke:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look="neo"].swimlane.cluster rect{filter:none;}#my-svg [data-look="neo"].node path{stroke:url(#my-svg-gradient);stroke-width:1px;}#my-svg [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look="neo"].node .neo-line path{stroke:#999;filter:none;}#my-svg [data-look="neo"].node circle{stroke:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look="neo"].node circle .state-start{fill:#000000;}#my-svg [data-look="neo"].icon-shape .icon{fill:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg [data-look="neo"].icon-shape .icon-neo path{stroke:url(#my-svg-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#my-svg :root{--mermaid-font-family:"trebuchet ms",verdana,arial,sans-serif;}</style><g><marker id="my-svg_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-pointEnd-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="11.5" refY="7" markerUnits="userSpaceOnUse" markerWidth="10.5" markerHeight="14" orient="auto"><path d="M 0 0 L 11.5 7 L 0 14 z" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-pointStart-margin" class="marker flowchart-v2" viewBox="0 0 11.5 14" refX="1" refY="7" markerUnits="userSpaceOnUse" markerWidth="11.5" markerHeight="14" orient="auto"><polygon points="0,7 11.5,14 11.5,0" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-circleEnd-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refY="5" refX="12.25" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-circleStart-margin" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-2" refY="5" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" orient="auto"><circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 0; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/></marker><marker id="my-svg_flowchart-v2-crossEnd-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="17.7" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5;"/></marker><marker id="my-svg_flowchart-v2-crossStart-margin" class="marker cross flowchart-v2" viewBox="0 0 15 15" refX="-3.5" refY="7.5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M 1,1 L 14,14 M 1,14 L 14,1" class="arrowMarkerPath" style="stroke-width: 2.5; stroke-dasharray: 1, 0;"/></marker><g class="root"><g class="clusters"/><g class="edges edgePaths"><path d="M88,84L88,116.92893218813452Q88,124 95.07106781186548,124L329.3289321881345,124Q336.4,124 336.4,131.07106781186548L336.4,140" id="my-svg-L_P_R_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 295.0716857910156 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_P_R_0" data-points="W3sieCI6ODgsInkiOjg0fSx7IngiOjg4LCJ5IjoxMjR9LHsieCI6MzM2LjQsInkiOjEyNH0seyJ4IjozMzYuNCwieSI6MTQ0fV0=" data-look="neo" marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)"/><path d="M280,84L280,96.92893218813452Q280,104 287.0710678118655,104L355.72893218813454,104Q362.8,104 362.8,111.07106781186548L362.8,140" id="my-svg-L_S_R_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 129.4716796875 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_S_R_0" data-points="W3sieCI6MjgwLCJ5Ijo4NH0seyJ4IjoyODAsInkiOjEwNH0seyJ4IjozNjIuOCwieSI6MTA0fSx7IngiOjM2Mi44LCJ5IjoxNDR9XQ==" data-look="neo" marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)"/><path d="M472,84L472,96.92893218813452Q472,104 464.9289321881345,104L396.27106781186546,104Q389.2,104 389.2,111.07106781186548L389.2,140" id="my-svg-L_A_R_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 129.47171020507812 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_A_R_0" data-points="W3sieCI6NDcyLCJ5Ijo4NH0seyJ4Ijo0NzIsInkiOjEwNH0seyJ4IjozODkuMiwieSI6MTA0fSx7IngiOjM4OS4yLCJ5IjoxNDR9XQ==" data-look="neo" marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)"/><path d="M664,84L664,116.92893218813452Q664,124 656.9289321881345,124L422.6710678118655,124Q415.6,124 415.6,131.07106781186548L415.6,140" id="my-svg-L_C_R_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 295.07171630859375 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_C_R_0" data-points="W3sieCI6NjY0LCJ5Ijo4NH0seyJ4Ijo2NjQsInkiOjEyNH0seyJ4Ijo0MTUuNiwieSI6MTI0fSx7IngiOjQxNS42LCJ5IjoxNDR9XQ==" data-look="neo" marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)"/><path d="M354,192L354,204.92893218813452Q354,212 346.9289321881345,212L287.0710678118655,212Q280,212 280,219.07106781186548L280,228" id="my-svg-L_R_F_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 100.67171478271484 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_R_F_0" data-points="W3sieCI6MzU0LCJ5IjoxOTJ9LHsieCI6MzU0LCJ5IjoyMTJ9LHsieCI6MjgwLCJ5IjoyMTJ9LHsieCI6MjgwLCJ5IjoyMzJ9XQ==" data-look="neo" marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)"/><path d="M398,192L398,204.92893218813452Q398,212 405.0710678118655,212L464.9289321881345,212Q472,212 472,219.07106781186548L472,228" id="my-svg-L_R_G_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style="stroke-dasharray: 0 0 100.67171478271484 4; stroke-dashoffset: 0;;" data-edge="true" data-et="edge" data-id="L_R_G_0" data-points="W3sieCI6Mzk4LCJ5IjoxOTJ9LHsieCI6Mzk4LCJ5IjoyMTJ9LHsieCI6NDcyLCJ5IjoyMTJ9LHsieCI6NDcyLCJ5IjoyMzJ9XQ==" data-look="neo" marker-end="url(#my-svg_flowchart-v2-pointEnd-margin)"/></g><g class="edgeLabels"/><g class="nodes"><g class="node default" id="my-svg-flowchart-P-0" data-look="neo" transform="translate(88, 60)"><rect class="basic label-container" style="" x="-76" y="-24" width="152" height="48"/><g class="label" style="" transform="translate(-60, -12)"><rect/><foreignObject width="120" height="24"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Prompt</p></span></div></foreignObject></g></g><g class="node default" id="my-svg-flowchart-R-1" data-look="neo" transform="translate(376, 168)"><rect class="basic label-container" style="" x="-76" y="-24" width="152" height="48"/><g class="label" style="" transform="translate(-60, -12)"><rect/><foreignObject width="120" height="24"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Router</p></span></div></foreignObject></g></g><g class="node default" id="my-svg-flowchart-S-2" data-look="neo" transform="translate(280, 48)"><rect class="basic label-container" style="" x="-76" y="-36" width="152" height="72"/><g class="label" style="" transform="translate(-60, -24)"><rect/><foreignObject width="120" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Structured task attributes</p></span></div></foreignObject></g></g><g class="node default" id="my-svg-flowchart-A-4" data-look="neo" transform="translate(472, 48)"><rect class="basic label-container" style="" x="-76" y="-36" width="152" height="72"/><g class="label" style="" transform="translate(-60, -24)"><rect/><foreignObject width="120" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Internal model activations</p></span></div></foreignObject></g></g><g class="node default" id="my-svg-flowchart-C-6" data-look="neo" transform="translate(664, 48)"><rect class="basic label-container" style="" x="-76" y="-36" width="152" height="72"/><g class="label" style="" transform="translate(-60, -24)"><rect/><foreignObject width="120" height="48"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: break-spaces; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Success and cost predictions</p></span></div></foreignObject></g></g><g class="node default" id="my-svg-flowchart-F-9" data-look="neo" transform="translate(280, 256)"><rect class="basic label-container" style="" x="-76" y="-24" width="152" height="48"/><g class="label" style="" transform="translate(-60, -12)"><rect/><foreignObject width="120" height="24"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Frontier model</p></span></div></foreignObject></g></g><g class="node default" id="my-svg-flowchart-G-11" data-look="neo" transform="translate(472, 256)"><rect class="basic label-container" style="" x="-76" y="-24" width="152" height="48"/><g class="label" style="" transform="translate(-60, -12)"><rect/><foreignObject width="120" height="24"><div xmlns="http://www.w3.org/1999/xhtml" style="display: table; white-space: nowrap; line-height: 1.5; max-width: 120px; text-align: center; width: 120px;"><span class="nodeLabel"><p>Flash model</p></span></div></foreignObject></g></g></g></g></g><defs><filter id="my-svg-drop-shadow" height="130%" width="130%"><feDropShadow dx="4" dy="4" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"/></filter></defs><defs><filter id="my-svg-drop-shadow-small" height="150%" width="150%"><feDropShadow dx="2" dy="2" stdDeviation="0" flood-opacity="0.06" flood-color="#000000"/></filter></defs><linearGradient id="my-svg-gradient" gradientUnits="objectBoundingBox" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="hsl(0, 0%, 83.3333333333%)" stop-opacity="1"/><stop offset="100%" stop-color="hsl(0, 0%, 88.9215686275%)" stop-opacity="1"/></linearGradient></svg></div>
+    
+    <details class="mt-2 text-xs text-slate-500">
+      <summary class="cursor-pointer">Diagram source</summary>
+      <pre class="mt-2 bg-slate-100 rounded p-3 overflow-x-auto"><code>flowchart TD
+  P[Prompt] --&gt; R[Router]
+  S[Structured task attributes] --&gt; R
+  A[Internal model activations] --&gt; R
+  C[Success and cost predictions] --&gt; R
+  R --&gt; F[Frontier model]
+  R --&gt; G[Flash model]</code></pre>
+    </details>
+  </section>
+  
+
+  
+  <section class="space-y-4">
+    <h2 class="text-lg font-bold text-indigo-700">Deep dives</h2>
+    
+    <article class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+      <h3 class="font-semibold text-slate-900"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=346s" target="_blank" rel="noopener">[05:46]</a> Training and testing a router</h3>
+      <ul class="mt-2 list-disc pl-5 space-y-1 text-sm">
+        <li>Objective: predicted success minus a penalty proportional to predicted cost, computed per task, not per token.</li><li>Clean traces before training: fix grader errors, drop broken environments, add anti-cheating safeguards, remove in-distribution tasks.</li><li>Control label noise (pass or fail varies by run) and selection noise (lucky random routing) before comparing.</li>
+      </ul>
+      <p class="mt-2 text-sm"><span class="font-semibold text-indigo-700">Why it matters:</span> The methodology transfers directly: a customer router needs cleaned traces, multi-run averages, and a random-routing null before gains mean anything. (inference)</p>
+      <p class="mt-1 text-sm"><span class="font-semibold text-rose-700">Watch out:</span> Over 90% of the training mix was software-engineering benchmarks; other task types were barely represented.</p>
+    </article>
+    
+    <article class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+      <h3 class="font-semibold text-slate-900"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=558s" target="_blank" rel="noopener">[09:18]</a> Signals that carry routing value</h3>
+      <ul class="mt-2 list-disc pl-5 space-y-1 text-sm">
+        <li>Embedding heads predicting success and cost, routed on their ratio, beat success-only or cost-only heads.</li><li>A probe predicted benchmark identity with 89% balanced accuracy, but actual model advantage was only weakly correlated.</li><li>Structured task attributes (scope, domain knowledge, ambiguity) carried the legitimate signal.</li>
+      </ul>
+      <p class="mt-2 text-sm"><span class="font-semibold text-indigo-700">Why it matters:</span> Defines the features to log for a customer router: task attributes and success labels from the deployment&#39;s own traces, plus internals if the cheap model is open-weight. (inference)</p>
+      <p class="mt-1 text-sm"><span class="font-semibold text-rose-700">Watch out:</span> Activation features require open-weight models; the frontier model exposes no internals.</p>
+    </article>
+    
+    <article class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+      <h3 class="font-semibold text-slate-900"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=874s" target="_blank" rel="noopener">[14:34]</a> KV-aware routing: session affinity and compaction</h3>
+      <ul class="mt-2 list-disc pl-5 space-y-1 text-sm">
+        <li>Send a session-affinity header, stable for one conversation or agent task including subagents; new value for unrelated work.</li><li>Compaction costs input-price tokens plus the summarization prompt, then saves only across future turns on the compacted context.</li><li>Models now compact themselves well; harness-driven or deterministic compaction is obsolete because summarization is in their RL training.</li>
+      </ul>
+      <p class="mt-2 text-sm"><span class="font-semibold text-indigo-700">Why it matters:</span> Header work is client-side and provider-agnostic, and the compaction decision reduces to expected future turns versus the cached-input price gap. (inference)</p>
+      <p class="mt-1 text-sm"><span class="font-semibold text-rose-700">Watch out:</span> Switching models mid-task forfeits the warm KV cache and reprocesses conversation context.</p>
+    </article>
+    
+    <article class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+      <h3 class="font-semibold text-slate-900"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=1054s" target="_blank" rel="noopener">[17:34]</a> Speculation matched to the workload</h3>
+      <ul class="mt-2 list-disc pl-5 space-y-1 text-sm">
+        <li>DSpark replaced DFlash because an extra Markov head builds sequential chains, raising token acceptance.</li><li>Train speculators on exact deployment languages and real agent trajectories; evaluate on held-out repositories.</li><li>N-gram speculation needs no draft model: build the dictionary during prefill for code completion and revision.</li>
+      </ul>
+      <p class="mt-2 text-sm"><span class="font-semibold text-indigo-700">Why it matters:</span> Acceptance rate, driven by training-data match to deployment trajectories, determines speculative speedup more than draft sophistication. (inference)</p>
+      <p class="mt-1 text-sm"><span class="font-semibold text-rose-700">Watch out:</span> Section largely skipped for time; no acceptance-rate numbers appear in this talk.</p>
+    </article>
+    
+    <article class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+      <h3 class="font-semibold text-slate-900"><a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=1122s" target="_blank" rel="noopener">[18:42]</a> Agentic kernels: end-to-end beats microbenchmarks</h3>
+      <ul class="mt-2 list-disc pl-5 space-y-1 text-sm">
+        <li>A faster GEMM microbenchmark did not speed the model; kernel configuration depends on production workload and traffic.</li><li>Profile end-to-end first; propose model-level changes (fusion, graph opportunities, launch overhead) before individual kernels.</li><li>Retain candidates only after correctness and end-to-end checks; record successes and failures for the next loop.</li>
+      </ul>
+      <p class="mt-2 text-sm"><span class="font-semibold text-indigo-700">Why it matters:</span> Gate kernel work on the customer&#39;s actual serving benchmark; microbenchmark wins routinely vanish under production batch sizes and traffic. (inference)</p>
+      <p class="mt-1 text-sm"><span class="font-semibold text-rose-700">Watch out:</span> Integrating a new kernel into production serving engines (vLLM, SGLang, TensorRT-LLM) is nontrivial with ripple effects.</p>
+    </article>
+    
+  </section>
+  
+
+  
+  <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+    <h2 class="text-lg font-bold text-indigo-700">Field playbook <span class="text-xs font-normal text-slate-500">(inferred from the talk, not claims made in it)</span></h2>
+    <div class="mt-3 grid gap-4 md:grid-cols-3 text-sm">
+      <div><h3 class="font-semibold mb-1">Ask the customer</h3><ul class="list-disc pl-5 space-y-1"><li>Which frontier-flash pair would we route between, and where are task successes and failures logged today?</li><li>Do we have production traces with success labels, or must a router start from public benchmarks?</li><li>How many turns do agent and subagent sessions run, and what is the current prefix-cache hit rate?</li></ul></div>
+      <div><h3 class="font-semibold mb-1">Measure in a pilot</h3><ul class="list-disc pl-5 space-y-1"><li>Pass rate and cost per task against always-flash, always-frontier, and random-routing baselines, with p-values.</li><li>P95 router-added latency at realistic concurrency, plus prefix-cache hit rate across turns.</li><li>End-to-end serving latency before and after kernel changes, under production batch sizes.</li></ul></div>
+      <div><h3 class="font-semibold mb-1">Where it breaks</h3><ul class="list-disc pl-5 space-y-1"><li>Router trained on benchmark-style prompts misroutes vague production requests like pasted stack traces.</li><li>Mid-task model switching forfeits warm KV caches, reprocessing context and erasing savings.</li><li>Kernels tuned to pilot traffic regress under production batch sizes; engine integration ripples destabilize serving.</li></ul></div>
+    </div>
+  </section>
+  
+
+  
+  <section class="bg-amber-50 rounded-xl border border-amber-200 p-5">
+    <h2 class="text-lg font-bold text-amber-800 mb-2">What the talk does not establish</h2>
+    <ul class="list-disc pl-5 space-y-1 text-sm"><li>No measured production results; production routing challenges are described qualitatively only.</li><li>Router trained and tested on public benchmarks; performance on customer task distributions untested.</li><li>Agentic kernel gains shown only on image-generation models, not LLM serving.</li></ul>
+  </section>
+  
+
+  
+  <section class="bg-white rounded-xl border border-slate-200 shadow-sm p-5">
+    <h2 class="text-lg font-bold text-indigo-700 mb-2">Checklist</h2>
+    <ul class="space-y-2 text-sm">
+      
+      <li class="flex items-start gap-2"><input type="checkbox" class="mt-1 accent-indigo-600"><span>Test any router against random routing with p-values before trusting its gains. <a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=510s" target="_blank" rel="noopener">[08:30]</a></span></li>
+      
+      <li class="flex items-start gap-2"><input type="checkbox" class="mt-1 accent-indigo-600"><span>Add a stable session-affinity header to every agent request, shared across subagents. <a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=874s" target="_blank" rel="noopener">[14:34]</a></span></li>
+      
+      <li class="flex items-start gap-2"><input type="checkbox" class="mt-1 accent-indigo-600"><span>Compute compaction break-even from the cached-input price gap and expected future turns. <a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=990s" target="_blank" rel="noopener">[16:30]</a></span></li>
+      
+      <li class="flex items-start gap-2"><input type="checkbox" class="mt-1 accent-indigo-600"><span>Gate kernel optimizations on the end-to-end serving benchmark, never the microbenchmark. <a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=1106s" target="_blank" rel="noopener">[18:26]</a></span></li>
+      
+      <li class="flex items-start gap-2"><input type="checkbox" class="mt-1 accent-indigo-600"><span>Log failed optimization attempts with causes alongside successes for the next loop. <a class="font-mono text-xs text-indigo-600 hover:underline" href="https://www.youtube.com/watch?v=u-Gy1PQ4dYw&amp;t=1208s" target="_blank" rel="noopener">[20:08]</a></span></li>
+      
+    </ul>
+  </section>
+  
+
+  
+  <section class="text-sm text-slate-600">
+    <h2 class="text-base font-bold text-slate-700 mb-1">Terms as used in the talk</h2>
+    <dl class="grid gap-x-4 gap-y-1 md:grid-cols-[max-content_1fr]">
+      <dt class="font-semibold">Label noise</dt><dd>Same model passes a task in one run and fails it in another.</dd><dt class="font-semibold">Selection noise</dt><dd>A random router looks effective because easy tasks chance into the cheap model.</dd><dt class="font-semibold">Kernel fusion</dt><dd>Combines route, scatter, expert GEMM, activation, and gather; intermediates stay in registers, skipping HBM round trips.</dd><dt class="font-semibold">PDL</dt><dd>Programmatic Dependent Launch: overlapping dependent kernel launches, thread-block granular on Vera Rubin.</dd><dt class="font-semibold">Reusable CUDA graphs</dt><dd>One graph launch replays many kernels, minimizing host-loop launch overhead.</dd>
+    </dl>
+  </section>
+  
+
+  <footer class="text-xs text-slate-400 border-t border-slate-200 pt-4">
+    Generated by the Hermes YouTube Learning Pipeline from the
+    <a class="underline hover:text-slate-600" href="https://vksepm.github.io/youtube-learning/transcripts/2026-12-06_u-Gy1PQ4dYw_enriched.md">interleaved transcript</a>.
+    Figures come from the speaker's slides; verify against the video before relying on them.
+  </footer>
+</main>
+</body>
+</html>
