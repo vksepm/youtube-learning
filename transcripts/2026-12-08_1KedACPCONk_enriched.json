@@ -1,0 +1,997 @@
+{
+  "estimated_duration_seconds": 1024,
+  "scenes": [
+    {
+      "scene_index": 1,
+      "start_time": "00:00",
+      "end_time": "00:11",
+      "visual_type": "SLIDE",
+      "screen_title": "AI Engineer Code Summit",
+      "visual_summary": "Opening event title cards on a black background showing the AI Engineer Code Summit logo, presenter credit for Google DeepMind, and Platinum Sponsors.",
+      "ocr_details": [
+        "AI Engineer Code Summit",
+        "PRESENTED BY Google DeepMind",
+        "PLATINUM SPONSORS",
+        "aws",
+        "Devin",
+        "databricks",
+        "exa",
+        "FACTORY",
+        "Sonar"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:00",
+          "text": "All right, super excited to"
+        }
+      ],
+      "alignment_note": "The speaker begins his opening greeting over the final sponsor title card before the camera cuts to the stage."
+    },
+    {
+      "scene_index": 2,
+      "start_time": "00:12",
+      "end_time": "00:13",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "Stage View - AI Engineer Code Summit Podium",
+      "visual_summary": "Full-frame shot of speaker Ankit Mathur standing behind the 'AI Engineer Code Summit' podium in front of the large projection screen.",
+      "ocr_details": [
+        "AI Engineer Code Summit",
+        "agent work..."
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:12",
+          "text": "be here. My name is Ankit."
+        }
+      ],
+      "alignment_note": "Ankit introduces himself as the broadcast transitions from the sponsor bumper to the stage camera and then to the slide-plus-speaker layout."
+    },
+    {
+      "scene_index": 3,
+      "start_time": "00:14",
+      "end_time": "00:27",
+      "visual_type": "SLIDE",
+      "screen_title": "The rise of the agent workforce",
+      "visual_summary": "Title slide with Databricks branding, dark slate background, and speaker Ankit Mathur visible in a picture-in-picture box on the left alongside the event lower-third banner.",
+      "ocr_details": [
+        "databricks",
+        "The rise of the agent workforce",
+        "Ankit Mathur",
+        "The Rise of the Agent Workforce: Rethinking Agent Infrastructure",
+        "Ankit Mathur / Member of Technical Staff | databricks",
+        "AI Engineer Code Summit | PRESENTED BY Google DeepMind"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:14",
+          "text": "I'm from Databricks. Uh, I work on AI infrastructure there. And today I'm going"
+        },
+        {
+          "timestamp": "00:20",
+          "text": "to talk about, uh, the rise of the agent workforce and how we're building our agent infrastructure to support what we think is the next generation of agents."
+        }
+      ],
+      "alignment_note": "The title slide remains displayed while Ankit states his role on AI infrastructure at Databricks and introduces the talk's topic."
+    },
+    {
+      "scene_index": 4,
+      "start_time": "00:28",
+      "end_time": "00:38",
+      "visual_type": "SLIDE",
+      "screen_title": "Blank Transition Slide",
+      "visual_summary": "Blank dark slate slide canvas while Ankit speaks in the left panel, setting up a broader perspective before revealing the chess analogy.",
+      "ocr_details": [
+        "The Rise of the Agent Workforce: Rethinking Agent Infrastructure",
+        "Ankit Mathur / Member of Technical Staff | databricks"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:28",
+          "text": "I wanted to start by taking a step back and thinking about how we help computers become good at other things, uh, better even than humans. And one of the games I grew up playing"
+        }
+      ],
+      "alignment_note": "The slide clears to a blank dark canvas as Ankit asks the audience to take a step back and introduces his childhood game analogy."
+    },
+    {
+      "scene_index": 5,
+      "start_time": "00:39",
+      "end_time": "00:55",
+      "visual_type": "SLIDE",
+      "screen_title": "Chess Endgame Position",
+      "visual_summary": "A single 8x8 dark-themed chessboard appears in the center of the slide showing an endgame position with white rook on a1, white king/pawn pieces on the e-file, black king on d8, and black rook on h8.",
+      "ocr_details": [
+        "The Rise of the Agent Workforce: Rethinking Agent Infrastructure"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "00:39",
+          "text": "a lot was chess. Uh, it's one of the great examples of something where computers became way better than humans a long time ago. But I think it's important to think about why that happened"
+        },
+        {
+          "timestamp": "00:50",
+          "text": "and how we can apply those lessons today. One of the biggest, you know, to summarize at a high level, a lot of work went into it. The biggest thing that agents were able to do, that computers were able to do,"
+        }
+      ],
+      "alignment_note": "The chessboard appears right as Ankit names chess as an example where computers surpassed humans."
+    },
+    {
+      "scene_index": 6,
+      "start_time": "00:56",
+      "end_time": "01:59",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Chess Decision Space Exploration (5% / 5% / 95%)",
+      "visual_summary": "The single chessboard branches horizontally into three candidate moves (at 00:56), then expands downward into a multi-level search tree (at 00:59-01:02) with evaluated win probabilities labeled '5%', '5%', and '95%' beneath the top-level boards and sub-boards below.",
+      "ocr_details": [
+        "5%",
+        "5%",
+        "95%"
+      ],
+      "structured_reconstruction": "flowchart TD\n  Root[\"Initial Chess Position\"] --> M1[\"Candidate Move 1 (5%)\"]\n  Root --> M2[\"Candidate Move 2 (5%)\"]\n  Root --> M3[\"Candidate Move 3 (95%)\"]\n  M1 --> M1a[\"Sub-branch 1A\"]\n  M1 --> M1b[\"Sub-branch 1B\"]\n  M2 --> M2a[\"Sub-branch 2A\"]\n  M2 --> M2b[\"Sub-branch 2B\"]\n  M3 --> M3a[\"Sub-branch 3A\"]\n  M3 --> M3b[\"Sub-branch 3B\"]\n  M1a --> L1[\"Leaf States\"]\n  M1b --> L2[\"Leaf States\"]\n  M2a --> L3[\"Leaf States\"]\n  M2b --> L4[\"Leaf States\"]\n  M3a --> L5[\"Leaf States\"]\n  M3b --> L6[\"Leaf States\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "00:58",
+          "text": "was explore the space of decisions much more effectively than humans. For most complex problems, there's actually a bunch of different ways you can solve the problem."
+        },
+        {
+          "timestamp": "01:10",
+          "text": "And at each turn, you can kind of think of three more decisions that you can make. And really, it's the exploration of that space that all of us are engaged in. All of us who solve hard problems are engaged"
+        },
+        {
+          "timestamp": "01:20",
+          "text": "in the search space for what's an amazing product, what's the right solution to this math problem, and etc., right? Uh, and I think we've seen some really exciting progress from the labs"
+        },
+        {
+          "timestamp": "01:30",
+          "text": "like Anthropic, OpenAI, and Google, on solving problems that are well-formed. So, you know, if you think about chess, it can be modeled effectively. You can evaluate your position."
+        },
+        {
+          "timestamp": "01:41",
+          "text": "Uh, you can actually play, simulate it, you can try different moves and safely think about all the different alternatives. Similarly, with math problems, often the ones that agents"
+        },
+        {
+          "timestamp": "01:50",
+          "text": "are really good at solving, you can actually verify if you got the result right. Uh, and how do we then take that mindset and apply it to the problems that we actually"
+        }
+      ],
+      "alignment_note": "The three-way split at 00:56 and expanding tree at 01:00 directly illustrate 'at each turn, you can kind of think of three more decisions' and evaluating/simulating positions (5%, 5%, 95%)."
+    },
+    {
+      "scene_index": 7,
+      "start_time": "02:00",
+      "end_time": "03:03",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Most people solving a problem think single threaded",
+      "visual_summary": "Progressive node-graph slide showing three evolutionary stages: 'Single threaded' (a single white dot at 02:00), 'Basic agents' (one branch splitting into 3 green nodes at 02:24), and 'Teams of agents' (multi-stage parallel fan-out into a dense column of green nodes at 02:52).",
+      "ocr_details": [
+        "databricks",
+        "Most people solving a problem think single threaded",
+        "Single threaded",
+        "Basic agents",
+        "Teams of agents"
+      ],
+      "structured_reconstruction": "flowchart LR\n  S[\"Single threaded\"] --> B1[\"Basic agent 1\"]\n  S --> B2[\"Basic agent 2\"]\n  S --> B3[\"Basic agent 3\"]\n  B1 --> T1[\"Team of agents 1..N\"]\n  B2 --> T2[\"Team of agents 1..N\"]\n  B3 --> T3[\"Team of agents 1..N\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "02:00",
+          "text": "we face day-to-day. I think let's\u2014everyone here is an engineer, so let's take it to engineering for a bit. Uh I think, you know, if you take it to the pre-AI"
+        },
+        {
+          "timestamp": "02:10",
+          "text": "days, uh most people think about solving a single problem, and they're kind of single-threaded on that problem for the time that they're writing code on it. Uh and, you know, as a company or a product,"
+        },
+        {
+          "timestamp": "02:20",
+          "text": "if you wanted to solve more problems, you brought in more people. And the very basic version of agents just helps create leverage for that engineer. Now you can be single threaded"
+        },
+        {
+          "timestamp": "02:30",
+          "text": "on three things at the same time and ultimately that helps you explore new product ideas, ship faster, iterate faster, and that's obviously very exciting. But it's not actually"
+        },
+        {
+          "timestamp": "02:40",
+          "text": "close to what we needed to do to win at chess or any of these other problems. What we're seeing at the absolute frontier are these teams of agents that are able to make significant progress by"
+        },
+        {
+          "timestamp": "02:50",
+          "text": "exploring the decision space more effectively. So how do we move towards that world where we actually have these teams of agents that are coherently attempting to solve problems?"
+        },
+        {
+          "timestamp": "03:00",
+          "text": "It's actually quite complex, and we think it requires a little bit different type of infrastructure."
+        }
+      ],
+      "alignment_note": "The visual shifts from 1 node ('Single threaded') to 3 green nodes ('Basic agents') at 02:24 when Ankit mentions being 'single threaded on three things at the same time', and expands to the dense fan-out ('Teams of agents') at 02:52 as he discusses 'teams of agents'."
+    },
+    {
+      "scene_index": 8,
+      "start_time": "03:04",
+      "end_time": "03:18",
+      "visual_type": "SLIDE",
+      "screen_title": "How do we give agents a realistic world to explore?",
+      "visual_summary": "Full-slide centered thesis question with 'a realistic world' highlighted in teal.",
+      "ocr_details": [
+        "How do we give agents a realistic world to explore?"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "03:04",
+          "text": "Specifically, I think an important question to ask is how do we give agents a realistic"
+        },
+        {
+          "timestamp": "03:10",
+          "text": "world to explore? Because in other problems, we're able to help define that world very effectively. But even in software engineering, we actually really struggle to do that."
+        }
+      ],
+      "alignment_note": "Ankit reads the exact question displayed on the slide to frame the core infrastructure challenge."
+    },
+    {
+      "scene_index": 9,
+      "start_time": "03:19",
+      "end_time": "04:13",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Software factories demand a new model of validation",
+      "visual_summary": "A Git-style branching diagram appears progressively: first 'Main' and 'My PR' branching off cleanly in green (03:32), then at 03:52 multiple rapid PRs merge into 'Main' while 'My PR' turns red to indicate it is immediately stale.",
+      "ocr_details": [
+        "databricks",
+        "Software factories demand a new model of validation",
+        "Main",
+        "My PR"
+      ],
+      "structured_reconstruction": "flowchart LR\n  M0((Main)) --> M1(( ))\n  M0 --> PR0((My PR))\n  M1 --> M2(( )) --> M3(( )) --> M4(( )) --> M5(( )) --> M6((Main latest))\n  C1((PR 1)) --> M2\n  C2((PR 2)) --> M3\n  C3((PR 3)) --> M4\n  C4((PR 4)) --> M5\n  C5((PR 5)) --> M6\n  PR0 --> PR1((Stale PR))",
+      "spoken_segments": [
+        {
+          "timestamp": "03:19",
+          "text": "Like, just consider this movement towards software factories, right, where you're away from the agents and you're actually operating a bunch of agents that are working on a problem. How do"
+        },
+        {
+          "timestamp": "03:30",
+          "text": "you validate that those agents are effective? Like, before, you had a branch, you had main, you branched your PR off of that. Maybe you have an agent working on that PR and"
+        },
+        {
+          "timestamp": "03:40",
+          "text": "you have some reasonable assertion that you have some tests or something like that that help you guide your development. But"
+        },
+        {
+          "timestamp": "03:50",
+          "text": "if you're actually merging tens of PRs a minute or even more, right? Like if you play out the future of factories of agents building code and software,"
+        },
+        {
+          "timestamp": "04:00",
+          "text": "your PR is just out of date the moment you branched. The moment you started you're already out of date. And so it demands a different mindset of thinking of how do we verify these things? You actually"
+        },
+        {
+          "timestamp": "04:10",
+          "text": "might want to move most of your verification to post merge."
+        }
+      ],
+      "alignment_note": "The transition of 'My PR' from green to red with five incoming merges onto 'Main' visually reinforces 'Your PR is just out of date the moment you branched'."
+    },
+    {
+      "scene_index": 10,
+      "start_time": "04:14",
+      "end_time": "04:43",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Don't test. Simulate.",
+      "visual_summary": "Headline 'Don't test. Simulate.' with 'Simulate.' in red. Below, a green 'Production' timeline containing icons for code (</>), database, and filesystem branches upward at 04:36 into an orange/red 'Simulation' timeline with mirrored icons.",
+      "ocr_details": [
+        "databricks",
+        "Don't test. Simulate.",
+        "Production",
+        "Simulation"
+      ],
+      "structured_reconstruction": "flowchart LR\n  P0[\"Production: Code / DB / Files\"] --> P1(( )) --> P2(( ))\n  P1 --> S1[\"Simulation: Code / DB / Files\"] --> S2(( ))",
+      "spoken_segments": [
+        {
+          "timestamp": "04:14",
+          "text": "And so that kind of brings me to this a little bit radical idea. I don't think we should try to write hundreds or thousands"
+        },
+        {
+          "timestamp": "04:21",
+          "text": "of unit tests. Instead I want to explore this idea of simulating reality. Can I give my agent a faithful reproduction of what's actually there in the"
+        },
+        {
+          "timestamp": "04:30",
+          "text": "real world in my production code, in my production agent? And let it work on that. And when you can do that, you can actually do that at scale. If you find"
+        },
+        {
+          "timestamp": "04:40",
+          "text": "a way to simulate reality, then you can actually do that across lots of different explorations."
+        }
+      ],
+      "alignment_note": "As Ankit asks 'Can I give my agent a faithful reproduction of what's actually there in the real world', the 'Simulation' branch forks off from 'Production' with identical state icons."
+    },
+    {
+      "scene_index": 11,
+      "start_time": "04:44",
+      "end_time": "05:36",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Production data pipeline.",
+      "visual_summary": "A box labeled 'Production data pipeline' ('Tables \u00b7 Compute \u00b7 ...') sits on a green timeline with an 'Agent' node above it. At 04:57 the agent moves forward and displays '\"The pipeline failed.\"', and at 05:15 a red 'Branch here' marker appears on the production timeline.",
+      "ocr_details": [
+        "databricks",
+        "Production data pipeline.",
+        "Agent",
+        "Production data pipeline",
+        "Tables \u00b7 Compute \u00b7 ...",
+        "\"The pipeline failed.\"",
+        "Branch here"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Pipeline[\"Production data pipeline (Tables, Compute, ...)\"] --> T1(( )) --> B[\"Branch here\"] --> T2(( )) --> T3(( ))\n  Agent[\"Agent\"] --> Fail[\"The pipeline failed.\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "04:44",
+          "text": "At Databricks one of the big things that people do on our platform is build data pipelines. We've"
+        },
+        {
+          "timestamp": "04:50",
+          "text": "got tens of thousands of data pipelines on Databricks. Uh, and the biggest problem that happens with pipelines is that they break. Um, and in this era of agents,"
+        },
+        {
+          "timestamp": "05:00",
+          "text": "what people want is they want to fix those broken pipelines with agents. Because these are serious business problems that are, you know, caused by a broken pipeline."
+        },
+        {
+          "timestamp": "05:10",
+          "text": "If a pipeline breaks, that business cannot operate that day. And so this becomes a major emergency. But like, how do you actually validate this with an agent? Do you trust it on"
+        },
+        {
+          "timestamp": "05:20",
+          "text": "your production data pipeline? It's pretty risky because writes might not be idempotent, even reads might be extremely expensive and affect other use cases in production, right? Sometimes"
+        },
+        {
+          "timestamp": "05:30",
+          "text": "it's not fully broken, it's just partially broken. One of the things we started doing was building on top of branchable infrastructure."
+        }
+      ],
+      "alignment_note": "The red 'Branch here' indicator appears at 05:15 while Ankit highlights the risk of running an unverified agent directly on a production data pipeline."
+    },
+    {
+      "scene_index": 12,
+      "start_time": "05:37",
+      "end_time": "06:53",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Branch the data platform.",
+      "visual_summary": "The red 'Branch here' point forks into two orange branches inside a 'BRANCHED DATA PLATFORM' container, each with 'Tables \u00b7 Compute \u00b7 ...'. At 05:52 the branches display 'Investigate upstream pipeline health' and 'Inspect recent pipeline code edits'. At 06:20 the top branch turns green with 'Propose upstream fix' while the bottom production line is labeled 'Live world continues'.",
+      "ocr_details": [
+        "databricks",
+        "Branch the data platform.",
+        "BRANCHED DATA PLATFORM",
+        "Tables \u00b7 Compute \u00b7 ...",
+        "Investigate upstream pipeline health",
+        "Inspect recent pipeline code edits",
+        "Propose upstream fix",
+        "Production data pipeline",
+        "Live world continues"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Prod[\"Production data pipeline\"] --> BranchPt((Branch here)) --> Live[\"Live world continues\"]\n  BranchPt --> B1[\"Branch 1: Tables, Compute - Investigate upstream pipeline health\"]\n  B1 --> Fix[\"Propose upstream fix\"]\n  BranchPt --> B2[\"Branch 2: Tables, Compute - Inspect recent pipeline code edits\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "05:37",
+          "text": "And so what we did was we branched the entire"
+        },
+        {
+          "timestamp": "05:40",
+          "text": "data platform. We branched the tables, the compute, the governance. And we gave the agents a place where they can actually play with the data platform"
+        },
+        {
+          "timestamp": "05:50",
+          "text": "and explore different hypotheses. And these hypotheses can be ambitious, like, can I investigate if the upstream pipeline is healthy? Maybe I can do that by changing the pipeline code and"
+        },
+        {
+          "timestamp": "06:00",
+          "text": "running it again. In any reasonable data platform, you wouldn't do that with an upstream pipeline unless you had a bunch of engineers take a look at it and make sure it was super safe. With our branched data"
+        },
+        {
+          "timestamp": "06:10",
+          "text": "platform, you can actually do that now so it can investigate a bunch of different things. So we can investigate 10 ideas in parallel with our agents, actually get to a faithful conclusion about"
+        },
+        {
+          "timestamp": "06:20",
+          "text": "whether it fixed the real data pipeline, and then make that assertion back either to a main agent or to a human. And what we saw before was happening was that people would"
+        },
+        {
+          "timestamp": "06:30",
+          "text": "just like, LLMs would give us text back, some human would take a look at it and be like, okay, this might be an interesting theory. Then they would go apply that theory in some way and ultimately that became more"
+        },
+        {
+          "timestamp": "06:40",
+          "text": "of this like AI assisted version of fixing the data pipeline. But really where we want to go is hands off, full auto for this kind of problem."
+        },
+        {
+          "timestamp": "06:51",
+          "text": "And we were struggling to do it without this branchable infrastructure."
+        }
+      ],
+      "alignment_note": "At 05:52 the two hypothesis labels ('Investigate upstream pipeline health' and 'Inspect recent pipeline code edits') appear right as Ankit gives the example of checking whether the upstream pipeline is healthy, and at 06:20 'Propose upstream fix' turns green as he describes returning a verified conclusion."
+    },
+    {
+      "scene_index": 13,
+      "start_time": "06:54",
+      "end_time": "07:35",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Built on Postgres-native agent platform",
+      "visual_summary": "Architecture overview starting with a 'NEON Lakebase' box (06:54), adding '+ databricks' with four core primitives ('Memory', 'Sandboxes', 'Filesystem', 'Agent Hosting') at 07:10, and concluding with a green banner underneath reading 'Everything branchable' at 07:28.",
+      "ocr_details": [
+        "Built on Postgres-native agent platform",
+        "NEON",
+        "Lakebase",
+        "databricks",
+        "Memory",
+        "Sandboxes",
+        "Filesystem",
+        "Agent Hosting",
+        "Everything branchable"
+      ],
+      "structured_reconstruction": "flowchart LR\n  subgraph Platform[\"Postgres-native agent platform (Everything branchable)\"]\n    Neon[\"NEON Lakebase\"]\n    subgraph DB[\"databricks\"]\n      Mem[\"Memory\"]\n      Sand[\"Sandboxes\"]\n      FS[\"Filesystem\"]\n      Host[\"Agent Hosting\"]\n    end\n    Neon --- DB\n  end",
+      "spoken_segments": [
+        {
+          "timestamp": "06:54",
+          "text": "So how do we do it? I'm going to talk a little bit about that in this talk. Uh, we built this on top"
+        },
+        {
+          "timestamp": "07:00",
+          "text": "of our Postgres-native agent platform which started with the Neon database, which is a branchable database that gives us a single place that we can actually use for our services and for our agents."
+        },
+        {
+          "timestamp": "07:11",
+          "text": "And then we added in a bunch of really core agent primitives that allow us to build sophisticated different types of agents. Uh and those are the ones that are probably familiar to all of you,"
+        },
+        {
+          "timestamp": "07:20",
+          "text": "things like memory, things like sandboxes, file systems and ways to host those agents. And these low-level primitives we can build with them, but the key is that we made just all of them branchable."
+        },
+        {
+          "timestamp": "07:30",
+          "text": "So you can branch the entire reality of stuff that's built on this platform for ourselves."
+        }
+      ],
+      "alignment_note": "Each component on the slide reveals in sync with Ankit's explanation: Neon Lakebase first, then the four Databricks primitives (Memory, Sandboxes, Filesystem, Agent Hosting), followed by 'Everything branchable'."
+    },
+    {
+      "scene_index": 14,
+      "start_time": "07:36",
+      "end_time": "08:23",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Branch the conversation.",
+      "visual_summary": "A 'Conversation' box containing 'NEON History' branches at 07:48 into two isolated conversations: 'Conversation A' and 'Conversation B'. At 08:04 a green 'New reply' bar is appended exclusively inside 'Conversation A'.",
+      "ocr_details": [
+        "databricks",
+        "Branch the conversation.",
+        "Conversation",
+        "NEON",
+        "History",
+        "A",
+        "B",
+        "New reply"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Conv[\"Conversation (NEON History)\"] --> A[\"Conversation A (+ New reply)\"]\n  Conv --> B[\"Conversation B\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "07:36",
+          "text": "Uh so how do we actually do that? Well, let me walk it through like kind of case"
+        },
+        {
+          "timestamp": "07:40",
+          "text": "by case. The first thing is just the database, right? And, you know, we can take an example of application services, but here I'm going to talk about just even storing the conversation state for an agent."
+        },
+        {
+          "timestamp": "07:51",
+          "text": "When you fork or branch an agent, you actually might want to inherit the history and you might even, if you have a team of agents, give access to a given member of that team to what the other"
+        },
+        {
+          "timestamp": "08:00",
+          "text": "members of the team are doing. Uh and we found the database to be a convenient abstraction for this. Uh the key was that hey, like when a new reply comes in on branch A, it shouldn't necessarily"
+        },
+        {
+          "timestamp": "08:10",
+          "text": "change anything about the other one. Uh and this is possible because Neon has a branched database. But then we actually found that agents need more than"
+        },
+        {
+          "timestamp": "08:20",
+          "text": "just structured databases."
+        }
+      ],
+      "alignment_note": "At 08:04 the green 'New reply' bar appears inside branch A right as Ankit says 'when a new reply comes in on branch A, it shouldn't necessarily change anything about the other one'."
+    },
+    {
+      "scene_index": 15,
+      "start_time": "08:24",
+      "end_time": "09:35",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Memory is an unstructured database for agents",
+      "visual_summary": "Diagram showing 'Agents' connected to a 'Lakebase' container housing 'Conversations' (via 'Record' arrow) and 'Memories' (via 'Save' arrow). At 08:48 a dashed orange 'Dreaming (Distill \u00b7 Consolidate)' process connects 'Conversations' and 'Memories', and at 09:20 a green 'Recall' arrow links 'Memories' back to 'Agents'.",
+      "ocr_details": [
+        "databricks",
+        "Memory is an unstructured database for agents",
+        "Agents",
+        "Lakebase",
+        "Record",
+        "Save",
+        "Recall",
+        "Conversations",
+        "Memories",
+        "Dreaming",
+        "Distill \u00b7 Consolidate"
+      ],
+      "structured_reconstruction": "flowchart TB\n  Agents[\"Agents\"] -->|Record| Conv[\"Conversations\"]\n  Agents -->|Save| Mem[\"Memories\"]\n  Mem -->|Recall| Agents\n  subgraph Lakebase\n    Conv <-->|\"Dreaming (Distill & Consolidate)\"| Mem\n  end",
+      "spoken_segments": [
+        {
+          "timestamp": "08:24",
+          "text": "Of course, they need structured databases, but they also like to write these things called memories. And memories are, you know, at a very high level, they compile down to an unstructured"
+        },
+        {
+          "timestamp": "08:31",
+          "text": "database for agents. There are two ways that memories get generated. The first is just by synthesizing the context and the conversations that someone's already had with them. And the"
+        },
+        {
+          "timestamp": "08:40",
+          "text": "second, by agents actually explicitly saving content to an unstructured place. The key thing here is that you actually want to consolidate and distill that information."
+        },
+        {
+          "timestamp": "08:50",
+          "text": "There's a ton of information coming in through there and if you just let it kind of go on its own, you have problems of staleness, you have conflicts in the information,"
+        },
+        {
+          "timestamp": "09:00",
+          "text": "and all of those can be extremely damaging to teams. So we have this thing that basically dreams overnight. We use offline compute and it takes the conversations, a"
+        },
+        {
+          "timestamp": "09:10",
+          "text": "different agent essentially highlights things that are conflicts, and consolidates the ad hoc notes that were written by various members of the team. And then all members"
+        },
+        {
+          "timestamp": "09:20",
+          "text": "of the team can actually recall from that memory database. And you can use this in a bunch of different ways. We use this within our Slack agents but we also use this when we're launching"
+        },
+        {
+          "timestamp": "09:30",
+          "text": "a parallel set of agents to investigate a deep issue. For example, in the data platform."
+        }
+      ],
+      "alignment_note": "The 'Dreaming (Distill \u00b7 Consolidate)' box appears at 08:48 when Ankit introduces consolidation/distillation, and the 'Recall' arrow lights up at 09:20 when he explains team members recalling from the memory database."
+    },
+    {
+      "scene_index": 16,
+      "start_time": "09:36",
+      "end_time": "10:39",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Memory is an unstructured database for agents (Branching)",
+      "visual_summary": "Continuation slide showing an 'Agent' reading from 'Memory database' inside 'Lakebase' and emitting 'Propose a memory' (09:36). At 09:52, 'Memory database' branches into 'Memory database branch' containing the orange 'Proposed memory' document.",
+      "ocr_details": [
+        "databricks",
+        "Memory is an unstructured database for agents",
+        "Agent",
+        "Propose a memory",
+        "Lakebase",
+        "Memory database",
+        "Memory database branch",
+        "Proposed memory"
+      ],
+      "structured_reconstruction": "flowchart LR\n  subgraph Lakebase\n    MD[\"Memory database\"] --> MDB[\"Memory database branch (+ Proposed memory)\"]\n  end\n  MD --> Agent[\"Agent\"]\n  Agent -->|\"Propose a memory\"| MDB",
+      "spoken_segments": [
+        {
+          "timestamp": "09:36",
+          "text": "Now how does branching come into this? Well, some of the agents, like in many of the use"
+        },
+        {
+          "timestamp": "09:40",
+          "text": "cases, they propose memories. And it's not clear whether those memories generalize to the actual broader set of agents or if that's a specific thing for just that agent. And so with the"
+        },
+        {
+          "timestamp": "09:50",
+          "text": "branchable database for memory which is built on top of this Neon database, we can actually just propose that memory somewhere in there. And that branch can continue to iterate. And at some point,"
+        },
+        {
+          "timestamp": "10:00",
+          "text": "we can find a way to merge it back in if it's necessary. We found this to be an important layer of flexibility because without the ability to completely branch the memory we found"
+        },
+        {
+          "timestamp": "10:10",
+          "text": "it was very hard to maintain the memory for a team of agents. Especially as we increase parallelism, you can actually experience significantly reduced quality if all the agents are pursuing"
+        },
+        {
+          "timestamp": "10:20",
+          "text": "different goals. I like to think a little bit of it as kind of similar to dynamic programming. Right, if you've explored a branch of exploration and then you have a different"
+        },
+        {
+          "timestamp": "10:30",
+          "text": "agent that happens upon that same pathway, it's very damaging to always revisit that, but sometimes you want to. And so, the ability to propose a memory is extremely important to us."
+        }
+      ],
+      "alignment_note": "The transition from 'Propose a memory' into a dedicated 'Memory database branch' at 09:52 illustrates isolating unverified agent memories before merging."
+    },
+    {
+      "scene_index": 17,
+      "start_time": "10:40",
+      "end_time": "11:11",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Separate compute from storage.",
+      "visual_summary": "System diagram of Neon's decoupled architecture: initially showing 'Compute A' ('Postgres' with 'RAM + local NVMe') over 'Neon storage' ('Shared history'), then at 10:56 adding 'Compute B' ('Postgres' with 'RAM + local NVMe') and copy-on-write delta layers 'A writes' and 'B writes' above 'Shared history'.",
+      "ocr_details": [
+        "databricks",
+        "Separate compute from storage.",
+        "Compute A",
+        "Compute B",
+        "Postgres",
+        "RAM + local NVMe",
+        "Neon storage",
+        "A writes",
+        "B writes",
+        "Shared history"
+      ],
+      "structured_reconstruction": "flowchart TB\n  subgraph CA[\"Compute A\"]\n    PGA[\"Postgres (RAM + local NVMe)\"]\n  end\n  subgraph CB[\"Compute B\"]\n    PGB[\"Postgres (RAM + local NVMe)\"]\n  end\n  subgraph NS[\"Neon storage\"]\n    AW[\"A writes\"]\n    BW[\"B writes\"]\n    SH[\"Shared history\"]\n    AW --> SH\n    BW --> SH\n  end\n  PGA --> AW\n  PGB --> BW",
+      "spoken_segments": [
+        {
+          "timestamp": "10:40",
+          "text": "How is all of this kind of branchable database possible? Well, the way that Neon does this is that it separates compute from storage. Compute for Postgres is running"
+        },
+        {
+          "timestamp": "10:50",
+          "text": "in some separate place and then we actually have the shared history and the storage in a different layer. And what that lets us do is copy on write for branching."
+        },
+        {
+          "timestamp": "11:00",
+          "text": "So when we have a branched version of the database, you can actually have A's compute\u2014A's writes separated from compute B. And that's the core layer of infrastructure that allows us to build these applications on top"
+        },
+        {
+          "timestamp": "11:10",
+          "text": "of that database."
+        }
+      ],
+      "alignment_note": "At 10:56 'Compute B', 'A writes', and 'B writes' appear exactly as Ankit explains copy-on-write branching separating compute A's writes from compute B."
+    },
+    {
+      "scene_index": 18,
+      "start_time": "11:12",
+      "end_time": "12:15",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Branch local filesystem.",
+      "visual_summary": "Diagram of a 'Sandbox' directory '/outage-123' containing 'notes.md' and 'plan.md' (11:12), branching at 11:44 into isolated sandboxes 'A' and 'B', and at 12:00 adding '+ findings.md' and highlighting 'notes.md' in branch 'A' only.",
+      "ocr_details": [
+        "databricks",
+        "Branch local filesystem.",
+        "Sandbox",
+        "/outage-123",
+        "notes.md",
+        "plan.md",
+        "A",
+        "B",
+        "+ findings.md"
+      ],
+      "structured_reconstruction": "flowchart LR\n  SB[\"Sandbox: /outage-123 (notes.md, plan.md)\"] --> A[\"Branch A: /outage-123 (notes.md updated, plan.md, + findings.md)\"]\n  SB --> B[\"Branch B: /outage-123 (notes.md, plan.md)\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "11:12",
+          "text": "But then we found, you know, obviously agents are far more than storage and branching storage wasn't enough."
+        },
+        {
+          "timestamp": "11:21",
+          "text": "We also found that as they were running in sandboxes, agents like to take notes on stuff and write down scripts and use those to actually iterate on various kinds of problems."
+        },
+        {
+          "timestamp": "11:30",
+          "text": "It's one of the most exciting things about agents that I've found that they're able to generalize this capability that's needed maybe for testing code and things like that"
+        },
+        {
+          "timestamp": "11:40",
+          "text": "and solve other more broader general problems using that same construct. But then when you branch it, you actually need to give the future agent a similar context. We"
+        },
+        {
+          "timestamp": "11:50",
+          "text": "found that when we started the branched agents without the same files that that agent had to begin with, it just wasn't as effective. So when you're investigating an outage, for example, with an agent,"
+        },
+        {
+          "timestamp": "12:00",
+          "text": "you might have notes and plans, and a future branch of that agent might update those notes. It might find new things. But we don't want that to go back because we're actually exploring"
+        },
+        {
+          "timestamp": "12:10",
+          "text": "10 different pathways at the same time. Uh so building a branchable file system was extremely important and allowed us to build what we call a branchable sandbox."
+        }
+      ],
+      "alignment_note": "The appearance of '+ findings.md' and highlighted 'notes.md' in branch A at 12:00 directly illustrates 'a future branch of that agent might update those notes. It might find new things' without polluting branch B."
+    },
+    {
+      "scene_index": 19,
+      "start_time": "12:16",
+      "end_time": "13:03",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Branchable sandbox storage.",
+      "visual_summary": "Storage architecture showing 'Compute A' ('Code' -> 'Local cache') connected via a bidirectional red 'Smart Sync' arrow to 'Filesystem A' inside 'Remote storage' (12:16). At 12:48 'Filesystem A' branches to 'Filesystem B', and at 12:52 'Compute B' ('Code' -> 'Local cache') connects to 'Filesystem B' via 'Attach'.",
+      "ocr_details": [
+        "databricks",
+        "Branchable sandbox storage.",
+        "Compute A",
+        "Compute B",
+        "Code",
+        "Local cache",
+        "Smart Sync",
+        "Attach",
+        "Remote storage",
+        "Filesystem A",
+        "Filesystem B"
+      ],
+      "structured_reconstruction": "flowchart TB\n  subgraph CA[\"Compute A\"]\n    CodeA[\"Code\"] <--> LCA[\"Local cache\"]\n  end\n  subgraph CB[\"Compute B\"]\n    CodeB[\"Code\"] <--> LCB[\"Local cache\"]\n  end\n  subgraph RS[\"Remote storage\"]\n    FSA[\"Filesystem A\"] --> FSB[\"Filesystem B\"]\n  end\n  LCA <-->|Smart Sync| FSA\n  FSB -->|Attach| LCB",
+      "spoken_segments": [
+        {
+          "timestamp": "12:16",
+          "text": "Because then what we can"
+        },
+        {
+          "timestamp": "12:20",
+          "text": "do is we can launch that sandbox compute\u2014and that's a hard problem in and of itself, it's not one we're going to talk about today. But that compute can be attached to storage,"
+        },
+        {
+          "timestamp": "12:30",
+          "text": "and critically, the agents actually really aggressively leverage files very often. Uh and so it can be very painful to make all your storage fully remote. Uh and so the really core piece"
+        },
+        {
+          "timestamp": "12:40",
+          "text": "of what we've been building here is a syncing process between what we call a local cache and the remote cache. Uh and then what that allows us to do is as we're able to make progress"
+        },
+        {
+          "timestamp": "12:51",
+          "text": "on that, when we want a branch, we can actually branch a second sandbox, use that similar file system, and it reduces our latency for branching while also keeping"
+        },
+        {
+          "timestamp": "13:00",
+          "text": "performance of the regular agent reasonable."
+        }
+      ],
+      "alignment_note": "The 'Smart Sync' arrow corresponds to the local-to-remote cache synchronization explained at 12:40, and 'Filesystem B -> Attach -> Compute B' appears at 12:52 as Ankit describes branching a second sandbox with low latency."
+    },
+    {
+      "scene_index": 20,
+      "start_time": "13:04",
+      "end_time": "13:39",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Branch the whole working state.",
+      "visual_summary": "Unified state diagram showing an 'Agent' container with three state tracks\u2014'Conversation', 'Memory', and 'Storage'\u2014branching simultaneously into two complete, independent copies 'A' and 'B'.",
+      "ocr_details": [
+        "databricks",
+        "Branch the whole working state.",
+        "Agent",
+        "Conversation",
+        "Memory",
+        "Storage",
+        "A",
+        "B"
+      ],
+      "structured_reconstruction": "flowchart LR\n  Agent[\"Agent: Conversation, Memory, Storage\"] --> A[\"Branch A: Conversation, Memory, Storage\"]\n  Agent --> B[\"Branch B: Conversation, Memory, Storage\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "13:04",
+          "text": "So what this allows us to do at a high level is branch the entire working state."
+        },
+        {
+          "timestamp": "13:11",
+          "text": "And this gives us the platform layer to actually go do that. Now this isn't obviously sufficient, you're going to want to branch even more. If you're building on top of software, you want to find a way to branch"
+        },
+        {
+          "timestamp": "13:20",
+          "text": "that too. And so this is along the lines of how we're thinking, right? Like the data platform was built on top of some of these things, but there's a lot more that we've been able to branch there as well."
+        },
+        {
+          "timestamp": "13:30",
+          "text": "Uh but we're really excited about this layer for just even building agents. And just to kind of separate a little bit even from software development, like another thing a lot of us are spending"
+        }
+      ],
+      "alignment_note": "The diagram consolidates the three previously discussed primitives (Conversation, Memory, Storage) into a single atomic branch operation."
+    },
+    {
+      "scene_index": 21,
+      "start_time": "13:40",
+      "end_time": "14:59",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Example: Agentic Security",
+      "visual_summary": "Case study slide showing an 'Investigation workspace' ('Captured evidence') on a green timeline with an 'Agent' node above it. At 14:24 the prompt '\"Why is there suddenly network traffic egressing to a new domain?\"' appears, followed at 14:32 by the agent advancing and outputting '\"I've assembled the incident timeline.\"'",
+      "ocr_details": [
+        "databricks",
+        "Example: Agentic Security",
+        "Agent",
+        "Investigation workspace",
+        "Captured evidence",
+        "\"Why is there suddenly network traffic egressing to a new domain?\"",
+        "\"I've assembled the incident timeline.\""
+      ],
+      "structured_reconstruction": "flowchart LR\n  IW[\"Investigation workspace (Captured evidence)\"] --> T1(( )) --> T2(( )) --> T3(( ))\n  Agent[\"Agent: Why is there suddenly network traffic egressing to a new domain?\"] --> Timeline[\"I've assembled the incident timeline.\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "13:40",
+          "text": "a lot of time thinking about is security. I mean, just taking a step back, I think this is probably the single most important thing for any product that anyone sells"
+        },
+        {
+          "timestamp": "13:50",
+          "text": "at this point, because trust is kind of the most important thing that we're selling when we work with other people. And uh with agents being the ones who generate the vulnerability,"
+        },
+        {
+          "timestamp": "14:00",
+          "text": "it's kind of impossible to find a different solution than having agents be the ones who are monitoring for those exact vulnerabilities in your code. So you should"
+        },
+        {
+          "timestamp": "14:10",
+          "text": "be thinking about how you can build an agent factory that's detecting security issues in your codebase. Um, and so this is something we're spending a lot of time on. So,"
+        },
+        {
+          "timestamp": "14:20",
+          "text": "typically what happens in a security incident? Well, let's say you suspect something, an agent might be always looking for it: why is there this network traffic that's egressing all of a sudden from my control"
+        },
+        {
+          "timestamp": "14:30",
+          "text": "plane? Well, I can assemble an incident timeline and that's obviously the first step in an investigation. But anyone who's been a part of a serious security investigation knows that time is"
+        },
+        {
+          "timestamp": "14:40",
+          "text": "of the essence. It's a perfect problem for parallelism. And that's exactly what you do when a security incident happens, you bring everyone online so you can explore 10, 15, 20 different theories at once"
+        },
+        {
+          "timestamp": "14:50",
+          "text": "because an hour earlier that you can detect the real issue, it is an hour that you're actually more safe. So, okay, what if we did that with a branchable agent?"
+        }
+      ],
+      "alignment_note": "The on-screen alert quote at 14:24 and incident timeline message at 14:32 match Ankit's narration verbatim as he walks through the initial triage phase."
+    },
+    {
+      "scene_index": 22,
+      "start_time": "15:00",
+      "end_time": "15:23",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Two paths to investigate.",
+      "visual_summary": "The agent node forks into two white hypothesis paths (15:04): '\"Did a recent deployment introduce a new integration?\"' and '\"Is a compromised identity accessing this data?\"', while a red 'Branch here' marker highlights the fork point on the workspace timeline at 15:20.",
+      "ocr_details": [
+        "databricks",
+        "Two paths to investigate.",
+        "Agent",
+        "Investigation workspace",
+        "Captured evidence",
+        "\"Did a recent deployment introduce a new integration?\"",
+        "\"Is a compromised identity accessing this data?\"",
+        "Branch here"
+      ],
+      "structured_reconstruction": "flowchart LR\n  IW[\"Investigation workspace\"] --> BH((Branch here))\n  Agent[\"Agent\"] --> P1[\"Did a recent deployment introduce a new integration?\"]\n  Agent --> P2[\"Is a compromised identity accessing this data?\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "15:00",
+          "text": "Let's say there's two paths to investigate. Uh, so, you know, the agent has assembled the incident timeline, and now you can ask two questions. Hey, did a recent deployment"
+        },
+        {
+          "timestamp": "15:10",
+          "text": "introduce some kind of new integration, like, maybe I can go look at the code? Or I can explore a totally different theory: is a compromised identity accessing this data? And the"
+        },
+        {
+          "timestamp": "15:20",
+          "text": "core thing that we are able to do here is we branch that whole original agent that was starting the investigation."
+        }
+      ],
+      "alignment_note": "The two hypothesis questions appear at 15:04 as Ankit reads them aloud, followed by 'Branch here' at 15:20 as he explains branching the original investigation agent."
+    },
+    {
+      "scene_index": 23,
+      "start_time": "15:24",
+      "end_time": "16:27",
+      "visual_type": "ARCHITECTURE_DIAGRAM",
+      "screen_title": "Branch the investigation.",
+      "visual_summary": "From the red 'BRANCH' point on the 'Investigation workspace' timeline, a red branch enters an 'ISOLATED COPY' dashed container holding 'Conversation, Memory, Storage' (15:24). At 15:40 the branch executes 'Trace credential use', and at 16:20 it reaches 'Linked access to egress' while the main line continues as 'Source workspace continues'.",
+      "ocr_details": [
+        "databricks",
+        "Branch the investigation.",
+        "Investigation workspace",
+        "Captured evidence",
+        "BRANCH",
+        "ISOLATED COPY",
+        "Trace credential use",
+        "Conversation, Memory, Storage",
+        "Linked access to egress",
+        "Source workspace continues"
+      ],
+      "structured_reconstruction": "flowchart LR\n  IW[\"Investigation workspace (Captured evidence)\"] --> BP((BRANCH)) --> SW[\"Source workspace continues\"]\n  BP --> IC[\"ISOLATED COPY: Conversation, Memory, Storage\"]\n  IC --> Trace[\"Trace credential use\"] --> Link[\"Linked access to egress\"]",
+      "spoken_segments": [
+        {
+          "timestamp": "15:24",
+          "text": "And then the new one is able to work in a completely isolated copy of"
+        },
+        {
+          "timestamp": "15:30",
+          "text": "the world. And in some cases, when we're able to, we can even branch the actual service that we're investigating. Uh, and so when you have this isolated copy of conversation, memory and storage,"
+        },
+        {
+          "timestamp": "15:40",
+          "text": "you can fully explore that security risk and let the agent loop on its own. And that's kind of the key thing here. The way that these agents are good is that they're able to"
+        },
+        {
+          "timestamp": "15:50",
+          "text": "loop, verify, try new theories. I think Andrej Karpathy said it really well: they're far more tenacious than any human, probably in the history of"
+        },
+        {
+          "timestamp": "16:00",
+          "text": "software. But we keep getting in the way by inserting ourselves as an approval layer. And so this is a solution that we think helps with that. Just take"
+        },
+        {
+          "timestamp": "16:10",
+          "text": "away the consequences of making a mistake a little bit. Branch the entire state so that you're not actually, you know, worrying about that same risk."
+        },
+        {
+          "timestamp": "16:20",
+          "text": "And then we've been able to find this to actually come to a reasonable conclusion as well."
+        }
+      ],
+      "alignment_note": "The 'ISOLATED COPY' box with 'Conversation, Memory, Storage' tracks Ankit's explanation of letting the agent loop autonomously without human approval gates, culminating in 'Linked access to egress' at 16:20 as he mentions reaching a conclusion."
+    },
+    {
+      "scene_index": 24,
+      "start_time": "16:28",
+      "end_time": "16:44",
+      "visual_type": "SLIDE",
+      "screen_title": "Your infrastructure needs to be branchable.",
+      "visual_summary": "Closing takeaway slide with Databricks logo at top, large statement 'Your infrastructure needs to be branchable.' ('branchable.' in teal), and the NEON logo below splitting into three parallel green branches.",
+      "ocr_details": [
+        "databricks",
+        "Your infrastructure needs to be branchable.",
+        "NEON",
+        "The Rise of the Agent Workforce: Rethinking Agent Infrastructure",
+        "Ankit Mathur / Member of Technical Staff | databricks"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "16:28",
+          "text": "So what does this all add up to? For us, we think that"
+        },
+        {
+          "timestamp": "16:30",
+          "text": "your infrastructure needs to be branchable and that's what we're building with Neon, with Databricks. Uh and we're super excited about that branchable future because we think that teams are going"
+        },
+        {
+          "timestamp": "16:40",
+          "text": "to be the next generation of agents both for software and the way that we actually build products."
+        }
+      ],
+      "alignment_note": "Ankit delivers the closing summary while the slide reinforces the Neon + Databricks branchable infrastructure message."
+    },
+    {
+      "scene_index": 25,
+      "start_time": "16:45",
+      "end_time": "16:47",
+      "visual_type": "SPEAKER_ONLY",
+      "screen_title": "Stage View - Closing",
+      "visual_summary": "Full-screen camera cut to Ankit Mathur on stage standing in front of the large projected Neon branching graphic as he concludes his talk.",
+      "ocr_details": [
+        "NEON"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "16:45",
+          "text": "Thank you."
+        }
+      ],
+      "alignment_note": "The broadcast cuts back to the full-frame stage shot as Ankit thanks the audience and exits."
+    },
+    {
+      "scene_index": 26,
+      "start_time": "16:48",
+      "end_time": "17:04",
+      "visual_type": "SLIDE",
+      "screen_title": "AI Engineer Code Summit Outro",
+      "visual_summary": "Closing bumper card on black background displaying 'AI Engineer Code Summit' and 'HTTPS://AI.ENGINEER'.",
+      "ocr_details": [
+        "AI Engineer Code Summit",
+        "HTTPS://AI.ENGINEER"
+      ],
+      "structured_reconstruction": "",
+      "spoken_segments": [
+        {
+          "timestamp": "17:00",
+          "text": "What was your favorite vacation?"
+        }
+      ],
+      "alignment_note": "An ambient off-stage microphone pickup occurs at 17:00 over the static event outro card."
+    }
+  ]
+}

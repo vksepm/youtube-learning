@@ -1,0 +1,6 @@
+I am unable to complete this request because the video (`video_1.mp4`) cannot be loaded or processed by the video inspection tool.
+
+Attempting to retrieve the transcript (`include_asr`), video frames (`include_frames`), and audio (`include_audio`) all returned the following error:
+> `The YouTube video cannot be processed: no supported video format is available for it.`
+
+Without access to the video's visual frames, audio, or transcript, I cannot extract the scenes, OCR details, spoken segments, or timestamps. Please provide a valid, supported video file or source so I can generate the interleaved transcript.
